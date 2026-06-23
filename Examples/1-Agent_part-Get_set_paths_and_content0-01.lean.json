@@ -1,0 +1,2453 @@
+[
+  {
+    "id": 66,
+    "type": "Timestamp",
+    "order": 0,
+    "in": {
+      "format": "unix"
+    },
+    "out": {
+      "timestamp_string": [
+        "N127.STRING"
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "type": "GetNode",
+    "order": 1,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N109.text_1"
+      ]
+    }
+  },
+  {
+    "id": 478,
+    "type": "Label (rgthree)",
+    "order": 2
+  },
+  {
+    "id": 480,
+    "type": "GetNode",
+    "order": 3,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N479.text_1"
+      ]
+    }
+  },
+  {
+    "id": 247,
+    "type": "GetNode",
+    "order": 4,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N248.text_1"
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "type": "GetNode",
+    "order": 5,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N99.text_1"
+      ]
+    }
+  },
+  {
+    "id": 890,
+    "type": "GetNode",
+    "order": 6,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N891.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1085,
+    "type": "GetNode",
+    "order": 7,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N1087.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1098,
+    "type": "GetNode",
+    "order": 8,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N1096.text_1"
+      ]
+    }
+  },
+  {
+    "id": 201,
+    "type": "GetNode",
+    "order": 9,
+    "var": "LTM",
+    "out": {
+      "STRING": [
+        "N350.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 245,
+    "type": "GetNode",
+    "order": 10,
+    "var": "STM",
+    "out": {
+      "STRING": [
+        "N348.json_input"
+      ]
+    }
+  },
+  {
+    "id": 1067,
+    "type": "GetNode",
+    "order": 11,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N1066.text_1"
+      ]
+    }
+  },
+  {
+    "id": 249,
+    "type": "GetNode",
+    "order": 12,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N89.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1128,
+    "type": "GetNode",
+    "order": 13,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N1131.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1284,
+    "type": "GetNode",
+    "order": 14,
+    "var": "Path_VARS",
+    "out": {
+      "STRING": [
+        "N1303.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1468,
+    "type": "GetNode",
+    "order": 15,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N1469.text_1"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "type": "GetNode",
+    "order": 16,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N96.text_1"
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "type": "Label (rgthree)",
+    "order": 17
+  },
+  {
+    "id": 1528,
+    "type": "GetNode",
+    "order": 18,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N1529.text_1"
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "type": "Label (rgthree)",
+    "order": 19
+  },
+  {
+    "id": 273,
+    "type": "GetNode",
+    "order": 20,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N95.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1542,
+    "type": "PrimitiveInt",
+    "order": 21,
+    "in": {
+      "value": 1
+    },
+    "out": {
+      "INT": [
+        "N1543.INT"
+      ]
+    }
+  },
+  {
+    "id": 3034,
+    "type": "PrimitiveInt",
+    "order": 22,
+    "in": {
+      "value": 20
+    },
+    "out": {
+      "INT": [
+        "N3035.INT"
+      ]
+    }
+  },
+  {
+    "id": 3032,
+    "type": "PrimitiveInt",
+    "order": 23,
+    "in": {
+      "value": 3
+    },
+    "out": {
+      "INT": [
+        "N3033.INT"
+      ]
+    }
+  },
+  {
+    "id": 3036,
+    "type": "PrimitiveInt",
+    "order": 24,
+    "in": {
+      "value": 1000
+    },
+    "out": {
+      "INT": [
+        "N3037.INT"
+      ]
+    }
+  },
+  {
+    "id": 3041,
+    "type": "PrimitiveInt",
+    "order": 25,
+    "in": {
+      "value": 10
+    },
+    "out": {
+      "INT": [
+        "N3040.INT"
+      ]
+    }
+  },
+  {
+    "id": 3031,
+    "type": "GetNode",
+    "order": 26,
+    "var": "LAST_RESPONSES",
+    "out": {
+      "STRING": [
+        "N3028.json_input"
+      ]
+    }
+  },
+  {
+    "id": 291,
+    "type": "GetNode",
+    "order": 27,
+    "var": "Path_prompts",
+    "out": {
+      "STRING": [
+        "N111.text_1",
+        "N118.text_1",
+        "N120.text_1",
+        "N218.text_1",
+        "N1101.text_1",
+        "N1137.text_1",
+        "N1849.text_1",
+        "N2154.text_1",
+        "N2851.text_1",
+        "N3093.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3179,
+    "type": "GetNode",
+    "order": 28,
+    "var": "VARS",
+    "out": {
+      "STRING": [
+        "N3182.json_input"
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "type": "Label (rgthree)",
+    "order": 29
+  },
+  {
+    "id": 3259,
+    "type": "GetNode",
+    "order": 30,
+    "var": "Path_Root",
+    "out": {
+      "STRING": [
+        "N3260.text_1"
+      ]
+    }
+  },
+  {
+    "id": 279,
+    "type": "LLM_Model_Loader",
+    "order": 31,
+    "in": {
+      "ollama_base_url": "http://127.0.0.1:11434",
+      "model_name": "gemma4:e4b"
+    },
+    "out": {
+      "llm_provider": [
+        "N131.LLM_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "type": "Label (rgthree)",
+    "order": 32
+  },
+  {
+    "id": 289,
+    "type": "Label (rgthree)",
+    "order": 33
+  },
+  {
+    "id": 132,
+    "type": "Load_Embedding_Model",
+    "order": 34,
+    "in": {
+      "model_name": "qwen3-embedding"
+    },
+    "out": {
+      "embedding_provider": [
+        "N130.EMBEDDING_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 1507,
+    "type": "PrimitiveString",
+    "order": 35,
+    "in": {
+      "value": "C:\\ComfyUI\\ComfyUI\\custom_nodes\\ComfyClaw\\ComfyClaw-Agent\\Workspace"
+    },
+    "out": {
+      "STRING": [
+        "N1506.STRING"
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "type": "PrimitiveString",
+    "order": 36,
+    "in": {
+      "value": "C:\\ComfyUI\\ComfyUI\\custom_nodes\\ComfyClaw\\ComfyClaw-Agent\\"
+    },
+    "out": {
+      "STRING": [
+        "N103.text_1",
+        "N104.STRING",
+        "N569.text_1",
+        "N371.text_1",
+        "N1080.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1502,
+    "type": "PrimitiveString",
+    "order": 37,
+    "in": {
+      "value": "C:\\ComfyUI\\ComfyUI\\custom_nodes\\ComfyClaw\\ComfyClaw-Tools"
+    },
+    "out": {
+      "STRING": [
+        "N1503.STRING"
+      ]
+    }
+  },
+  {
+    "id": 3166,
+    "type": "GetNode",
+    "order": 38,
+    "var": "USER_ALL_MESSAGES",
+    "out": {
+      "STRING": [
+        "N2276.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3318,
+    "type": "PrimitiveStringMultiline",
+    "order": 39,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  },
+  {
+    "id": 127,
+    "type": "SetNode",
+    "order": 40,
+    "var": "Time",
+    "in": {
+      "STRING": {
+        "from": "N66.timestamp_string"
+      }
+    }
+  },
+  {
+    "id": 109,
+    "type": "Prompt_Combine",
+    "order": 41,
+    "in": {
+      "text_1": {
+        "from": "N113.STRING"
+      },
+      "text_2": "SOUL.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "SOUL.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N176.file_path"
+      ]
+    }
+  },
+  {
+    "id": 479,
+    "type": "Prompt_Combine",
+    "order": 42,
+    "in": {
+      "text_1": {
+        "from": "N480.STRING"
+      },
+      "text_2": "TOOLS.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "TOOLS.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N481.file_path",
+        "N482.STRING"
+      ]
+    }
+  },
+  {
+    "id": 248,
+    "type": "Prompt_Combine",
+    "order": 43,
+    "in": {
+      "text_1": {
+        "from": "N247.STRING"
+      },
+      "text_2": "LTM.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "LTM.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N57.STRING",
+        "N164.file_path"
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "type": "Prompt_Combine",
+    "order": 44,
+    "in": {
+      "text_1": {
+        "from": "N100.STRING"
+      },
+      "text_2": "LTM_SUMMARY.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "LTM_SUMMARY.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N62.STRING",
+        "N167.file_path"
+      ]
+    }
+  },
+  {
+    "id": 891,
+    "type": "Prompt_Combine",
+    "order": 45,
+    "in": {
+      "text_1": {
+        "from": "N890.STRING"
+      },
+      "text_2": "TASK_REQUEST.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "TASK_REQUEST.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N893.STRING",
+        "N3163.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1087,
+    "type": "Prompt_Combine",
+    "order": 46,
+    "in": {
+      "text_1": {
+        "from": "N1085.STRING"
+      },
+      "text_2": "USER.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "USER.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1084.file_path",
+        "N1086.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1096,
+    "type": "Prompt_Combine",
+    "order": 47,
+    "in": {
+      "text_1": {
+        "from": "N1098.STRING"
+      },
+      "text_2": "USER_MESSAGE.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "USER_MESSAGE.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1094.file_path",
+        "N1095.STRING",
+        "N3171.in"
+      ]
+    }
+  },
+  {
+    "id": 350,
+    "type": "Embedding_Bundle_To_JSON",
+    "order": 48,
+    "in": {
+      "embedding_bundle_string": {
+        "from": "N201.STRING"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N351.STRING"
+      ]
+    }
+  },
+  {
+    "id": 348,
+    "type": "JSON_Read",
+    "order": 49,
+    "in": {
+      "json_input": {
+        "from": "N245.STRING"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N345.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1066,
+    "type": "Prompt_Combine",
+    "order": 50,
+    "in": {
+      "text_1": {
+        "from": "N1067.STRING"
+      },
+      "text_2": "HEARTBEAT.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "HEARTBEAT.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1065.file_path",
+        "N1068.STRING"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "type": "Prompt_Combine",
+    "order": 51,
+    "in": {
+      "text_1": {
+        "from": "N249.STRING"
+      },
+      "text_2": "HEARTBEAT_SCHEDULE.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "HEARTBEAT_SCHEDULE.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N59.STRING",
+        "N250.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1131,
+    "type": "Prompt_Combine",
+    "order": 52,
+    "in": {
+      "text_1": {
+        "from": "N1128.STRING"
+      },
+      "text_2": "LLM_MESSAGE.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "LLM_MESSAGE.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1129.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1303,
+    "type": "File_Read",
+    "order": 53,
+    "in": {
+      "file_path": {
+        "from": "N1284.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1313.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1469,
+    "type": "Prompt_Combine",
+    "order": 54,
+    "in": {
+      "text_1": {
+        "from": "N1468.STRING"
+      },
+      "text_2": "RESTRICTED_COMMANDS.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "RESTRICTED_COMMANDS.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1467.file_path",
+        "N1470.STRING"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "type": "Prompt_Combine",
+    "order": 55,
+    "in": {
+      "text_1": {
+        "from": "N97.STRING"
+      },
+      "text_2": "STM.json "
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "STM.json "
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N61.STRING",
+        "N166.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1529,
+    "type": "Prompt_Combine",
+    "order": 56,
+    "in": {
+      "text_1": {
+        "from": "N1528.STRING"
+      },
+      "text_2": "RECALLED.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "RECALLED.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1527.file_path",
+        "N1530.STRING"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "type": "Prompt_Combine",
+    "order": 57,
+    "in": {
+      "text_1": {
+        "from": "N273.STRING"
+      },
+      "text_2": "LAST_RESPONSES.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "LAST_RESPONSES.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N165.file_path",
+        "N253.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1543,
+    "type": "SetNode",
+    "order": 58,
+    "var": "RECALL_VALUE",
+    "in": {
+      "INT": {
+        "from": "N1542.INT"
+      }
+    }
+  },
+  {
+    "id": 3035,
+    "type": "SetNode",
+    "order": 59,
+    "var": "NUM_STM",
+    "in": {
+      "INT": {
+        "from": "N3034.INT"
+      }
+    }
+  },
+  {
+    "id": 3033,
+    "type": "SetNode",
+    "order": 60,
+    "var": "NUM_LAST_RESPONSES",
+    "in": {
+      "INT": {
+        "from": "N3032.INT"
+      }
+    }
+  },
+  {
+    "id": 3037,
+    "type": "SetNode",
+    "order": 61,
+    "var": "NUM_LTM",
+    "in": {
+      "INT": {
+        "from": "N3036.INT"
+      }
+    }
+  },
+  {
+    "id": 3040,
+    "type": "SetNode",
+    "order": 62,
+    "var": "NUM_LTM_FORGET_IMPORTANCE",
+    "in": {
+      "INT": {
+        "from": "N3041.INT"
+      }
+    }
+  },
+  {
+    "id": 3028,
+    "type": "JSON_Read",
+    "order": 63,
+    "in": {
+      "json_input": {
+        "from": "N3031.STRING"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N3029.STRING"
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "type": "Prompt_Combine",
+    "order": 64,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptSTMCreation.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptSTMCreation.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N173.file_path"
+      ]
+    }
+  },
+  {
+    "id": 118,
+    "type": "Prompt_Combine",
+    "order": 65,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptInjEval.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptInjEval.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N171.file_path"
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "type": "Prompt_Combine",
+    "order": 66,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptMain.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptMain.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N172.file_path"
+      ]
+    }
+  },
+  {
+    "id": 218,
+    "type": "Prompt_Combine",
+    "order": 67,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptLTMCreation.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptLTMCreation.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N217.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1101,
+    "type": "Prompt_Combine",
+    "order": 68,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptToolSuggestion.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptToolSuggestion.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1099.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1137,
+    "type": "Prompt_Combine",
+    "order": 69,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptHeatbeat.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptHeatbeat.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1136.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1849,
+    "type": "Prompt_Combine",
+    "order": 70,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptSecurity.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptSecurity.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1848.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2154,
+    "type": "Prompt_Combine",
+    "order": 71,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptLTMSummaryEdit.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptLTMSummaryEdit.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2153.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2851,
+    "type": "Prompt_Combine",
+    "order": 72,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptLTMSaveEval.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptLTMSaveEval.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2849.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3093,
+    "type": "Prompt_Combine",
+    "order": 73,
+    "in": {
+      "text_1": {
+        "from": "N291.STRING"
+      },
+      "text_2": "PmptImportance.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "PmptImportance.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3092.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3182,
+    "type": "JSON_Read",
+    "order": 74,
+    "in": {
+      "json_input": {
+        "from": "N3179.STRING"
+      },
+      "key_path": "SLEEP",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_json": [
+        "N3183.STRING"
+      ]
+    }
+  },
+  {
+    "id": 3260,
+    "type": "Prompt_Combine",
+    "order": 75,
+    "in": {
+      "text_1": {
+        "from": "N3259.STRING"
+      },
+      "text_2": "ASSISTANT_RESPONSE.md"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "ASSISTANT_RESPONSE.md"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3261.STRING"
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "type": "SetNode",
+    "order": 76,
+    "var": "LMM_Model",
+    "in": {
+      "LLM_PROVIDER": {
+        "from": "N279.llm_provider"
+      }
+    }
+  },
+  {
+    "id": 130,
+    "type": "SetNode",
+    "order": 77,
+    "var": "Embedding_Model",
+    "in": {
+      "EMBEDDING_PROVIDER": {
+        "from": "N132.embedding_provider"
+      }
+    }
+  },
+  {
+    "id": 1506,
+    "type": "SetNode",
+    "order": 78,
+    "var": "Path_ALLOWED_DIRECTORY",
+    "in": {
+      "STRING": {
+        "from": "N1507.STRING"
+      }
+    }
+  },
+  {
+    "id": 103,
+    "type": "Prompt_Combine",
+    "order": 79,
+    "in": {
+      "text_1": {
+        "from": "N107.STRING"
+      },
+      "text_2": "prompts\\"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "prompts\\"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N106.STRING"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "type": "SetNode",
+    "order": 80,
+    "var": "Path_Root",
+    "in": {
+      "STRING": {
+        "from": "N107.STRING"
+      }
+    }
+  },
+  {
+    "id": 569,
+    "type": "Prompt_Combine",
+    "order": 81,
+    "in": {
+      "text_1": {
+        "from": "N107.STRING"
+      },
+      "text_2": "logs\\"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "logs\\"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N570.STRING",
+        "N571.text_1"
+      ]
+    }
+  },
+  {
+    "id": 371,
+    "type": "Prompt_Combine",
+    "order": 82,
+    "in": {
+      "text_1": {
+        "from": "N107.STRING"
+      },
+      "text_2": "VARS.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "VARS.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N375.file_path",
+        "N1053.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1080,
+    "type": "Prompt_Combine",
+    "order": 83,
+    "in": {
+      "text_1": {
+        "from": "N107.STRING"
+      },
+      "text_2": "workspace\\"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "workspace\\"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1081.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1503,
+    "type": "SetNode",
+    "order": 84,
+    "var": "Path_CLI_TOOLS",
+    "in": {
+      "STRING": {
+        "from": "N1502.STRING"
+      }
+    }
+  },
+  {
+    "id": 2276,
+    "type": "JSON_Remove_Entry",
+    "order": 85,
+    "in": {
+      "json_input": {
+        "from": "N3166.STRING"
+      },
+      "index": 0,
+      "remove_mode": "index"
+    },
+    "out": {
+      "json_string": [
+        "N2277.text_input"
+      ]
+    }
+  },
+  {
+    "id": 176,
+    "type": "File_Read",
+    "order": 86,
+    "in": {
+      "file_path": {
+        "from": "N109.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N108.STRING"
+      ]
+    }
+  },
+  {
+    "id": 481,
+    "type": "File_Read",
+    "order": 87,
+    "in": {
+      "file_path": {
+        "from": "N479.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N483.STRING",
+        "N2900.json_input"
+      ]
+    }
+  },
+  {
+    "id": 482,
+    "type": "SetNode",
+    "order": 88,
+    "var": "Path_TOOLS",
+    "in": {
+      "STRING": {
+        "from": "N479.combined_string"
+      }
+    }
+  },
+  {
+    "id": 57,
+    "type": "SetNode",
+    "order": 89,
+    "var": "Path_LTM",
+    "in": {
+      "STRING": {
+        "from": "N248.combined_string"
+      }
+    }
+  },
+  {
+    "id": 164,
+    "type": "File_Read",
+    "order": 90,
+    "in": {
+      "file_path": {
+        "from": "N248.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N56.STRING"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "type": "SetNode",
+    "order": 91,
+    "var": "Path_LTM_SUMMARY",
+    "in": {
+      "STRING": {
+        "from": "N99.combined_string"
+      }
+    }
+  },
+  {
+    "id": 167,
+    "type": "File_Read",
+    "order": 92,
+    "in": {
+      "file_path": {
+        "from": "N99.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N98.STRING"
+      ]
+    }
+  },
+  {
+    "id": 893,
+    "type": "SetNode",
+    "order": 93,
+    "var": "Path_TASK_REQUEST",
+    "in": {
+      "STRING": {
+        "from": "N891.combined_string"
+      }
+    }
+  },
+  {
+    "id": 3163,
+    "type": "File_Read",
+    "order": 94,
+    "in": {
+      "file_path": {
+        "from": "N891.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N892.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1084,
+    "type": "File_Read",
+    "order": 95,
+    "in": {
+      "file_path": {
+        "from": "N1087.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1088.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1086,
+    "type": "SetNode",
+    "order": 96,
+    "var": "Path_USER",
+    "in": {
+      "STRING": {
+        "from": "N1087.combined_string"
+      }
+    }
+  },
+  {
+    "id": 1094,
+    "type": "File_Read",
+    "order": 97,
+    "in": {
+      "file_path": {
+        "from": "N1096.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1106.json_input",
+        "N3167.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1095,
+    "type": "SetNode",
+    "order": 98,
+    "var": "Path_USER_MESSAGE",
+    "in": {
+      "STRING": {
+        "from": "N1096.combined_string"
+      }
+    }
+  },
+  {
+    "id": 351,
+    "type": "SetNode",
+    "order": 99,
+    "var": "LTM_as_JSON",
+    "in": {
+      "STRING": {
+        "from": "N350.json_string"
+      }
+    }
+  },
+  {
+    "id": 345,
+    "type": "SetNode",
+    "order": 100,
+    "var": "OLDEST_STM",
+    "in": {
+      "STRING": {
+        "from": "N348.key/value_json"
+      }
+    }
+  },
+  {
+    "id": 1065,
+    "type": "File_Read",
+    "order": 101,
+    "in": {
+      "file_path": {
+        "from": "N1066.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1069.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1068,
+    "type": "SetNode",
+    "order": 102,
+    "var": "Path_HEARTBEAT",
+    "in": {
+      "STRING": {
+        "from": "N1066.combined_string"
+      }
+    }
+  },
+  {
+    "id": 59,
+    "type": "SetNode",
+    "order": 103,
+    "var": "Path_HEARTBEAT_SCHEDULE",
+    "in": {
+      "STRING": {
+        "from": "N89.combined_string"
+      }
+    }
+  },
+  {
+    "id": 250,
+    "type": "File_Read",
+    "order": 104,
+    "in": {
+      "file_path": {
+        "from": "N89.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N58.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1129,
+    "type": "SetNode",
+    "order": 105,
+    "var": "Path_LLM_MESSAGE",
+    "in": {
+      "STRING": {
+        "from": "N1131.combined_string"
+      }
+    }
+  },
+  {
+    "id": 1313,
+    "type": "SetNode",
+    "order": 106,
+    "var": "Post_VARS",
+    "in": {
+      "STRING": {
+        "from": "N1303.file_text"
+      }
+    }
+  },
+  {
+    "id": 1467,
+    "type": "File_Read",
+    "order": 107,
+    "in": {
+      "file_path": {
+        "from": "N1469.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1471.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1470,
+    "type": "SetNode",
+    "order": 108,
+    "var": "Path_RESTRICTED_COMMANDS",
+    "in": {
+      "STRING": {
+        "from": "N1469.combined_string"
+      }
+    }
+  },
+  {
+    "id": 61,
+    "type": "SetNode",
+    "order": 109,
+    "var": "Path_STM",
+    "in": {
+      "STRING": {
+        "from": "N96.combined_string"
+      }
+    }
+  },
+  {
+    "id": 166,
+    "type": "File_Read",
+    "order": 110,
+    "in": {
+      "file_path": {
+        "from": "N96.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N60.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1527,
+    "type": "File_Read",
+    "order": 111,
+    "in": {
+      "file_path": {
+        "from": "N1529.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1531.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1530,
+    "type": "SetNode",
+    "order": 112,
+    "var": "Path_RECALLED",
+    "in": {
+      "STRING": {
+        "from": "N1529.combined_string"
+      }
+    }
+  },
+  {
+    "id": 165,
+    "type": "File_Read",
+    "order": 113,
+    "in": {
+      "file_path": {
+        "from": "N95.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N254.STRING"
+      ]
+    }
+  },
+  {
+    "id": 253,
+    "type": "SetNode",
+    "order": 114,
+    "var": "Path_LAST_RESPONSES",
+    "in": {
+      "STRING": {
+        "from": "N95.combined_string"
+      }
+    }
+  },
+  {
+    "id": 3029,
+    "type": "SetNode",
+    "order": 115,
+    "var": "OLDEST_LAST_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N3028.key/value_json"
+      }
+    }
+  },
+  {
+    "id": 173,
+    "type": "File_Read",
+    "order": 116,
+    "in": {
+      "file_path": {
+        "from": "N111.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N295.STRING"
+      ]
+    }
+  },
+  {
+    "id": 171,
+    "type": "File_Read",
+    "order": 117,
+    "in": {
+      "file_path": {
+        "from": "N118.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N128.STRING"
+      ]
+    }
+  },
+  {
+    "id": 172,
+    "type": "File_Read",
+    "order": 118,
+    "in": {
+      "file_path": {
+        "from": "N120.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N294.STRING"
+      ]
+    }
+  },
+  {
+    "id": 217,
+    "type": "File_Read",
+    "order": 119,
+    "in": {
+      "file_path": {
+        "from": "N218.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N297.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1099,
+    "type": "File_Read",
+    "order": 120,
+    "in": {
+      "file_path": {
+        "from": "N1101.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1100.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1136,
+    "type": "File_Read",
+    "order": 121,
+    "in": {
+      "file_path": {
+        "from": "N1137.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1135.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1848,
+    "type": "File_Read",
+    "order": 122,
+    "in": {
+      "file_path": {
+        "from": "N1849.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1850.STRING"
+      ]
+    }
+  },
+  {
+    "id": 2153,
+    "type": "File_Read",
+    "order": 123,
+    "in": {
+      "file_path": {
+        "from": "N2154.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N2155.STRING"
+      ]
+    }
+  },
+  {
+    "id": 2849,
+    "type": "File_Read",
+    "order": 124,
+    "in": {
+      "file_path": {
+        "from": "N2851.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N2850.STRING"
+      ]
+    }
+  },
+  {
+    "id": 3092,
+    "type": "File_Read",
+    "order": 125,
+    "in": {
+      "file_path": {
+        "from": "N3093.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N3094.STRING"
+      ]
+    }
+  },
+  {
+    "id": 3183,
+    "type": "SetNode",
+    "order": 126,
+    "var": "SLEEP_VALUE",
+    "in": {
+      "STRING": {
+        "from": "N3182.value_json"
+      }
+    }
+  },
+  {
+    "id": 3261,
+    "type": "SetNode",
+    "order": 127,
+    "var": "Path_ASSISTANT_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N3260.combined_string"
+      }
+    }
+  },
+  {
+    "id": 106,
+    "type": "SetNode",
+    "order": 128,
+    "var": "Path_prompts",
+    "in": {
+      "STRING": {
+        "from": "N103.combined_string"
+      }
+    }
+  },
+  {
+    "id": 570,
+    "type": "SetNode",
+    "order": 129,
+    "var": "Path_logs",
+    "in": {
+      "STRING": {
+        "from": "N569.combined_string"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N777.text_1",
+        "N780.text_1"
+      ]
+    }
+  },
+  {
+    "id": 571,
+    "type": "Prompt_Combine",
+    "order": 130,
+    "in": {
+      "text_1": {
+        "from": "N569.combined_string"
+      },
+      "text_2": "log_prompt_injection.log"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "log_prompt_injection.log"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N572.STRING"
+      ]
+    }
+  },
+  {
+    "id": 375,
+    "type": "File_Read",
+    "order": 131,
+    "in": {
+      "file_path": {
+        "from": "N371.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N1054.STRING"
+      ]
+    }
+  },
+  {
+    "id": 1053,
+    "type": "SetNode",
+    "order": 132,
+    "var": "Path_VARS",
+    "in": {
+      "STRING": {
+        "from": "N371.combined_string"
+      }
+    }
+  },
+  {
+    "id": 1081,
+    "type": "SetNode",
+    "order": 133,
+    "var": "Path_workspace",
+    "in": {
+      "STRING": {
+        "from": "N1080.combined_string"
+      }
+    }
+  },
+  {
+    "id": 108,
+    "type": "SetNode",
+    "order": 134,
+    "var": "IDENTITY_SOUL",
+    "in": {
+      "STRING": {
+        "from": "N176.file_text"
+      }
+    }
+  },
+  {
+    "id": 483,
+    "type": "SetNode",
+    "order": 135,
+    "var": "TOOLS_json",
+    "in": {
+      "STRING": {
+        "from": "N481.file_text"
+      }
+    }
+  },
+  {
+    "id": 2900,
+    "type": "JSON_TO_Markdown",
+    "order": 136,
+    "in": {
+      "json_input": {
+        "from": "N481.file_text"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2890.STRING"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "type": "SetNode",
+    "order": 137,
+    "var": "LTM",
+    "in": {
+      "STRING": {
+        "from": "N164.file_text"
+      }
+    }
+  },
+  {
+    "id": 98,
+    "type": "SetNode",
+    "order": 138,
+    "var": "LTM_SUMMARY",
+    "in": {
+      "STRING": {
+        "from": "N167.file_text"
+      }
+    }
+  },
+  {
+    "id": 892,
+    "type": "SetNode",
+    "order": 139,
+    "var": "TASK_REQUEST",
+    "in": {
+      "STRING": {
+        "from": "N3163.file_text"
+      }
+    }
+  },
+  {
+    "id": 1088,
+    "type": "SetNode",
+    "order": 140,
+    "var": "USER",
+    "in": {
+      "STRING": {
+        "from": "N1084.file_text"
+      }
+    }
+  },
+  {
+    "id": 1106,
+    "type": "JSON_Read",
+    "order": 141,
+    "in": {
+      "json_input": {
+        "from": "N1094.file_text"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N1097.STRING"
+      ]
+    }
+  },
+  {
+    "id": 3167,
+    "type": "SetNode",
+    "order": 142,
+    "var": "USER_ALL_MESSAGES",
+    "in": {
+      "STRING": {
+        "from": "N1094.file_text"
+      }
+    }
+  },
+  {
+    "id": 1069,
+    "type": "SetNode",
+    "order": 143,
+    "var": "HEARTBEAT",
+    "in": {
+      "STRING": {
+        "from": "N1065.file_text"
+      }
+    }
+  },
+  {
+    "id": 58,
+    "type": "SetNode",
+    "order": 144,
+    "var": "HEARTBEAT_SCHEDULE",
+    "in": {
+      "STRING": {
+        "from": "N250.file_text"
+      }
+    }
+  },
+  {
+    "id": 1471,
+    "type": "SetNode",
+    "order": 145,
+    "var": "RESTRICTED_COMMANDS",
+    "in": {
+      "STRING": {
+        "from": "N1467.file_text"
+      }
+    }
+  },
+  {
+    "id": 60,
+    "type": "SetNode",
+    "order": 146,
+    "var": "STM",
+    "in": {
+      "STRING": {
+        "from": "N166.file_text"
+      }
+    }
+  },
+  {
+    "id": 1531,
+    "type": "SetNode",
+    "order": 147,
+    "var": "RECALLED",
+    "in": {
+      "STRING": {
+        "from": "N1527.file_text"
+      }
+    }
+  },
+  {
+    "id": 254,
+    "type": "SetNode",
+    "order": 148,
+    "var": "LAST_RESPONSES",
+    "in": {
+      "STRING": {
+        "from": "N165.file_text"
+      }
+    }
+  },
+  {
+    "id": 295,
+    "type": "SetNode",
+    "order": 149,
+    "var": "PmptSTMCreation",
+    "in": {
+      "STRING": {
+        "from": "N173.file_text"
+      }
+    }
+  },
+  {
+    "id": 128,
+    "type": "SetNode",
+    "order": 150,
+    "var": "PmptInjEval",
+    "in": {
+      "STRING": {
+        "from": "N171.file_text"
+      }
+    }
+  },
+  {
+    "id": 294,
+    "type": "SetNode",
+    "order": 151,
+    "var": "PmptMain",
+    "in": {
+      "STRING": {
+        "from": "N172.file_text"
+      }
+    }
+  },
+  {
+    "id": 297,
+    "type": "SetNode",
+    "order": 152,
+    "var": "PmptLTMCreation",
+    "in": {
+      "STRING": {
+        "from": "N217.file_text"
+      }
+    }
+  },
+  {
+    "id": 1100,
+    "type": "SetNode",
+    "order": 153,
+    "var": "PmptToolSuggestion",
+    "in": {
+      "STRING": {
+        "from": "N1099.file_text"
+      }
+    }
+  },
+  {
+    "id": 1135,
+    "type": "SetNode",
+    "order": 154,
+    "var": "PmptHeatbeat",
+    "in": {
+      "STRING": {
+        "from": "N1136.file_text"
+      }
+    }
+  },
+  {
+    "id": 1850,
+    "type": "SetNode",
+    "order": 155,
+    "var": "PmptSecurity",
+    "in": {
+      "STRING": {
+        "from": "N1848.file_text"
+      }
+    }
+  },
+  {
+    "id": 2155,
+    "type": "SetNode",
+    "order": 156,
+    "var": "PmptLTMSummaryEdit",
+    "in": {
+      "STRING": {
+        "from": "N2153.file_text"
+      }
+    }
+  },
+  {
+    "id": 2850,
+    "type": "SetNode",
+    "order": 157,
+    "var": "PmptLTMSaveEval",
+    "in": {
+      "STRING": {
+        "from": "N2849.file_text"
+      }
+    }
+  },
+  {
+    "id": 3094,
+    "type": "SetNode",
+    "order": 158,
+    "var": "PmptImportance",
+    "in": {
+      "STRING": {
+        "from": "N3092.file_text"
+      }
+    }
+  },
+  {
+    "id": 777,
+    "type": "Prompt_Combine",
+    "order": 159,
+    "in": {
+      "text_1": {
+        "from": "N570.STRING"
+      },
+      "text_2": "log_tool_calls.log"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "log_tool_calls.log"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N778.STRING"
+      ]
+    }
+  },
+  {
+    "id": 780,
+    "type": "Prompt_Combine",
+    "order": 160,
+    "in": {
+      "text_1": {
+        "from": "N570.STRING"
+      },
+      "text_2": "log_unauthorised_call.log"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "log_unauthorised_call.log"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N779.STRING"
+      ]
+    }
+  },
+  {
+    "id": 572,
+    "type": "SetNode",
+    "order": 161,
+    "var": "Path_Log_Prompt_Inject",
+    "in": {
+      "STRING": {
+        "from": "N571.combined_string"
+      }
+    }
+  },
+  {
+    "id": 1054,
+    "type": "SetNode",
+    "order": 162,
+    "var": "VARS",
+    "in": {
+      "STRING": {
+        "from": "N375.file_text"
+      }
+    }
+  },
+  {
+    "id": 2890,
+    "type": "SetNode",
+    "order": 163,
+    "var": "TOOLS",
+    "in": {
+      "STRING": {
+        "from": "N2900.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 1097,
+    "type": "SetNode",
+    "order": 164,
+    "var": "USER_MESSAGE",
+    "in": {
+      "STRING": {
+        "from": "N1106.value_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N3314.any"
+      ]
+    }
+  },
+  {
+    "id": 778,
+    "type": "SetNode",
+    "order": 165,
+    "var": "Path_Log_Tool_Calls",
+    "in": {
+      "STRING": {
+        "from": "N777.combined_string"
+      }
+    }
+  },
+  {
+    "id": 779,
+    "type": "SetNode",
+    "order": 166,
+    "var": "Path_Log_Unauthorised_Call",
+    "in": {
+      "STRING": {
+        "from": "N780.combined_string"
+      }
+    }
+  },
+  {
+    "id": 3314,
+    "type": "easy isNone",
+    "order": 167,
+    "in": {
+      "any": {
+        "from": "N1097.STRING"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N3315.any"
+      ]
+    }
+  },
+  {
+    "id": 3315,
+    "type": "easy isNone",
+    "order": 168,
+    "in": {
+      "any": {
+        "from": "N3314.boolean"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N3171.continue"
+      ]
+    }
+  },
+  {
+    "id": 3171,
+    "type": "easy blocker",
+    "order": 169,
+    "in": {
+      "in": {
+        "from": "N1096.combined_string"
+      },
+      "continue": {
+        "from": "N3315.boolean"
+      }
+    },
+    "out": {
+      "out": [
+        "N2277.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2277,
+    "type": "File_Write",
+    "order": 170,
+    "in": {
+      "file_path": {
+        "from": "N3171.out"
+      },
+      "text_input": {
+        "from": "N2276.json_string"
+      },
+      "mode": "overwrite"
+    }
+  }
+]

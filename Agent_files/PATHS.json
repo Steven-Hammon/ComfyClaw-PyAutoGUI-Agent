@@ -1,0 +1,32 @@
+{
+  "CORE_PATHS": {
+    "VARS_PATH": "\\VARS.json",
+    "IDENTITY_PATH": "\\IDENTITY.md",
+    "AGENT_STATE_PATH": "\\state\\AGENT_STATE.json",
+    "LAST_RESPONSES_PATH": "\\memory\\LAST_RESPONSES.json",
+    "LAST_RESPONSES_SUB_PATH": "\\memory\\LAST_RESPONSES_SUB.json",
+    "STM_PATH": "\\memory\\STM.json",
+    "STM_SUB_PATH": "\\memory\\STM_SUB.json",
+    "LTM_PATH": "\\memory\\LTM.json",
+    "LTM_RECALL_TALLY_PATH": "\\memory\\LTM_RECALL_TALLY.json",
+    "CONSCIOUS_PROMPT_PATH": "\\prompts\\Conscious.md",
+    "PLANNER_PROMPT_PATH": "\\prompts\\Planner.md",
+    "LTM_QUERY_PROMPT_PATH": "\\prompts\\LTM_Query.md",
+    "THINKER_PROMPT_PATH": "\\prompts\\Thinker.md",
+    "EMOTION_ROLE_PROMPT_PATH": "\\prompts\\Emotion_Role.md",
+    "STM_SUMMARISER_PROMPT_PATH": "\\prompts\\STM_Summariser.md",
+    "LTM_CREATOR_PROMPT_PATH": "\\prompts\\LTM_Creator.md",
+    "CURRENT_IMAGE_PATH": "\\media\\current\\current.png"
+  },
+  "RESOURCE_PATHS": {
+    "PYAUTOGUI_ASSETS_DIR": "\\media\\pyautogui_assets",
+    "PYAUTOGUI_BG_PATH": "\\media\\pyautogui_assets\\bg_img1080p.png",
+    "PYAUTOGUI_OVERLAY_PATH": "\\media\\pyautogui_assets\\overlay_img1080p.png",
+    "PYAUTOGUI_CURSOR_PATH": "\\media\\pyautogui_assets\\cursor_img1080p.png",
+    "PYAUTOGUI_SMALL_CURSOR_PATH": "\\media\\pyautogui_assets\\cursor.png",
+    "LOGS_DIR": "\\logs",
+    "WORKSPACE_DIR": "\\Workspace",
+    "TODO_LIST_PATH": "\\Workspace\\ToDo_List.md",
+    "DOWNLOADS_DIR": "\\Workspace\\Downloads"
+  }
+}

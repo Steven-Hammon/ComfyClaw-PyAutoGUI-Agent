@@ -1,0 +1,530 @@
+[
+  {
+    "id": 1389,
+    "type": "GetNode",
+    "order": 0,
+    "var": "Embedding_Model",
+    "out": {
+      "EMBEDDING_PROVIDER": [
+        "N1406.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 1388,
+    "type": "GetNode",
+    "order": 1,
+    "var": "LTM",
+    "out": {
+      "STRING": [
+        "N1406.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 1508,
+    "type": "Label (rgthree)",
+    "order": 2
+  },
+  {
+    "id": 1559,
+    "type": "GetNode",
+    "order": 3,
+    "var": "RECALLED",
+    "out": {
+      "STRING": [
+        "N1564.json_destination"
+      ]
+    }
+  },
+  {
+    "id": 2701,
+    "type": "Label (rgthree)",
+    "order": 4
+  },
+  {
+    "id": 1562,
+    "type": "GetNode",
+    "order": 5,
+    "var": "Path_RECALLED",
+    "out": {
+      "STRING": [
+        "N1561.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2435,
+    "type": "Label (rgthree)",
+    "order": 6
+  },
+  {
+    "id": 1234,
+    "type": "GetNode",
+    "order": 7,
+    "var": "Path_LLM_MESSAGE",
+    "out": {
+      "STRING": [
+        "N1233.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3263,
+    "type": "GetNode",
+    "order": 8,
+    "var": "Path_ASSISTANT_RESPONSE",
+    "out": {
+      "STRING": [
+        "N3262.file_path",
+        "N3262.success_text"
+      ]
+    }
+  },
+  {
+    "id": 3320,
+    "type": "easy string",
+    "order": 9,
+    "in": {
+      "value": "tool call response from the conscious LLM"
+    },
+    "out": {
+      "string": [
+        "N1247.json_input",
+        "N2702.json_input"
+      ]
+    }
+  },
+  {
+    "id": 1567,
+    "type": "Label (rgthree)",
+    "order": 10
+  },
+  {
+    "id": 1247,
+    "type": "JSON_Read",
+    "order": 12,
+    "in": {
+      "json_input": {
+        "from": "N3320.string"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N1227.input_string"
+      ]
+    }
+  },
+  {
+    "id": 2702,
+    "type": "JSON_Read",
+    "order": 13,
+    "in": {
+      "json_input": {
+        "from": "N3320.string"
+      },
+      "index": 1,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N2698.text_1",
+        "N1486.text_1",
+        "N3319.input"
+      ]
+    }
+  },
+  {
+    "id": 1227,
+    "type": "Route",
+    "order": 14,
+    "in": {
+      "input_string": {
+        "from": "N1247.value_text"
+      },
+      "default_branch": 4
+    },
+    "dynamic": {
+      "branches": [
+        {
+          "left": "equals",
+          "right": "SEND_MESSAGE"
+        },
+        {
+          "left": "equals",
+          "right": "SEARCH_LTM"
+        },
+        {
+          "left": "contains",
+          "right": "SLEEP"
+        }
+      ]
+    },
+    "out": {
+      "branch_1": [
+        "N2699.input"
+      ],
+      "branch_2": [
+        "N2697.input"
+      ],
+      "branch_3": [
+        "N2712.text2"
+      ],
+      "branch_4": [
+        "N3317.text_1"
+      ],
+      "index_output": [
+        "N3237.a"
+      ]
+    }
+  },
+  {
+    "id": 3319,
+    "type": "Trigger",
+    "order": 15,
+    "in": {
+      "input": {
+        "from": "N2702.value_text"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N3317.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2699,
+    "type": "Trigger",
+    "order": 16,
+    "in": {
+      "input": {
+        "from": "N1227.branch_1"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N2698.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2697,
+    "type": "Trigger",
+    "order": 17,
+    "in": {
+      "input": {
+        "from": "N1227.branch_2"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N1486.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3237,
+    "type": "easy mathInt",
+    "order": 18,
+    "in": {
+      "a": {
+        "from": "N1227.index_output"
+      },
+      "b": 1,
+      "operation": "subtract"
+    },
+    "out": {
+      "INT": [
+        "N2712.index"
+      ]
+    }
+  },
+  {
+    "id": 3317,
+    "type": "Prompt_Combine",
+    "order": 19,
+    "in": {
+      "text_1": {
+        "from": "N1227.branch_4"
+      },
+      "text_2": {
+        "from": "N3319.trigger_string"
+      },
+      "text_3": "This is a complex process to deal with security risk tools. It has been ommited from this section in order to keep the complexity separate, to ensure this section is way easier to understand. See Agent_part-security_toolcall_processing0-01.json and Agent_part-toolcall_prompt_injection_security0-01.json to understand what goes into this branch."
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "This is a complex process to deal with security risk tools. It has been ommited from this section in order to keep the complexity separate, to ensure this section is way easier to understand. See Agent_part-security_toolcall_processing0-01.json and Agent_part-toolcall_prompt_injection_security0-01.json to understand what goes into this branch."
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2712.text3"
+      ]
+    }
+  },
+  {
+    "id": 2698,
+    "type": "Prompt_Combine",
+    "order": 20,
+    "in": {
+      "text_1": {
+        "from": "N2702.value_text"
+      },
+      "text_2": {
+        "from": "N2699.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1233.text_input",
+        "N3262.text_input"
+      ]
+    }
+  },
+  {
+    "id": 1486,
+    "type": "Prompt_Combine",
+    "order": 21,
+    "in": {
+      "text_1": {
+        "from": "N2702.value_text"
+      },
+      "text_2": {
+        "from": "N2697.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1406.query_text"
+      ]
+    }
+  },
+  {
+    "id": 1233,
+    "type": "File_Write",
+    "order": 22,
+    "in": {
+      "file_path": {
+        "from": "N1234.STRING"
+      },
+      "text_input": {
+        "from": "N2698.combined_string"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 3262,
+    "type": "File_Write",
+    "order": 23,
+    "in": {
+      "file_path": {
+        "from": "N3263.STRING"
+      },
+      "text_input": {
+        "from": "N2698.combined_string"
+      },
+      "mode": "overwrite",
+      "success_text": {
+        "from": "N3263.STRING"
+      }
+    },
+    "out": {
+      "output_text": [
+        "N2712.text0"
+      ]
+    }
+  },
+  {
+    "id": 1406,
+    "type": "Embedding_Query",
+    "order": 24,
+    "in": {
+      "embedding_provider": {
+        "from": "N1389.EMBEDDING_PROVIDER"
+      },
+      "embedding_bundle_string": {
+        "from": "N1388.STRING"
+      },
+      "query_text": {
+        "from": "N1486.combined_string"
+      },
+      "top_k": 1,
+      "timeout": 30
+    },
+    "out": {
+      "results_json_string": [
+        "N1839.json_input"
+      ]
+    }
+  },
+  {
+    "id": 1839,
+    "type": "Embedding_Query_To_JSON",
+    "order": 25,
+    "in": {
+      "json_input": {
+        "from": "N1406.results_json_string"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N1564.json_source",
+        "N2963.json_input"
+      ]
+    }
+  },
+  {
+    "id": 1564,
+    "type": "JSON_Tally_Found_Keys",
+    "order": 26,
+    "in": {
+      "json_source": {
+        "from": "N1839.json_output"
+      },
+      "json_destination": {
+        "from": "N1559.STRING"
+      },
+      "sub_key_path": "MEMORY_IMPORTANCE"
+    },
+    "out": {
+      "json_output": [
+        "N1561.text_input"
+      ]
+    }
+  },
+  {
+    "id": 2963,
+    "type": "JSON_TO_Markdown",
+    "order": 27,
+    "in": {
+      "json_input": {
+        "from": "N1839.json_output"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2712.text1"
+      ]
+    }
+  },
+  {
+    "id": 1561,
+    "type": "File_Write",
+    "order": 28,
+    "in": {
+      "file_path": {
+        "from": "N1562.STRING"
+      },
+      "text_input": {
+        "from": "N1564.json_output"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 2712,
+    "type": "easy textIndexSwitch",
+    "order": 29,
+    "in": {
+      "text0": {
+        "from": "N3262.output_text"
+      },
+      "text1": {
+        "from": "N2963.markdown_output"
+      },
+      "index": {
+        "from": "N3237.INT"
+      },
+      "text2": {
+        "from": "N1227.branch_3"
+      },
+      "text3": {
+        "from": "N3317.combined_string"
+      }
+    },
+    "out": {
+      "text": [
+        "N2791.input",
+        "N2771.STRING"
+      ]
+    }
+  },
+  {
+    "id": 2791,
+    "type": "Trigger",
+    "order": 30,
+    "in": {
+      "input": {
+        "from": "N2712.text"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N3321.text_1"
+      ]
+    }
+  },
+  {
+    "id": 2771,
+    "type": "SetNode",
+    "order": 31,
+    "var": "TOOL_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N2712.text"
+      }
+    }
+  },
+  {
+    "id": 3321,
+    "type": "Prompt_Combine",
+    "order": 32,
+    "in": {
+      "text_1": {
+        "from": "N2791.trigger_string"
+      },
+      "text_2": "Now that the toolcall has been processed, trigger the rest of the workflow to update things like the short and Long Term memory as well as any sunconcious preperation material like insights or emotional responses to the toolcall results if need be."
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "Now that the toolcall has been processed, trigger the rest of the workflow to update things like the short and Long Term memory as well as any sunconcious preperation material like insights or emotional responses to the toolcall results if need be."
+        }
+      ]
+    }
+  },
+  {
+    "id": 3322,
+    "type": "PrimitiveStringMultiline",
+    "order": 39,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  }
+]

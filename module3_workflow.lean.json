@@ -1,0 +1,128 @@
+[
+  {
+    "id": 14,
+    "type": "PrimitiveString",
+    "order": 0,
+    "in": {
+      "value": "CONSCIOUS_RESPONSE placeholder"
+    },
+    "out": {
+      "STRING": [
+        "N2.string_input"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "Text_Cleaner",
+    "order": 2,
+    "in": {
+      "string_input": {
+        "from": "N14.STRING"
+      },
+      "start_text": "```markdown\n",
+      "end_text": "\n```",
+      "include_start_end": false
+    },
+    "out": {
+      "output_string": [
+        "N5.input_string",
+        "N7.input",
+        "N15.STRING"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "Text_Gate",
+    "order": 3,
+    "in": {
+      "input_string": {
+        "from": "N2.output_string"
+      },
+      "mode": false,
+      "use_override": false
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "ends_with",
+          "right": ")"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N7.boolean"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "Boolean_Output_Switch",
+    "order": 4,
+    "in": {
+      "input": {
+        "from": "N2.output_string"
+      },
+      "boolean": {
+        "from": "N5.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N10.text_2"
+      ],
+      "on_false": [
+        "N12.text_2"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "Prompt_Combine",
+    "order": 5,
+    "in": {
+      "text_1": "Module 4 placeholder: PyAutoGUI Body and Sensory Capture receives this command:\n",
+      "text_2": {
+        "from": "N7.on_true"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "Prompt_Combine",
+    "order": 6,
+    "in": {
+      "text_1": "Module 5 placeholder: Subconscious Planner receives this internal thought/request:\n",
+      "text_2": {
+        "from": "N7.on_false"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "SetNode",
+    "order": 158,
+    "var": "NEW_CONSCIOUS_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N2.output_string"
+      }
+    }
+  }
+]

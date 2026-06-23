@@ -1,0 +1,699 @@
+[
+  {
+    "id": 2,
+    "type": "GetNode",
+    "order": 0,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N11.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 1,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N11.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "GetNode",
+    "order": 2,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N10.text_14"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "GetNode",
+    "order": 3,
+    "var": "THINKER_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N10.text_18"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "GetNode",
+    "order": 4,
+    "var": "STM_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N10.text_12"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "GetNode",
+    "order": 5,
+    "var": "RECALLED_LTM_JSON",
+    "out": {
+      "STRING": [
+        "N10.text_10"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 6,
+    "in": {
+      "value": "CONSCIOUS_THOUGHT placeholder from Module 8 handoff"
+    },
+    "out": {
+      "STRING": [
+        "N10.text_16"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 7,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N32.json_input"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "GetNode",
+    "order": 8,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "*": [
+        "N20.text_2",
+        "N25.text_2"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 9,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N22.file_path",
+        "N29.file_path"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "type": "JSON_to_outputs",
+    "order": 10,
+    "in": {
+      "json_input": {
+        "from": "N5.STRING"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N10.text_2"
+      ],
+      "output_1": [
+        "N10.text_4"
+      ],
+      "output_2": [
+        "N10.text_6"
+      ],
+      "output_3": [
+        "N10.text_8"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "Prompt_Combine",
+    "order": 11,
+    "in": {
+      "text_1": "PURPOSE:\n",
+      "text_2": {
+        "from": "N32.output_0"
+      },
+      "text_3": "\n\nCURRENT_GOAL:\n",
+      "text_4": {
+        "from": "N32.output_1"
+      },
+      "text_5": "\n\nCURRENT_STEP:\n",
+      "text_6": {
+        "from": "N32.output_2"
+      },
+      "text_7": "\n\nEMOTION:\n",
+      "text_8": {
+        "from": "N32.output_3"
+      },
+      "text_9": "\n\nRECALLED_LTM_JSON:\n",
+      "text_10": {
+        "from": "N9.STRING"
+      },
+      "text_11": "\n\nShort Term Memory (STM):\n",
+      "text_12": {
+        "from": "N7.STRING"
+      },
+      "text_13": "\n\nLAST_RESPONSES:\n",
+      "text_14": {
+        "from": "N8.STRING"
+      },
+      "text_15": "\n\nCONSCIOUS_THOUGHT:\n",
+      "text_16": {
+        "from": "N1.STRING"
+      },
+      "text_17": "\n\nReturn only one strict JSON object. No markdown fences. Allowed TOOL values are USE_TEXT or GENERATE_IMAGE. CONTENT must be no more than 30 words.\n",
+      "text_18": {
+        "from": "N4.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nCURRENT_GOAL:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nCURRENT_STEP:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nEMOTION:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nRECALLED_LTM_JSON:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nShort Term Memory (STM):\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nCONSCIOUS_THOUGHT:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nReturn only one strict JSON object. No markdown fences. Allowed TOOL values are USE_TEXT or GENERATE_IMAGE. CONTENT must be no more than 30 words.\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N11.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "LLMCall",
+    "order": 12,
+    "in": {
+      "llm_provider": {
+        "from": "N2.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N10.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N3.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N12.string_input"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "JSON_Cleaner",
+    "order": 13,
+    "in": {
+      "string_input": {
+        "from": "N11.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N14.json_input",
+        "N15.json_input"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "JSON_Read",
+    "order": 14,
+    "in": {
+      "json_input": {
+        "from": "N12.json_string"
+      },
+      "key_path": "TOOL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N17.input_string"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "JSON_Read",
+    "order": 15,
+    "in": {
+      "json_input": {
+        "from": "N12.json_string"
+      },
+      "key_path": "CONTENT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N16.string_input",
+        "N36.text_2"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "Route",
+    "order": 16,
+    "in": {
+      "input_string": {
+        "from": "N14.value_text"
+      },
+      "default_branch": 1
+    },
+    "dynamic": {
+      "branches": [
+        {
+          "left": "contains",
+          "right": "USE_TEXT"
+        },
+        {
+          "left": "contains",
+          "right": "GENERATE_IMAGE"
+        }
+      ]
+    },
+    "out": {
+      "branch_1": [
+        "N19.input"
+      ],
+      "branch_2": [
+        "N24.input"
+      ],
+      "index_output": [
+        "N18.a"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "type": "String_To_Escaped_JSON",
+    "order": 17,
+    "in": {
+      "string_input": {
+        "from": "N15.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N21.value_text",
+        "N26.value_text"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "Trigger",
+    "order": 18,
+    "in": {
+      "input": {
+        "from": "N17.branch_1"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N20.text_1"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "type": "Trigger",
+    "order": 19,
+    "in": {
+      "input": {
+        "from": "N17.branch_2"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N36.text_1"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "type": "easy mathInt",
+    "order": 20,
+    "in": {
+      "a": {
+        "from": "N17.index_output"
+      },
+      "b": 1,
+      "operation": "subtract"
+    },
+    "out": {
+      "INT": [
+        "N34.input_0"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "type": "Prompt_Combine",
+    "order": 21,
+    "in": {
+      "text_1": {
+        "from": "N19.trigger_string"
+      },
+      "text_2": {
+        "from": "N33.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N21.json_input"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "type": "Prompt_Combine",
+    "order": 22,
+    "in": {
+      "text_1": {
+        "from": "N24.trigger_string"
+      },
+      "text_2": {
+        "from": "N15.value_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N35.text_1"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "type": "Reroute",
+    "order": 23,
+    "in": {
+      "input_0": {
+        "from": "N18.INT"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N30.index"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "type": "JSON_Edit",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N20.combined_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": {
+        "from": "N16.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N22.text_input"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "type": "Prompt_Combine",
+    "order": 25,
+    "in": {
+      "text_1": {
+        "from": "N36.combined_string"
+      },
+      "text_2": "Image generator generates an image and overwites the current.png. "
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "Image generator generates an image and overwites the current.png. "
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N37.input"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "type": "File_Write",
+    "order": 26,
+    "in": {
+      "file_path": {
+        "from": "N6.STRING"
+      },
+      "text_input": {
+        "from": "N21.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N30.value0"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "type": "Trigger",
+    "order": 27,
+    "in": {
+      "input": {
+        "from": "N35.combined_string"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N25.text_1"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "type": "Prompt_Combine",
+    "order": 28,
+    "in": {
+      "text_1": {
+        "from": "N37.trigger_string"
+      },
+      "text_2": {
+        "from": "N33.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N26.json_input"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "type": "JSON_Edit",
+    "order": 29,
+    "in": {
+      "json_input": {
+        "from": "N25.combined_string"
+      },
+      "key_path": "IMAGE_DESCRIPTION_OR_PROMPT",
+      "value_text": {
+        "from": "N16.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N27.json_input"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "type": "JSON_Edit",
+    "order": 30,
+    "in": {
+      "json_input": {
+        "from": "N26.json_string"
+      },
+      "key_path": "OCR",
+      "value_text": "Imagined"
+    },
+    "out": {
+      "json_string": [
+        "N28.json_input"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "type": "JSON_Edit",
+    "order": 31,
+    "in": {
+      "json_input": {
+        "from": "N27.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I imagined this image. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N29.text_input"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "File_Write",
+    "order": 32,
+    "in": {
+      "file_path": {
+        "from": "N6.STRING"
+      },
+      "text_input": {
+        "from": "N28.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N30.value1"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "type": "easy anythingIndexSwitch",
+    "order": 33,
+    "in": {
+      "value0": {
+        "from": "N22.output_text"
+      },
+      "value1": {
+        "from": "N29.output_text"
+      },
+      "index": {
+        "from": "N34.output_0"
+      }
+    },
+    "out": {
+      "value": [
+        "N31.*"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "type": "SetNode",
+    "order": 34,
+    "var": "To last responses, STM and LTM",
+    "in": {
+      "*": {
+        "from": "N30.value"
+      }
+    }
+  }
+]

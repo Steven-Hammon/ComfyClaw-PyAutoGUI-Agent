@@ -1,0 +1,10378 @@
+[
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 0,
+    "var": "PATHS_PATH",
+    "out": {
+      "STRING": [
+        "N7.file_path"
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "type": "GetNode",
+    "order": 1,
+    "var": "LTM_CREATOR_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N120.file_path"
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "type": "GetNode",
+    "order": 2,
+    "var": "STM_SUMMARISER_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N117.file_path"
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "type": "GetNode",
+    "order": 3,
+    "var": "EMOTION_ROLE_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N114.file_path"
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "type": "GetNode",
+    "order": 4,
+    "var": "THINKER_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N111.file_path"
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "type": "GetNode",
+    "order": 5,
+    "var": "LTM_QUERY_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N108.file_path"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "type": "GetNode",
+    "order": 6,
+    "var": "PLANNER_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N105.file_path"
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "type": "GetNode",
+    "order": 7,
+    "var": "STM_PATH",
+    "out": {
+      "STRING": [
+        "N93.file_path"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "type": "GetNode",
+    "order": 8,
+    "var": "IDENTITY_PATH",
+    "out": {
+      "STRING": [
+        "N84.file_path"
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "type": "GetNode",
+    "order": 9,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N87.file_path"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "type": "GetNode",
+    "order": 10,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N90.file_path"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "type": "GetNode",
+    "order": 11,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N62.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 12,
+    "var": "ROOT_PATH",
+    "out": {
+      "STRING": [
+        "N165.input_0",
+        "N168.input_0"
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "type": "GetNode",
+    "order": 13,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N123.json_input"
+      ]
+    }
+  },
+  {
+    "id": 149,
+    "type": "GetNode",
+    "order": 14,
+    "var": "SUBCONSCIOUS_LLM_MODEL",
+    "out": {
+      "STRING": [
+        "N150.model_name"
+      ]
+    }
+  },
+  {
+    "id": 152,
+    "type": "GetNode",
+    "order": 15,
+    "var": "EMBEDDING_MODEL",
+    "out": {
+      "STRING": [
+        "N153.model_name"
+      ]
+    }
+  },
+  {
+    "id": 145,
+    "type": "GetNode",
+    "order": 16,
+    "var": "OLLAMA_BASE_URL",
+    "out": {
+      "STRING": [
+        "N147.ollama_base_url",
+        "N150.ollama_base_url"
+      ]
+    }
+  },
+  {
+    "id": 146,
+    "type": "GetNode",
+    "order": 17,
+    "var": "CONSCIOUS_LLM_MODEL",
+    "out": {
+      "STRING": [
+        "N147.model_name"
+      ]
+    }
+  },
+  {
+    "id": 173,
+    "type": "Label (rgthree)",
+    "order": 18
+  },
+  {
+    "id": 169,
+    "type": "Label (rgthree)",
+    "order": 19
+  },
+  {
+    "id": 171,
+    "type": "Label (rgthree)",
+    "order": 20
+  },
+  {
+    "id": 170,
+    "type": "Label (rgthree)",
+    "order": 21
+  },
+  {
+    "id": 246,
+    "type": "GetNode",
+    "order": 22,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N247.file_path"
+      ]
+    }
+  },
+  {
+    "id": 249,
+    "type": "GetNode",
+    "order": 23,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N250.file_path"
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "type": "GetNode",
+    "order": 24,
+    "var": "CONSCIOUS_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N102.file_path"
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "type": "GetNode",
+    "order": 25,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "out": {
+      "STRING": [
+        "N99.file_path"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "type": "GetNode",
+    "order": 26,
+    "var": "LTM_PATH",
+    "out": {
+      "STRING": [
+        "N96.file_path"
+      ]
+    }
+  },
+  {
+    "id": 267,
+    "type": "GetNode",
+    "order": 27,
+    "var": "EMOTION",
+    "out": {
+      "STRING": [
+        "N277.text_4"
+      ]
+    }
+  },
+  {
+    "id": 268,
+    "type": "GetNode",
+    "order": 28,
+    "var": "ROLE",
+    "out": {
+      "STRING": [
+        "N277.text_6"
+      ]
+    }
+  },
+  {
+    "id": 269,
+    "type": "GetNode",
+    "order": 29,
+    "var": "STM_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N277.text_8"
+      ]
+    }
+  },
+  {
+    "id": 270,
+    "type": "GetNode",
+    "order": 30,
+    "var": "LAST_RESPONSES_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N277.text_10"
+      ]
+    }
+  },
+  {
+    "id": 276,
+    "type": "GetNode",
+    "order": 31,
+    "var": "CONSCIOUS_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N274.text_4"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 32,
+    "in": {
+      "value": "C:\\ComfyClaw_Agent_Codex\\Agent_files"
+    },
+    "out": {
+      "STRING": [
+        "N2.STRING"
+      ]
+    }
+  },
+  {
+    "id": 266,
+    "type": "GetNode",
+    "order": 33,
+    "var": "CURRENT_STEP",
+    "out": {
+      "STRING": [
+        "N277.text_2"
+      ]
+    }
+  },
+  {
+    "id": 272,
+    "type": "GetNode",
+    "order": 34,
+    "var": "CONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N271.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 275,
+    "type": "GetNode",
+    "order": 35,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N274.text_2"
+      ]
+    }
+  },
+  {
+    "id": 273,
+    "type": "GetNode",
+    "order": 36,
+    "var": "CURRENT_IMAGE_PATH",
+    "out": {
+      "STRING": [
+        "N271.image_file_path"
+      ]
+    }
+  },
+  {
+    "id": 298,
+    "type": "GetNode",
+    "order": 37,
+    "var": "PYAUTOGUI_OVERLAY_PATH",
+    "out": {
+      "STRING": [
+        "N303.overlay_img_path"
+      ]
+    }
+  },
+  {
+    "id": 299,
+    "type": "GetNode",
+    "order": 38,
+    "var": "PYAUTOGUI_CURSOR_PATH",
+    "out": {
+      "STRING": [
+        "N303.cursor_img_path"
+      ]
+    }
+  },
+  {
+    "id": 300,
+    "type": "GetNode",
+    "order": 39,
+    "var": "PYAUTOGUI_BG_PATH",
+    "out": {
+      "STRING": [
+        "N303.bg_img_path"
+      ]
+    }
+  },
+  {
+    "id": 301,
+    "type": "GetNode",
+    "order": 40,
+    "var": "CURRENT_IMAGE_PATH",
+    "out": {
+      "STRING": [
+        "N293.output_path"
+      ]
+    }
+  },
+  {
+    "id": 302,
+    "type": "GetNode",
+    "order": 41,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N307.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 305,
+    "type": "GetNode",
+    "order": 42,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N304.json_input"
+      ]
+    }
+  },
+  {
+    "id": 306,
+    "type": "GetNode",
+    "order": 43,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N297.file_path"
+      ]
+    }
+  },
+  {
+    "id": 325,
+    "type": "GetNode",
+    "order": 44,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N315.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 326,
+    "type": "GetNode",
+    "order": 45,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N315.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 328,
+    "type": "GetNode",
+    "order": 46,
+    "var": "STM_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N327.text_8"
+      ]
+    }
+  },
+  {
+    "id": 329,
+    "type": "GetNode",
+    "order": 47,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N327.text_10"
+      ]
+    }
+  },
+  {
+    "id": 330,
+    "type": "GetNode",
+    "order": 48,
+    "var": "PLANNER_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N327.text_13"
+      ]
+    }
+  },
+  {
+    "id": 358,
+    "type": "GetNode",
+    "order": 49,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N345.json_input",
+        "N349.json_input",
+        "N357.json_input"
+      ]
+    }
+  },
+  {
+    "id": 344,
+    "type": "GetNode",
+    "order": 50,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N347.file_path",
+        "N351.file_path",
+        "N352.file_path"
+      ]
+    }
+  },
+  {
+    "id": 375,
+    "type": "GetNode",
+    "order": 51,
+    "var": "LTM_MAX_ENTRIES",
+    "out": {
+      "INT": [
+        "N373.a"
+      ]
+    }
+  },
+  {
+    "id": 384,
+    "type": "GetNode",
+    "order": 52,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N415.file_path"
+      ]
+    }
+  },
+  {
+    "id": 386,
+    "type": "GetNode",
+    "order": 53,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N413.file_path"
+      ]
+    }
+  },
+  {
+    "id": 388,
+    "type": "GetNode",
+    "order": 54,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N387.text_2"
+      ]
+    }
+  },
+  {
+    "id": 389,
+    "type": "GetNode",
+    "order": 55,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "out": {
+      "STRING": [
+        "N412.file_path"
+      ]
+    }
+  },
+  {
+    "id": 391,
+    "type": "GetNode",
+    "order": 56,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N411.file_path"
+      ]
+    }
+  },
+  {
+    "id": 393,
+    "type": "GetNode",
+    "order": 57,
+    "var": "VARS_JSON",
+    "out": {
+      "STRING": [
+        "N392.text_2"
+      ]
+    }
+  },
+  {
+    "id": 395,
+    "type": "GetNode",
+    "order": 58,
+    "var": "LTM_PATH",
+    "out": {
+      "STRING": [
+        "N410.file_path"
+      ]
+    }
+  },
+  {
+    "id": 397,
+    "type": "GetNode",
+    "order": 59,
+    "var": "EMBEDDING_PROVIDER",
+    "out": {
+      "EMBEDDING_PROVIDER": [
+        "N406.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 398,
+    "type": "GetNode",
+    "order": 60,
+    "var": "LTM_FORGET_THRESHOLD",
+    "out": {
+      "INT": [
+        "N396.int"
+      ]
+    }
+  },
+  {
+    "id": 401,
+    "type": "GetNode",
+    "order": 61,
+    "var": "LTM_MAX_WINDOW",
+    "out": {
+      "INT": [
+        "N400.b"
+      ]
+    }
+  },
+  {
+    "id": 402,
+    "type": "GetNode",
+    "order": 62,
+    "var": "LTM_MAX_ENTRIES",
+    "out": {
+      "INT": [
+        "N400.a"
+      ]
+    }
+  },
+  {
+    "id": 405,
+    "type": "GetNode",
+    "order": 63,
+    "var": "LTM_RECALL_TALLY_JSON",
+    "out": {
+      "STRING": [
+        "N404.json_source"
+      ]
+    }
+  },
+  {
+    "id": 409,
+    "type": "GetNode",
+    "order": 64,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N382.text_2"
+      ]
+    }
+  },
+  {
+    "id": 376,
+    "type": "GetNode",
+    "order": 65,
+    "var": "LTM_BUNDLE_JSON",
+    "out": {
+      "STRING": [
+        "N377.text_2"
+      ]
+    }
+  },
+  {
+    "id": 416,
+    "type": "GetNode",
+    "order": 66,
+    "var": "CURRENT_STEP",
+    "out": {
+      "STRING": [
+        "N433.text_4"
+      ]
+    }
+  },
+  {
+    "id": 418,
+    "type": "GetNode",
+    "order": 67,
+    "var": "STM_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N433.text_6"
+      ]
+    }
+  },
+  {
+    "id": 422,
+    "type": "GetNode",
+    "order": 68,
+    "var": "LTM_RETRIEVAL_TOP_K",
+    "out": {
+      "INT": [
+        "N421.top_k"
+      ]
+    }
+  },
+  {
+    "id": 423,
+    "type": "GetNode",
+    "order": 69,
+    "var": "EMBEDDING_PROVIDER",
+    "out": {
+      "EMBEDDING_PROVIDER": [
+        "N421.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 425,
+    "type": "GetNode",
+    "order": 70,
+    "var": "LTM_BUNDLE_JSON",
+    "out": {
+      "STRING": [
+        "N421.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 427,
+    "type": "GetNode",
+    "order": 71,
+    "var": "LTM_RECALL_TALLY_JSON",
+    "out": {
+      "STRING": [
+        "N426.json_destination"
+      ]
+    }
+  },
+  {
+    "id": 430,
+    "type": "GetNode",
+    "order": 72,
+    "var": "CURRENT_GOAL",
+    "out": {
+      "STRING": [
+        "N433.text_2"
+      ]
+    }
+  },
+  {
+    "id": 431,
+    "type": "GetNode",
+    "order": 73,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N433.text_8"
+      ]
+    }
+  },
+  {
+    "id": 432,
+    "type": "GetNode",
+    "order": 74,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N424.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 434,
+    "type": "GetNode",
+    "order": 75,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N424.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 420,
+    "type": "GetNode",
+    "order": 76,
+    "var": "LTM_QUERY_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N433.text_11"
+      ]
+    }
+  },
+  {
+    "id": 439,
+    "type": "VAELoader",
+    "order": 77,
+    "in": {
+      "vae_name": "ae.safetensors"
+    },
+    "out": {
+      "VAE": [
+        "N440.vae"
+      ]
+    }
+  },
+  {
+    "id": 445,
+    "type": "EmptySD3LatentImage",
+    "order": 78,
+    "in": {
+      "width": 640,
+      "height": 320,
+      "batch_size": 1
+    },
+    "out": {
+      "LATENT": [
+        "N442.latent_image"
+      ]
+    }
+  },
+  {
+    "id": 451,
+    "type": "GetNode",
+    "order": 79,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N452.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 453,
+    "type": "GetNode",
+    "order": 80,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N452.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 455,
+    "type": "GetNode",
+    "order": 81,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N454.text_14"
+      ]
+    }
+  },
+  {
+    "id": 456,
+    "type": "GetNode",
+    "order": 82,
+    "var": "THINKER_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N454.text_18"
+      ]
+    }
+  },
+  {
+    "id": 457,
+    "type": "GetNode",
+    "order": 83,
+    "var": "STM_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N454.text_12"
+      ]
+    }
+  },
+  {
+    "id": 459,
+    "type": "PrimitiveString",
+    "order": 84,
+    "in": {
+      "value": "CONSCIOUS_THOUGHT placeholder from Module 8 handoff"
+    },
+    "out": {
+      "STRING": [
+        "N454.text_16"
+      ]
+    }
+  },
+  {
+    "id": 467,
+    "type": "GetNode",
+    "order": 85,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N482.file_path",
+        "N483.file_path"
+      ]
+    }
+  },
+  {
+    "id": 446,
+    "type": "CLIPLoaderGGUF",
+    "order": 86,
+    "in": {
+      "clip_name": "Qwen3-4B-Q2_K.gguf",
+      "type": "lumina2"
+    },
+    "out": {
+      "CLIP": [
+        "N438.clip",
+        "N444.clip"
+      ]
+    }
+  },
+  {
+    "id": 447,
+    "type": "UnetLoaderGGUF",
+    "order": 87,
+    "in": {
+      "unet_name": "z-image-turbo-Q3_K_M.gguf"
+    },
+    "out": {
+      "MODEL": [
+        "N443.model"
+      ]
+    }
+  },
+  {
+    "id": 464,
+    "type": "GetNode",
+    "order": 88,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N476.text_2",
+        "N478.text_2"
+      ]
+    }
+  },
+  {
+    "id": 435,
+    "type": "GetNode",
+    "order": 89,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "out": {
+      "STRING": [
+        "N428.file_path"
+      ]
+    }
+  },
+  {
+    "id": 461,
+    "type": "GetNode",
+    "order": 90,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N460.json_input"
+      ]
+    }
+  },
+  {
+    "id": 490,
+    "type": "GetNode",
+    "order": 91,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N487.file_path"
+      ]
+    }
+  },
+  {
+    "id": 492,
+    "type": "Timestamp",
+    "order": 92,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N501.text_2"
+      ]
+    }
+  },
+  {
+    "id": 493,
+    "type": "GetNode",
+    "order": 93,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N503.text_2"
+      ]
+    }
+  },
+  {
+    "id": 495,
+    "type": "GetNode",
+    "order": 94,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N505.text_2"
+      ]
+    }
+  },
+  {
+    "id": 496,
+    "type": "GetNode",
+    "order": 95,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N497.text_2"
+      ]
+    }
+  },
+  {
+    "id": 511,
+    "type": "GetNode",
+    "order": 96,
+    "var": "NEW_CONSCIOUS_RESPONSE",
+    "out": {
+      "STRING": [
+        "N510.string_input"
+      ]
+    }
+  },
+  {
+    "id": 513,
+    "type": "GetNode",
+    "order": 97,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N514.file_path"
+      ]
+    }
+  },
+  {
+    "id": 517,
+    "type": "GetNode",
+    "order": 98,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N544.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 518,
+    "type": "GetNode",
+    "order": 99,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N544.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 530,
+    "type": "GetNode",
+    "order": 100,
+    "var": "STM_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N543.text_8"
+      ]
+    }
+  },
+  {
+    "id": 540,
+    "type": "GetNode",
+    "order": 101,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N539.text_2"
+      ]
+    }
+  },
+  {
+    "id": 541,
+    "type": "GetNode",
+    "order": 102,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N521.text_2"
+      ]
+    }
+  },
+  {
+    "id": 550,
+    "type": "GetNode",
+    "order": 103,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N549.file_path"
+      ]
+    }
+  },
+  {
+    "id": 556,
+    "type": "GetNode",
+    "order": 104,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N522.text_2"
+      ]
+    }
+  },
+  {
+    "id": 542,
+    "type": "GetNode",
+    "order": 105,
+    "var": "EMOTION_ROLE_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N543.text_18"
+      ]
+    }
+  },
+  {
+    "id": 172,
+    "type": "Label (rgthree)",
+    "order": 106
+  },
+  {
+    "id": 557,
+    "type": "Label (rgthree)",
+    "order": 107
+  },
+  {
+    "id": 559,
+    "type": "Label (rgthree)",
+    "order": 108
+  },
+  {
+    "id": 324,
+    "type": "GetNode",
+    "order": 109,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N337.json_input"
+      ]
+    }
+  },
+  {
+    "id": 558,
+    "type": "Label (rgthree)",
+    "order": 110
+  },
+  {
+    "id": 560,
+    "type": "Label (rgthree)",
+    "order": 111
+  },
+  {
+    "id": 574,
+    "type": "GetNode",
+    "order": 112,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N573.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 577,
+    "type": "GetNode",
+    "order": 113,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N575.file_path"
+      ]
+    }
+  },
+  {
+    "id": 580,
+    "type": "GetNode",
+    "order": 114,
+    "var": "STM_PATH",
+    "out": {
+      "STRING": [
+        "N607.file_path"
+      ]
+    }
+  },
+  {
+    "id": 581,
+    "type": "GetNode",
+    "order": 115,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N616.file_path"
+      ]
+    }
+  },
+  {
+    "id": 595,
+    "type": "GetNode",
+    "order": 116,
+    "var": "STM_SUMMARISER_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N594.text_11"
+      ]
+    }
+  },
+  {
+    "id": 601,
+    "type": "GetNode",
+    "order": 117,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N599.file_path"
+      ]
+    }
+  },
+  {
+    "id": 602,
+    "type": "GetNode",
+    "order": 118,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N563.file_path"
+      ]
+    }
+  },
+  {
+    "id": 605,
+    "type": "GetNode",
+    "order": 119,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N573.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 617,
+    "type": "GetNode",
+    "order": 120,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N565.file_path"
+      ]
+    }
+  },
+  {
+    "id": 608,
+    "type": "GetNode",
+    "order": 121,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N609.text_1"
+      ]
+    }
+  },
+  {
+    "id": 621,
+    "type": "GetNode",
+    "order": 122,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N632.text_2"
+      ]
+    }
+  },
+  {
+    "id": 623,
+    "type": "GetNode",
+    "order": 123,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N625.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 624,
+    "type": "GetNode",
+    "order": 124,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N625.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 626,
+    "type": "GetNode",
+    "order": 125,
+    "var": "STM_PATH",
+    "out": {
+      "STRING": [
+        "N633.file_path"
+      ]
+    }
+  },
+  {
+    "id": 640,
+    "type": "GetNode",
+    "order": 126,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N641.file_path"
+      ]
+    }
+  },
+  {
+    "id": 642,
+    "type": "GetNode",
+    "order": 127,
+    "var": "LTM_CREATOR_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N643.text_13"
+      ]
+    }
+  },
+  {
+    "id": 655,
+    "type": "GetNode",
+    "order": 128,
+    "var": "LTM_RETRIEVAL_TOP_K",
+    "out": {
+      "INT": [
+        "N627.top_k"
+      ]
+    }
+  },
+  {
+    "id": 660,
+    "type": "GetNode",
+    "order": 129,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N661.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 677,
+    "type": "Label (rgthree)",
+    "order": 130
+  },
+  {
+    "id": 678,
+    "type": "Label (rgthree)",
+    "order": 131
+  },
+  {
+    "id": 675,
+    "type": "Label (rgthree)",
+    "order": 132
+  },
+  {
+    "id": 576,
+    "type": "GetNode",
+    "order": 133,
+    "var": "STM_PATH",
+    "out": {
+      "STRING": [
+        "N583.file_path"
+      ]
+    }
+  },
+  {
+    "id": 692,
+    "type": "GetNode",
+    "order": 134,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N684.file_path",
+        "N693.file_path"
+      ]
+    }
+  },
+  {
+    "id": 665,
+    "type": "GetNode",
+    "order": 135,
+    "var": "LTM_PATH",
+    "out": {
+      "STRING": [
+        "N663.file_path"
+      ]
+    }
+  },
+  {
+    "id": 664,
+    "type": "GetNode",
+    "order": 136,
+    "var": "EMBEDDING_PROVIDER",
+    "out": {
+      "EMBEDDING_PROVIDER": [
+        "N627.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 709,
+    "type": "GetNode",
+    "order": 137,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N716.file_path",
+        "N717.file_path"
+      ]
+    }
+  },
+  {
+    "id": 736,
+    "type": "GetNode",
+    "order": 138,
+    "var": "STM_PATH",
+    "out": {
+      "STRING": [
+        "N707.file_path",
+        "N718.file_path"
+      ]
+    }
+  },
+  {
+    "id": 737,
+    "type": "GetNode",
+    "order": 139,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N722.file_path",
+        "N734.file_path"
+      ]
+    }
+  },
+  {
+    "id": 738,
+    "type": "GetNode",
+    "order": 140,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N724.file_path",
+        "N735.file_path"
+      ]
+    }
+  },
+  {
+    "id": 740,
+    "type": "GetNode",
+    "order": 141,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N705.text_2"
+      ]
+    }
+  },
+  {
+    "id": 561,
+    "type": "Label (rgthree)",
+    "order": 142
+  },
+  {
+    "id": 742,
+    "type": "Label (rgthree)",
+    "order": 143
+  },
+  {
+    "id": 743,
+    "type": "Label (rgthree)",
+    "order": 144
+  },
+  {
+    "id": 741,
+    "type": "Label (rgthree)",
+    "order": 145
+  },
+  {
+    "id": 744,
+    "type": "Label (rgthree)",
+    "order": 146
+  },
+  {
+    "id": 746,
+    "type": "Label (rgthree)",
+    "order": 147
+  },
+  {
+    "id": 745,
+    "type": "Label (rgthree)",
+    "order": 148
+  },
+  {
+    "id": 704,
+    "type": "Label (rgthree)",
+    "order": 149
+  },
+  {
+    "id": 747,
+    "type": "Label (rgthree)",
+    "order": 150
+  },
+  {
+    "id": 7,
+    "type": "File_Read",
+    "order": 151,
+    "in": {
+      "file_path": {
+        "from": "N6.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N8.STRING",
+        "N9.json_input",
+        "N10.json_input"
+      ],
+      "error_string": [
+        "N164.source"
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "type": "File_Read",
+    "order": 152,
+    "in": {
+      "file_path": {
+        "from": "N119.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N121.STRING"
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "type": "File_Read",
+    "order": 153,
+    "in": {
+      "file_path": {
+        "from": "N116.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N118.STRING"
+      ]
+    }
+  },
+  {
+    "id": 114,
+    "type": "File_Read",
+    "order": 154,
+    "in": {
+      "file_path": {
+        "from": "N113.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N115.STRING"
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "type": "File_Read",
+    "order": 155,
+    "in": {
+      "file_path": {
+        "from": "N110.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N112.STRING"
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "type": "File_Read",
+    "order": 156,
+    "in": {
+      "file_path": {
+        "from": "N107.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N109.STRING"
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "type": "File_Read",
+    "order": 157,
+    "in": {
+      "file_path": {
+        "from": "N104.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N106.STRING"
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "type": "File_Read",
+    "order": 158,
+    "in": {
+      "file_path": {
+        "from": "N92.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N94.STRING"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "type": "File_Read",
+    "order": 159,
+    "in": {
+      "file_path": {
+        "from": "N83.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N85.STRING"
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "type": "File_Read",
+    "order": 160,
+    "in": {
+      "file_path": {
+        "from": "N86.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N88.STRING"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "type": "File_Read",
+    "order": 161,
+    "in": {
+      "file_path": {
+        "from": "N89.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N91.STRING"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "type": "File_Read",
+    "order": 162,
+    "in": {
+      "file_path": {
+        "from": "N61.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N63.STRING",
+        "N64.json_input"
+      ]
+    }
+  },
+  {
+    "id": 165,
+    "type": "Reroute",
+    "order": 163,
+    "in": {
+      "input_0": {
+        "from": "N3.STRING"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N4.text_1",
+        "N13.text_1",
+        "N15.text_1",
+        "N17.text_1",
+        "N19.text_1",
+        "N21.text_1",
+        "N23.text_1",
+        "N25.text_1",
+        "N27.text_1",
+        "N31.text_1",
+        "N29.text_1",
+        "N33.text_1",
+        "N35.text_1",
+        "N37.text_1",
+        "N39.text_1",
+        "N41.text_1",
+        "N242.text_1",
+        "N244.text_1"
+      ]
+    }
+  },
+  {
+    "id": 168,
+    "type": "Reroute",
+    "order": 164,
+    "in": {
+      "input_0": {
+        "from": "N3.STRING"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N167.input_0"
+      ]
+    }
+  },
+  {
+    "id": 123,
+    "type": "JSON_to_outputs",
+    "order": 165,
+    "in": {
+      "json_input": {
+        "from": "N122.STRING"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N124.STRING"
+      ],
+      "output_1": [
+        "N125.STRING"
+      ],
+      "output_2": [
+        "N126.STRING"
+      ],
+      "output_3": [
+        "N127.STRING"
+      ],
+      "output_4": [
+        "N128.STRING"
+      ]
+    }
+  },
+  {
+    "id": 153,
+    "type": "Load_Embedding_Model",
+    "order": 166,
+    "in": {
+      "model_name": {
+        "from": "N152.STRING"
+      }
+    },
+    "out": {
+      "embedding_provider": [
+        "N154.EMBEDDING_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 150,
+    "type": "LLM_Model_Loader",
+    "order": 167,
+    "in": {
+      "ollama_base_url": {
+        "from": "N145.STRING"
+      },
+      "model_name": {
+        "from": "N149.STRING"
+      }
+    },
+    "out": {
+      "llm_provider": [
+        "N151.LLM_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 147,
+    "type": "LLM_Model_Loader",
+    "order": 168,
+    "in": {
+      "ollama_base_url": {
+        "from": "N145.STRING"
+      },
+      "model_name": {
+        "from": "N146.STRING"
+      }
+    },
+    "out": {
+      "llm_provider": [
+        "N148.LLM_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 247,
+    "type": "File_Read",
+    "order": 169,
+    "in": {
+      "file_path": {
+        "from": "N246.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N245.STRING"
+      ]
+    }
+  },
+  {
+    "id": 250,
+    "type": "File_Read",
+    "order": 170,
+    "in": {
+      "file_path": {
+        "from": "N249.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N248.STRING"
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "type": "File_Read",
+    "order": 171,
+    "in": {
+      "file_path": {
+        "from": "N101.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N103.STRING"
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "type": "File_Read",
+    "order": 172,
+    "in": {
+      "file_path": {
+        "from": "N98.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N100.STRING"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "type": "File_Read",
+    "order": 173,
+    "in": {
+      "file_path": {
+        "from": "N95.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N97.STRING"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "SetNode",
+    "order": 174,
+    "var": "ROOT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N1.STRING"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N281.source"
+      ]
+    }
+  },
+  {
+    "id": 277,
+    "type": "Prompt_Combine",
+    "order": 175,
+    "in": {
+      "text_1": "## Current Mental State\nImmediate step: ",
+      "text_2": {
+        "from": "N266.STRING"
+      },
+      "text_3": "\nEmotion: ",
+      "text_4": {
+        "from": "N267.STRING"
+      },
+      "text_5": "\nRole: ",
+      "text_6": {
+        "from": "N268.STRING"
+      },
+      "text_7": "\n\nThe attached image is your one direct visual experience. The recent history contains its description or generation prompt and either desktop OCR or the marker \"Imagined\".\n\nContinue the conversation with one short RESPONSE. Use function-style parentheses only for a PyAutoGUI body command or wait(seconds).\n\n## Older Short-Term Memory\n",
+      "text_8": {
+        "from": "N269.STRING"
+      },
+      "text_9": "\n\n## Recent Conscious History\n",
+      "text_10": {
+        "from": "N270.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nEmotion: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nRole: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nThe attached image is your one direct visual experience. The recent history contains its description or generation prompt and either desktop OCR or the marker \"Imagined\".\n\nContinue the conversation with one short RESPONSE. Use function-style parentheses only for a PyAutoGUI body command or wait(seconds).\n\n## Older Short-Term Memory\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n## Recent Conscious History\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N271.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 274,
+    "type": "Prompt_Combine",
+    "order": 176,
+    "in": {
+      "text_1": "## Immutable Identity\n\n",
+      "text_2": {
+        "from": "N275.STRING"
+      },
+      "text_3": "\n\n## Conscious Role Instructions\n\n",
+      "text_4": {
+        "from": "N276.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n## Conscious Role Instructions\n\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N271.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 400,
+    "type": "easy mathInt",
+    "order": 177,
+    "in": {
+      "a": {
+        "from": "N402.INT"
+      },
+      "b": {
+        "from": "N401.INT"
+      },
+      "operation": "subtract"
+    },
+    "out": {
+      "INT": [
+        "N396.max_rootkeys"
+      ]
+    }
+  },
+  {
+    "id": 438,
+    "type": "CLIPTextEncode",
+    "order": 178,
+    "in": {
+      "clip": {
+        "from": "N446.CLIP"
+      }
+    },
+    "out": {
+      "CONDITIONING": [
+        "N442.negative"
+      ]
+    }
+  },
+  {
+    "id": 443,
+    "type": "ModelSamplingAuraFlow",
+    "order": 179,
+    "in": {
+      "model": {
+        "from": "N447.MODEL"
+      },
+      "shift": 3
+    },
+    "out": {
+      "MODEL": [
+        "N442.model"
+      ]
+    }
+  },
+  {
+    "id": 460,
+    "type": "JSON_to_outputs",
+    "order": 180,
+    "in": {
+      "json_input": {
+        "from": "N461.STRING"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N454.text_2"
+      ],
+      "output_1": [
+        "N454.text_4"
+      ],
+      "output_2": [
+        "N454.text_6"
+      ],
+      "output_3": [
+        "N454.text_8"
+      ]
+    }
+  },
+  {
+    "id": 501,
+    "type": "Prompt_Combine",
+    "order": 181,
+    "in": {
+      "text_1": "[EVENT_TIME_",
+      "text_2": {
+        "from": "N492.timestamp_string"
+      },
+      "text_3": "]"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "]"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N491.key_path",
+        "N512.key_path"
+      ]
+    }
+  },
+  {
+    "id": 510,
+    "type": "String_To_Escaped_JSON",
+    "order": 182,
+    "in": {
+      "string_input": {
+        "from": "N511.STRING"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N507.text_2",
+        "N509.text_4"
+      ]
+    }
+  },
+  {
+    "id": 337,
+    "type": "JSON_to_outputs",
+    "order": 183,
+    "in": {
+      "json_input": {
+        "from": "N324.STRING"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N327.text_2"
+      ],
+      "output_1": [
+        "N327.text_4"
+      ],
+      "output_2": [
+        "N327.text_6"
+      ]
+    }
+  },
+  {
+    "id": 575,
+    "type": "File_Read",
+    "order": 184,
+    "in": {
+      "file_path": {
+        "from": "N577.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N586.json_input"
+      ]
+    }
+  },
+  {
+    "id": 599,
+    "type": "File_Read",
+    "order": 185,
+    "in": {
+      "file_path": {
+        "from": "N601.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N582.json_input",
+        "N606.json_input"
+      ]
+    }
+  },
+  {
+    "id": 563,
+    "type": "File_Read",
+    "order": 186,
+    "in": {
+      "file_path": {
+        "from": "N602.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N564.json_input"
+      ]
+    }
+  },
+  {
+    "id": 565,
+    "type": "File_Read",
+    "order": 187,
+    "in": {
+      "file_path": {
+        "from": "N617.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N591.text_2"
+      ]
+    }
+  },
+  {
+    "id": 633,
+    "type": "File_Read",
+    "order": 188,
+    "in": {
+      "file_path": {
+        "from": "N626.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N628.json_input",
+        "N668.input_0"
+      ]
+    }
+  },
+  {
+    "id": 641,
+    "type": "File_Read",
+    "order": 189,
+    "in": {
+      "file_path": {
+        "from": "N640.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N639.json_input"
+      ]
+    }
+  },
+  {
+    "id": 583,
+    "type": "File_Read",
+    "order": 190,
+    "in": {
+      "file_path": {
+        "from": "N576.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N584.json_input",
+        "N604.json_input"
+      ]
+    }
+  },
+  {
+    "id": 684,
+    "type": "File_Read",
+    "order": 191,
+    "in": {
+      "file_path": {
+        "from": "N692.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N689.text_2"
+      ]
+    }
+  },
+  {
+    "id": 663,
+    "type": "File_Read",
+    "order": 192,
+    "in": {
+      "file_path": {
+        "from": "N665.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N627.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 717,
+    "type": "File_Read",
+    "order": 193,
+    "in": {
+      "file_path": {
+        "from": "N709.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N708.json_input",
+        "N713.input"
+      ]
+    }
+  },
+  {
+    "id": 718,
+    "type": "File_Read",
+    "order": 194,
+    "in": {
+      "file_path": {
+        "from": "N736.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N706.json_input",
+        "N711.input"
+      ]
+    }
+  },
+  {
+    "id": 722,
+    "type": "File_Read",
+    "order": 195,
+    "in": {
+      "file_path": {
+        "from": "N737.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N723.json_input",
+        "N732.input"
+      ]
+    }
+  },
+  {
+    "id": 724,
+    "type": "File_Read",
+    "order": 196,
+    "in": {
+      "file_path": {
+        "from": "N738.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N719.input",
+        "N731.json_input"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "SetNode",
+    "order": 197,
+    "var": "PATHS_JSON",
+    "in": {
+      "STRING": {
+        "from": "N7.file_text"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "type": "JSON_Read",
+    "order": 198,
+    "in": {
+      "json_input": {
+        "from": "N7.file_text"
+      },
+      "key_path": "CORE_PATHS",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_json": [
+        "N11.json_input"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "JSON_Read",
+    "order": 199,
+    "in": {
+      "json_input": {
+        "from": "N7.file_text"
+      },
+      "key_path": "RESOURCE_PATHS",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_json": [
+        "N12.json_input"
+      ]
+    }
+  },
+  {
+    "id": 164,
+    "type": "PreviewAny",
+    "order": 200,
+    "in": {
+      "source": {
+        "from": "N7.error_string"
+      }
+    }
+  },
+  {
+    "id": 121,
+    "type": "SetNode",
+    "order": 201,
+    "var": "LTM_CREATOR_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N120.file_text"
+      }
+    }
+  },
+  {
+    "id": 118,
+    "type": "SetNode",
+    "order": 202,
+    "var": "STM_SUMMARISER_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N117.file_text"
+      }
+    }
+  },
+  {
+    "id": 115,
+    "type": "SetNode",
+    "order": 203,
+    "var": "EMOTION_ROLE_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N114.file_text"
+      }
+    }
+  },
+  {
+    "id": 112,
+    "type": "SetNode",
+    "order": 204,
+    "var": "THINKER_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N111.file_text"
+      }
+    }
+  },
+  {
+    "id": 109,
+    "type": "SetNode",
+    "order": 205,
+    "var": "LTM_QUERY_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N108.file_text"
+      }
+    }
+  },
+  {
+    "id": 106,
+    "type": "SetNode",
+    "order": 206,
+    "var": "PLANNER_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N105.file_text"
+      }
+    }
+  },
+  {
+    "id": 94,
+    "type": "SetNode",
+    "order": 207,
+    "var": "STM_JSON",
+    "in": {
+      "STRING": {
+        "from": "N93.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N253.json_input"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "type": "SetNode",
+    "order": 208,
+    "var": "IDENTITY_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N84.file_text"
+      }
+    }
+  },
+  {
+    "id": 88,
+    "type": "SetNode",
+    "order": 209,
+    "var": "AGENT_STATE_JSON",
+    "in": {
+      "STRING": {
+        "from": "N87.file_text"
+      }
+    }
+  },
+  {
+    "id": 91,
+    "type": "SetNode",
+    "order": 210,
+    "var": "LAST_RESPONSES_JSON",
+    "in": {
+      "STRING": {
+        "from": "N90.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N251.json_input"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "type": "SetNode",
+    "order": 211,
+    "var": "VARS_JSON",
+    "in": {
+      "STRING": {
+        "from": "N62.file_text"
+      }
+    }
+  },
+  {
+    "id": 64,
+    "type": "JSON_to_outputs",
+    "order": 212,
+    "in": {
+      "json_input": {
+        "from": "N62.file_text"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N65.STRING"
+      ],
+      "output_1": [
+        "N66.STRING"
+      ],
+      "output_2": [
+        "N67.STRING"
+      ],
+      "output_3": [
+        "N68.STRING"
+      ],
+      "output_4": [
+        "N69.input"
+      ],
+      "output_5": [
+        "N71.input"
+      ],
+      "output_6": [
+        "N73.input"
+      ],
+      "output_7": [
+        "N75.input"
+      ],
+      "output_8": [
+        "N263.input"
+      ],
+      "output_9": [
+        "N77.input"
+      ],
+      "output_10": [
+        "N79.input"
+      ],
+      "output_11": [
+        "N81.input"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "Prompt_Combine",
+    "order": 213,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": "\\PATHS.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "\\PATHS.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N5.STRING"
+      ]
+    }
+  },
+  {
+    "id": 167,
+    "type": "Reroute",
+    "order": 214,
+    "in": {
+      "input_0": {
+        "from": "N168.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N43.text_1",
+        "N45.text_1",
+        "N47.text_1",
+        "N51.text_1",
+        "N49.text_1",
+        "N53.text_1",
+        "N55.text_1",
+        "N57.text_1",
+        "N59.text_1"
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "type": "SetNode",
+    "order": 215,
+    "var": "PURPOSE",
+    "in": {
+      "STRING": {
+        "from": "N123.output_0"
+      }
+    }
+  },
+  {
+    "id": 125,
+    "type": "SetNode",
+    "order": 216,
+    "var": "CURRENT_GOAL",
+    "in": {
+      "STRING": {
+        "from": "N123.output_1"
+      }
+    }
+  },
+  {
+    "id": 126,
+    "type": "SetNode",
+    "order": 217,
+    "var": "CURRENT_STEP",
+    "in": {
+      "STRING": {
+        "from": "N123.output_2"
+      }
+    }
+  },
+  {
+    "id": 127,
+    "type": "SetNode",
+    "order": 218,
+    "var": "EMOTION",
+    "in": {
+      "STRING": {
+        "from": "N123.output_3"
+      }
+    }
+  },
+  {
+    "id": 128,
+    "type": "SetNode",
+    "order": 219,
+    "var": "ROLE",
+    "in": {
+      "STRING": {
+        "from": "N123.output_4"
+      }
+    }
+  },
+  {
+    "id": 154,
+    "type": "SetNode",
+    "order": 220,
+    "var": "EMBEDDING_PROVIDER",
+    "in": {
+      "EMBEDDING_PROVIDER": {
+        "from": "N153.embedding_provider"
+      }
+    }
+  },
+  {
+    "id": 151,
+    "type": "SetNode",
+    "order": 221,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "in": {
+      "LLM_PROVIDER": {
+        "from": "N150.llm_provider"
+      }
+    }
+  },
+  {
+    "id": 148,
+    "type": "SetNode",
+    "order": 222,
+    "var": "CONSCIOUS_LLM_PROVIDER",
+    "in": {
+      "LLM_PROVIDER": {
+        "from": "N147.llm_provider"
+      }
+    }
+  },
+  {
+    "id": 245,
+    "type": "SetNode",
+    "order": 223,
+    "var": "LAST_RESPONSES_SUB_JSON",
+    "in": {
+      "STRING": {
+        "from": "N247.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N252.json_input"
+      ]
+    }
+  },
+  {
+    "id": 248,
+    "type": "SetNode",
+    "order": 224,
+    "var": "STM_SUB_JSON",
+    "in": {
+      "STRING": {
+        "from": "N250.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N254.json_input"
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "type": "SetNode",
+    "order": 225,
+    "var": "CONSCIOUS_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N102.file_text"
+      }
+    }
+  },
+  {
+    "id": 100,
+    "type": "SetNode",
+    "order": 226,
+    "var": "LTM_RECALL_TALLY_JSON",
+    "in": {
+      "STRING": {
+        "from": "N99.file_text"
+      }
+    }
+  },
+  {
+    "id": 97,
+    "type": "SetNode",
+    "order": 227,
+    "var": "LTM_BUNDLE_JSON",
+    "in": {
+      "STRING": {
+        "from": "N96.file_text"
+      }
+    }
+  },
+  {
+    "id": 281,
+    "type": "PreviewAny",
+    "order": 228,
+    "in": {
+      "source": {
+        "from": "N2.STRING"
+      }
+    }
+  },
+  {
+    "id": 271,
+    "type": "LLMCall",
+    "order": 229,
+    "in": {
+      "llm_provider": {
+        "from": "N272.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N277.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N274.combined_string"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav",
+      "image_file_path": {
+        "from": "N273.STRING"
+      }
+    },
+    "out": {
+      "response_text": [
+        "N291.string_input"
+      ],
+      "thinking_output": [
+        "N264.STRING"
+      ]
+    }
+  },
+  {
+    "id": 582,
+    "type": "JSON_Read",
+    "order": 230,
+    "in": {
+      "json_input": {
+        "from": "N599.file_text"
+      },
+      "key_path": "CURRENT_STEP",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N594.text_4"
+      ]
+    }
+  },
+  {
+    "id": 606,
+    "type": "JSON_Read",
+    "order": 231,
+    "in": {
+      "json_input": {
+        "from": "N599.file_text"
+      },
+      "key_path": "CURRENT_GOAL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N594.text_2"
+      ]
+    }
+  },
+  {
+    "id": 564,
+    "type": "JSON_Read",
+    "order": 232,
+    "in": {
+      "json_input": {
+        "from": "N563.file_text"
+      },
+      "key_path": "LAST_RESPONSES_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N612.input"
+      ]
+    }
+  },
+  {
+    "id": 628,
+    "type": "JSON_Count_keys",
+    "order": 233,
+    "in": {
+      "json_input": {
+        "from": "N633.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N672.b"
+      ]
+    }
+  },
+  {
+    "id": 668,
+    "type": "Reroute",
+    "order": 234,
+    "in": {
+      "input_0": {
+        "from": "N633.file_text"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N636.json_input",
+        "N654.json_input"
+      ]
+    }
+  },
+  {
+    "id": 639,
+    "type": "JSON_TO_Markdown",
+    "order": 235,
+    "in": {
+      "json_input": {
+        "from": "N641.file_text"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N643.text_12"
+      ]
+    }
+  },
+  {
+    "id": 604,
+    "type": "JSON_TO_Markdown",
+    "order": 236,
+    "in": {
+      "json_input": {
+        "from": "N583.file_text"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N594.text_6"
+      ]
+    }
+  },
+  {
+    "id": 708,
+    "type": "JSON_Count_keys",
+    "order": 237,
+    "in": {
+      "json_input": {
+        "from": "N717.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N729.a"
+      ]
+    }
+  },
+  {
+    "id": 706,
+    "type": "JSON_Count_keys",
+    "order": 238,
+    "in": {
+      "json_input": {
+        "from": "N718.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N728.a"
+      ]
+    }
+  },
+  {
+    "id": 723,
+    "type": "JSON_Count_keys",
+    "order": 239,
+    "in": {
+      "json_input": {
+        "from": "N722.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N733.a"
+      ]
+    }
+  },
+  {
+    "id": 731,
+    "type": "JSON_Count_keys",
+    "order": 240,
+    "in": {
+      "json_input": {
+        "from": "N724.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N720.a"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "JSON_to_outputs",
+    "order": 241,
+    "in": {
+      "json_input": {
+        "from": "N9.value_json"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N13.text_2"
+      ],
+      "output_1": [
+        "N15.text_2"
+      ],
+      "output_2": [
+        "N17.text_2"
+      ],
+      "output_3": [
+        "N19.text_2"
+      ],
+      "output_4": [
+        "N242.text_2"
+      ],
+      "output_5": [
+        "N244.text_2"
+      ],
+      "output_6": [
+        "N21.text_2"
+      ],
+      "output_7": [
+        "N23.text_2"
+      ],
+      "output_8": [
+        "N25.text_2"
+      ],
+      "output_9": [
+        "N27.text_2"
+      ],
+      "output_10": [
+        "N29.text_2"
+      ],
+      "output_11": [
+        "N31.text_2"
+      ],
+      "output_12": [
+        "N33.text_2"
+      ],
+      "output_13": [
+        "N35.text_2"
+      ],
+      "output_14": [
+        "N37.text_2"
+      ],
+      "output_15": [
+        "N39.text_2"
+      ],
+      "output_16": [
+        "N41.text_2"
+      ],
+      "error_string": [
+        "N166.source"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "JSON_to_outputs",
+    "order": 242,
+    "in": {
+      "json_input": {
+        "from": "N10.value_json"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N43.text_2"
+      ],
+      "output_1": [
+        "N45.text_2"
+      ],
+      "output_2": [
+        "N47.text_2"
+      ],
+      "output_3": [
+        "N49.text_2"
+      ],
+      "output_4": [
+        "N51.text_2"
+      ],
+      "output_5": [
+        "N53.text_2"
+      ],
+      "output_6": [
+        "N55.text_2"
+      ],
+      "output_7": [
+        "N57.text_2"
+      ],
+      "output_8": [
+        "N59.text_2"
+      ]
+    }
+  },
+  {
+    "id": 253,
+    "type": "JSON_TO_Markdown",
+    "order": 243,
+    "in": {
+      "json_input": {
+        "from": "N94.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N257.STRING"
+      ]
+    }
+  },
+  {
+    "id": 251,
+    "type": "JSON_TO_Markdown",
+    "order": 244,
+    "in": {
+      "json_input": {
+        "from": "N91.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N255.STRING"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "type": "SetNode",
+    "order": 245,
+    "var": "OLLAMA_BASE_URL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_0"
+      }
+    }
+  },
+  {
+    "id": 66,
+    "type": "SetNode",
+    "order": 246,
+    "var": "CONSCIOUS_LLM_MODEL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_1"
+      }
+    }
+  },
+  {
+    "id": 67,
+    "type": "SetNode",
+    "order": 247,
+    "var": "SUBCONSCIOUS_LLM_MODEL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_2"
+      }
+    }
+  },
+  {
+    "id": 68,
+    "type": "SetNode",
+    "order": 248,
+    "var": "EMBEDDING_MODEL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_3"
+      }
+    }
+  },
+  {
+    "id": 69,
+    "type": "Any_To_Something",
+    "order": 249,
+    "in": {
+      "input": {
+        "from": "N64.output_4"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N70.INT"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "type": "Any_To_Something",
+    "order": 250,
+    "in": {
+      "input": {
+        "from": "N64.output_5"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N72.INT"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "type": "Any_To_Something",
+    "order": 251,
+    "in": {
+      "input": {
+        "from": "N64.output_6"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N74.INT"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "type": "Any_To_Something",
+    "order": 252,
+    "in": {
+      "input": {
+        "from": "N64.output_7"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N76.INT"
+      ]
+    }
+  },
+  {
+    "id": 263,
+    "type": "Any_To_Something",
+    "order": 253,
+    "in": {
+      "input": {
+        "from": "N64.output_8"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N262.INT"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "type": "Any_To_Something",
+    "order": 254,
+    "in": {
+      "input": {
+        "from": "N64.output_9"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N78.INT"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "type": "Any_To_Something",
+    "order": 255,
+    "in": {
+      "input": {
+        "from": "N64.output_10"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N80.INT"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "type": "Any_To_Something",
+    "order": 256,
+    "in": {
+      "input": {
+        "from": "N64.output_11"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N82.INT"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "SetNode",
+    "order": 257,
+    "var": "PATHS_PATH",
+    "in": {
+      "STRING": {
+        "from": "N4.combined_string"
+      }
+    }
+  },
+  {
+    "id": 252,
+    "type": "JSON_TO_Markdown",
+    "order": 258,
+    "in": {
+      "json_input": {
+        "from": "N245.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N256.STRING"
+      ]
+    }
+  },
+  {
+    "id": 254,
+    "type": "JSON_TO_Markdown",
+    "order": 259,
+    "in": {
+      "json_input": {
+        "from": "N248.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N258.STRING"
+      ]
+    }
+  },
+  {
+    "id": 291,
+    "type": "Text_Cleaner",
+    "order": 260,
+    "in": {
+      "string_input": {
+        "from": "N271.response_text"
+      },
+      "start_text": "```markdown\n",
+      "end_text": "\n```",
+      "include_start_end": false
+    },
+    "out": {
+      "output_string": [
+        "N289.input",
+        "N290.input_string",
+        "N265.STRING"
+      ]
+    }
+  },
+  {
+    "id": 264,
+    "type": "SetNode",
+    "order": 261,
+    "var": "CONSCIOUS_THINKING_OUTPUT",
+    "in": {
+      "STRING": {
+        "from": "N271.thinking_output"
+      }
+    }
+  },
+  {
+    "id": 612,
+    "type": "Any_To_Something",
+    "order": 262,
+    "in": {
+      "input": {
+        "from": "N564.value_text"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N600.a"
+      ]
+    }
+  },
+  {
+    "id": 636,
+    "type": "JSON_Remove_Entry",
+    "order": 263,
+    "in": {
+      "json_input": {
+        "from": "N668.output_0"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N638.json_input"
+      ]
+    }
+  },
+  {
+    "id": 654,
+    "type": "JSON_Read",
+    "order": 264,
+    "in": {
+      "json_input": {
+        "from": "N668.output_0"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N662.text_3"
+      ],
+      "value_json": [
+        "N637.json_input",
+        "N646.json_input"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "Prompt_Combine",
+    "order": 265,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_0"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N14.STRING"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "Prompt_Combine",
+    "order": 266,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_1"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N16.STRING"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "Prompt_Combine",
+    "order": 267,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_2"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N18.STRING"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "Prompt_Combine",
+    "order": 268,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_3"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N20.STRING"
+      ]
+    }
+  },
+  {
+    "id": 242,
+    "type": "Prompt_Combine",
+    "order": 269,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_4"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N241.STRING"
+      ]
+    }
+  },
+  {
+    "id": 244,
+    "type": "Prompt_Combine",
+    "order": 270,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_5"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N243.STRING"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "type": "Prompt_Combine",
+    "order": 271,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_6"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N22.STRING"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "type": "Prompt_Combine",
+    "order": 272,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_7"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N24.STRING"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "type": "Prompt_Combine",
+    "order": 273,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_8"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N26.STRING"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "type": "Prompt_Combine",
+    "order": 274,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_9"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N28.STRING"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "Prompt_Combine",
+    "order": 275,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_10"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N30.STRING"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "type": "Prompt_Combine",
+    "order": 276,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_11"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N32.STRING"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "Prompt_Combine",
+    "order": 277,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_12"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N34.STRING"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "type": "Prompt_Combine",
+    "order": 278,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_13"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N36.STRING"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "type": "Prompt_Combine",
+    "order": 279,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_14"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N38.STRING"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "type": "Prompt_Combine",
+    "order": 280,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_15"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N40.STRING"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "type": "Prompt_Combine",
+    "order": 281,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_16"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N42.STRING"
+      ]
+    }
+  },
+  {
+    "id": 166,
+    "type": "PreviewAny",
+    "order": 282,
+    "in": {
+      "source": {
+        "from": "N11.error_string"
+      }
+    }
+  },
+  {
+    "id": 43,
+    "type": "Prompt_Combine",
+    "order": 283,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_0"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N44.STRING"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "type": "Prompt_Combine",
+    "order": 284,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_1"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N46.STRING"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "type": "Prompt_Combine",
+    "order": 285,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_2"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N48.STRING"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "type": "Prompt_Combine",
+    "order": 286,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_3"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N50.STRING"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "type": "Prompt_Combine",
+    "order": 287,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_4"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N52.STRING"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "type": "Prompt_Combine",
+    "order": 288,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_5"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N54.STRING"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "type": "Prompt_Combine",
+    "order": 289,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_6"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N56.STRING"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "type": "Prompt_Combine",
+    "order": 290,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_7"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N58.STRING"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "type": "Prompt_Combine",
+    "order": 291,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_8"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N60.STRING"
+      ]
+    }
+  },
+  {
+    "id": 257,
+    "type": "SetNode",
+    "order": 292,
+    "var": "STM_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N253.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 255,
+    "type": "SetNode",
+    "order": 293,
+    "var": "LAST_RESPONSES_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N251.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 70,
+    "type": "SetNode",
+    "order": 294,
+    "var": "LAST_RESPONSES_MAX",
+    "in": {
+      "INT": {
+        "from": "N69.int_output"
+      }
+    }
+  },
+  {
+    "id": 72,
+    "type": "SetNode",
+    "order": 295,
+    "var": "STM_MAX",
+    "in": {
+      "INT": {
+        "from": "N71.int_output"
+      }
+    }
+  },
+  {
+    "id": 74,
+    "type": "SetNode",
+    "order": 296,
+    "var": "LTM_MAX_ENTRIES",
+    "in": {
+      "INT": {
+        "from": "N73.int_output"
+      }
+    }
+  },
+  {
+    "id": 76,
+    "type": "SetNode",
+    "order": 297,
+    "var": "LTM_ENTRY_COUNT",
+    "in": {
+      "INT": {
+        "from": "N75.int_output"
+      }
+    }
+  },
+  {
+    "id": 262,
+    "type": "SetNode",
+    "order": 298,
+    "var": "LTM_MAX_WINDOW",
+    "in": {
+      "INT": {
+        "from": "N263.int_output"
+      }
+    }
+  },
+  {
+    "id": 78,
+    "type": "SetNode",
+    "order": 299,
+    "var": "LTM_RETRIEVAL_TOP_K",
+    "in": {
+      "INT": {
+        "from": "N77.int_output"
+      }
+    }
+  },
+  {
+    "id": 80,
+    "type": "SetNode",
+    "order": 300,
+    "var": "LTM_RECALL_INCREMENT",
+    "in": {
+      "INT": {
+        "from": "N79.int_output"
+      }
+    }
+  },
+  {
+    "id": 82,
+    "type": "SetNode",
+    "order": 301,
+    "var": "LTM_FORGET_THRESHOLD",
+    "in": {
+      "INT": {
+        "from": "N81.int_output"
+      }
+    }
+  },
+  {
+    "id": 256,
+    "type": "SetNode",
+    "order": 302,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N252.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 258,
+    "type": "SetNode",
+    "order": 303,
+    "var": "STM_SUB_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N254.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 290,
+    "type": "Text_Gate",
+    "order": 304,
+    "in": {
+      "input_string": {
+        "from": "N291.output_string"
+      },
+      "mode": false,
+      "use_override": false
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "ends_with",
+          "right": ")"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N289.boolean",
+        "N311.input_0"
+      ]
+    }
+  },
+  {
+    "id": 265,
+    "type": "SetNode",
+    "order": 305,
+    "var": "NEW_CONSCIOUS_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N291.output_string"
+      }
+    }
+  },
+  {
+    "id": 638,
+    "type": "JSON_TO_Markdown",
+    "order": 306,
+    "in": {
+      "json_input": {
+        "from": "N636.json_string"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N643.text_10"
+      ]
+    }
+  },
+  {
+    "id": 637,
+    "type": "JSON_TO_Markdown",
+    "order": 307,
+    "in": {
+      "json_input": {
+        "from": "N654.value_json"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N643.text_8"
+      ]
+    }
+  },
+  {
+    "id": 646,
+    "type": "JSON_Read",
+    "order": 308,
+    "in": {
+      "json_input": {
+        "from": "N654.value_json"
+      },
+      "key_path": "QUERY.SCENE_SUMMARY",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N645.string_input"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "SetNode",
+    "order": 309,
+    "var": "VARS_PATH",
+    "in": {
+      "STRING": {
+        "from": "N13.combined_string"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "type": "SetNode",
+    "order": 310,
+    "var": "IDENTITY_PATH",
+    "in": {
+      "STRING": {
+        "from": "N15.combined_string"
+      }
+    }
+  },
+  {
+    "id": 18,
+    "type": "SetNode",
+    "order": 311,
+    "var": "AGENT_STATE_PATH",
+    "in": {
+      "STRING": {
+        "from": "N17.combined_string"
+      }
+    }
+  },
+  {
+    "id": 20,
+    "type": "SetNode",
+    "order": 312,
+    "var": "LAST_RESPONSES_PATH",
+    "in": {
+      "STRING": {
+        "from": "N19.combined_string"
+      }
+    }
+  },
+  {
+    "id": 241,
+    "type": "SetNode",
+    "order": 313,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "in": {
+      "STRING": {
+        "from": "N242.combined_string"
+      }
+    }
+  },
+  {
+    "id": 243,
+    "type": "SetNode",
+    "order": 314,
+    "var": "STM_PATH",
+    "in": {
+      "STRING": {
+        "from": "N244.combined_string"
+      }
+    }
+  },
+  {
+    "id": 22,
+    "type": "SetNode",
+    "order": 315,
+    "var": "STM_SUB_PATH",
+    "in": {
+      "STRING": {
+        "from": "N21.combined_string"
+      }
+    }
+  },
+  {
+    "id": 24,
+    "type": "SetNode",
+    "order": 316,
+    "var": "LTM_PATH",
+    "in": {
+      "STRING": {
+        "from": "N23.combined_string"
+      }
+    }
+  },
+  {
+    "id": 26,
+    "type": "SetNode",
+    "order": 317,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "in": {
+      "STRING": {
+        "from": "N25.combined_string"
+      }
+    }
+  },
+  {
+    "id": 28,
+    "type": "SetNode",
+    "order": 318,
+    "var": "CONSCIOUS_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N27.combined_string"
+      }
+    }
+  },
+  {
+    "id": 30,
+    "type": "SetNode",
+    "order": 319,
+    "var": "PLANNER_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N29.combined_string"
+      }
+    }
+  },
+  {
+    "id": 32,
+    "type": "SetNode",
+    "order": 320,
+    "var": "LTM_QUERY_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N31.combined_string"
+      }
+    }
+  },
+  {
+    "id": 34,
+    "type": "SetNode",
+    "order": 321,
+    "var": "THINKER_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N33.combined_string"
+      }
+    }
+  },
+  {
+    "id": 36,
+    "type": "SetNode",
+    "order": 322,
+    "var": "EMOTION_ROLE_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N35.combined_string"
+      }
+    }
+  },
+  {
+    "id": 38,
+    "type": "SetNode",
+    "order": 323,
+    "var": "STM_SUMMARISER_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N37.combined_string"
+      }
+    }
+  },
+  {
+    "id": 40,
+    "type": "SetNode",
+    "order": 324,
+    "var": "LTM_CREATOR_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N39.combined_string"
+      }
+    }
+  },
+  {
+    "id": 42,
+    "type": "SetNode",
+    "order": 325,
+    "var": "CURRENT_IMAGE_PATH",
+    "in": {
+      "STRING": {
+        "from": "N41.combined_string"
+      }
+    }
+  },
+  {
+    "id": 44,
+    "type": "SetNode",
+    "order": 326,
+    "var": "PYAUTOGUI_ASSETS_DIR",
+    "in": {
+      "STRING": {
+        "from": "N43.combined_string"
+      }
+    }
+  },
+  {
+    "id": 46,
+    "type": "SetNode",
+    "order": 327,
+    "var": "PYAUTOGUI_BG_PATH",
+    "in": {
+      "STRING": {
+        "from": "N45.combined_string"
+      }
+    }
+  },
+  {
+    "id": 48,
+    "type": "SetNode",
+    "order": 328,
+    "var": "PYAUTOGUI_OVERLAY_PATH",
+    "in": {
+      "STRING": {
+        "from": "N47.combined_string"
+      }
+    }
+  },
+  {
+    "id": 50,
+    "type": "SetNode",
+    "order": 329,
+    "var": "PYAUTOGUI_CURSOR_PATH",
+    "in": {
+      "STRING": {
+        "from": "N49.combined_string"
+      }
+    }
+  },
+  {
+    "id": 52,
+    "type": "SetNode",
+    "order": 330,
+    "var": "PYAUTOGUI_SMALL_CURSOR_PATH",
+    "in": {
+      "STRING": {
+        "from": "N51.combined_string"
+      }
+    }
+  },
+  {
+    "id": 54,
+    "type": "SetNode",
+    "order": 331,
+    "var": "LOGS_DIR",
+    "in": {
+      "STRING": {
+        "from": "N53.combined_string"
+      }
+    }
+  },
+  {
+    "id": 56,
+    "type": "SetNode",
+    "order": 332,
+    "var": "WORKSPACE_DIR",
+    "in": {
+      "STRING": {
+        "from": "N55.combined_string"
+      }
+    }
+  },
+  {
+    "id": 58,
+    "type": "SetNode",
+    "order": 333,
+    "var": "TODO_LIST_PATH",
+    "in": {
+      "STRING": {
+        "from": "N57.combined_string"
+      }
+    }
+  },
+  {
+    "id": 60,
+    "type": "SetNode",
+    "order": 334,
+    "var": "DOWNLOADS_DIR",
+    "in": {
+      "STRING": {
+        "from": "N59.combined_string"
+      }
+    }
+  },
+  {
+    "id": 289,
+    "type": "Boolean_Output_Switch",
+    "order": 335,
+    "in": {
+      "input": {
+        "from": "N291.output_string"
+      },
+      "boolean": {
+        "from": "N290.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N303.command_string"
+      ],
+      "on_false": [
+        "N339.input_0"
+      ]
+    }
+  },
+  {
+    "id": 311,
+    "type": "Reroute",
+    "order": 336,
+    "in": {
+      "input_0": {
+        "from": "N290.is_match"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N313.input_0"
+      ]
+    }
+  },
+  {
+    "id": 645,
+    "type": "String_To_Escaped_JSON",
+    "order": 337,
+    "in": {
+      "string_input": {
+        "from": "N646.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N653.text_2"
+      ]
+    }
+  },
+  {
+    "id": 303,
+    "type": "PyAutoGUI_Simple_OCR",
+    "order": 338,
+    "in": {
+      "command_string": {
+        "from": "N289.on_true"
+      },
+      "ocr_engine": "Tesseract",
+      "max_text_chars": 200,
+      "max_box_width": 2040,
+      "max_box_height": 1200,
+      "min_confidence": 0.35,
+      "OCR_timeout": 60,
+      "bg_img_path": {
+        "from": "N300.STRING"
+      },
+      "overlay_img_path": {
+        "from": "N298.STRING"
+      },
+      "cursor_img_path": {
+        "from": "N299.STRING"
+      },
+      "screenshot_offset_x": 60,
+      "screenshot_offset_y": 60,
+      "cursor_offset_x": -7,
+      "cursor_offset_y": -16
+    },
+    "out": {
+      "image": [
+        "N293.image_input"
+      ],
+      "OCR_JSON": [
+        "N294.text_1"
+      ],
+      "error_string": [
+        "N294.text_2"
+      ]
+    }
+  },
+  {
+    "id": 339,
+    "type": "Reroute",
+    "order": 339,
+    "in": {
+      "input_0": {
+        "from": "N289.on_false"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N327.text_12",
+        "N436.input_0"
+      ]
+    }
+  },
+  {
+    "id": 313,
+    "type": "Reroute",
+    "order": 340,
+    "in": {
+      "input_0": {
+        "from": "N311.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N314.input_0"
+      ]
+    }
+  },
+  {
+    "id": 293,
+    "type": "Save_Media_As",
+    "order": 341,
+    "in": {
+      "image_input": {
+        "from": "N303.image"
+      },
+      "output_path": {
+        "from": "N301.STRING"
+      },
+      "media_format": "png"
+    },
+    "out": {
+      "file_path": [
+        "N307.image_file_path"
+      ]
+    }
+  },
+  {
+    "id": 294,
+    "type": "Prompt_Combine",
+    "order": 342,
+    "in": {
+      "text_1": {
+        "from": "N303.OCR_JSON"
+      },
+      "text_2": {
+        "from": "N303.error_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N296.string_input"
+      ]
+    }
+  },
+  {
+    "id": 327,
+    "type": "Prompt_Combine",
+    "order": 343,
+    "in": {
+      "text_1": "CURRENT_PURPOSE:\n",
+      "text_2": {
+        "from": "N337.output_0"
+      },
+      "text_3": "\nCURRENT_GOAL:\n",
+      "text_4": {
+        "from": "N337.output_1"
+      },
+      "text_5": "\nCURRENT_STEP:\n",
+      "text_6": {
+        "from": "N337.output_2"
+      },
+      "text_7": "\n\nShort Term Memory (STM):\n",
+      "text_8": {
+        "from": "N328.STRING"
+      },
+      "text_9": "\n\nLAST_RESPONSES:\n",
+      "text_10": {
+        "from": "N329.STRING"
+      },
+      "text_11": "\n\nTHOUGHT/REQUEST:\n",
+      "text_12": {
+        "from": "N339.output_0"
+      },
+      "text_13": {
+        "from": "N330.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_GOAL:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nShort Term Memory (STM):\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nTHOUGHT/REQUEST:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N315.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 436,
+    "type": "Reroute",
+    "order": 344,
+    "in": {
+      "input_0": {
+        "from": "N339.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N433.text_10"
+      ]
+    }
+  },
+  {
+    "id": 314,
+    "type": "Reroute",
+    "order": 345,
+    "in": {
+      "input_0": {
+        "from": "N313.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N310.boolean"
+      ]
+    }
+  },
+  {
+    "id": 307,
+    "type": "LLMCall",
+    "order": 346,
+    "in": {
+      "llm_provider": {
+        "from": "N302.LLM_PROVIDER"
+      },
+      "user_prompt": "Describe the attached Microsoft windows desktop image in one factual sentence under 50 words. The magenta grid is for coordinates. The cursor is a red cross with a green border. Do not mention what operation system it is. Do not mention that it's a screenshot. Do not mention that it has a grid. Do not mention that it has a cursor. Describe what buttons may appear to be on the screen. Describe what sort of app may be displayed. If there is a photograph, describe what the photograph shows.",
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav",
+      "image_file_path": {
+        "from": "N293.file_path"
+      }
+    },
+    "out": {
+      "response_text": [
+        "N295.string_input"
+      ]
+    }
+  },
+  {
+    "id": 296,
+    "type": "String_To_Escaped_JSON",
+    "order": 347,
+    "in": {
+      "string_input": {
+        "from": "N294.combined_string"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N308.value_text"
+      ]
+    }
+  },
+  {
+    "id": 315,
+    "type": "LLMCall",
+    "order": 348,
+    "in": {
+      "llm_provider": {
+        "from": "N325.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N327.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N326.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N336.string_input"
+      ]
+    }
+  },
+  {
+    "id": 295,
+    "type": "String_To_Escaped_JSON",
+    "order": 349,
+    "in": {
+      "string_input": {
+        "from": "N307.response_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N304.value_text"
+      ]
+    }
+  },
+  {
+    "id": 336,
+    "type": "JSON_Cleaner",
+    "order": 350,
+    "in": {
+      "string_input": {
+        "from": "N315.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N334.json_input",
+        "N335.json_input"
+      ]
+    }
+  },
+  {
+    "id": 304,
+    "type": "JSON_Edit",
+    "order": 351,
+    "in": {
+      "json_input": {
+        "from": "N305.STRING"
+      },
+      "key_path": "IMAGE_DESCRIPTION_OR_PROMPT",
+      "value_text": {
+        "from": "N295.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N308.json_input"
+      ]
+    }
+  },
+  {
+    "id": 334,
+    "type": "JSON_Read",
+    "order": 352,
+    "in": {
+      "json_input": {
+        "from": "N336.json_string"
+      },
+      "key_path": "TOOL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N332.input_string"
+      ]
+    }
+  },
+  {
+    "id": 335,
+    "type": "JSON_Read",
+    "order": 353,
+    "in": {
+      "json_input": {
+        "from": "N336.json_string"
+      },
+      "key_path": "CONTENT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N355.string_input"
+      ]
+    }
+  },
+  {
+    "id": 308,
+    "type": "JSON_Edit",
+    "order": 354,
+    "in": {
+      "json_input": {
+        "from": "N304.json_string"
+      },
+      "key_path": "OCR",
+      "value_text": {
+        "from": "N296.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N309.json_input"
+      ]
+    }
+  },
+  {
+    "id": 332,
+    "type": "Route",
+    "order": 355,
+    "in": {
+      "input_string": {
+        "from": "N334.value_text"
+      },
+      "default_branch": 5
+    },
+    "dynamic": {
+      "branches": [
+        {
+          "left": "contains",
+          "right": "Update_Purpose"
+        },
+        {
+          "left": "contains",
+          "right": "Update_Current_Goal"
+        },
+        {
+          "left": "contains",
+          "right": "Update_Current_Step"
+        },
+        {
+          "left": "contains",
+          "right": "Sleep"
+        },
+        {
+          "left": "contains",
+          "right": "No_Update"
+        }
+      ]
+    },
+    "out": {
+      "branch_1": [
+        "N361.input"
+      ],
+      "branch_2": [
+        "N365.input"
+      ],
+      "branch_3": [
+        "N367.input"
+      ],
+      "branch_4": [
+        "N371.input"
+      ],
+      "branch_5": [
+        "N437.input"
+      ],
+      "index_output": [
+        "N341.input_0"
+      ]
+    }
+  },
+  {
+    "id": 355,
+    "type": "String_To_Escaped_JSON",
+    "order": 356,
+    "in": {
+      "string_input": {
+        "from": "N335.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N366.text_2",
+        "N364.text_2",
+        "N333.text_2"
+      ]
+    }
+  },
+  {
+    "id": 309,
+    "type": "JSON_Edit",
+    "order": 357,
+    "in": {
+      "json_input": {
+        "from": "N308.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N297.text_input"
+      ]
+    }
+  },
+  {
+    "id": 361,
+    "type": "Trigger",
+    "order": 358,
+    "in": {
+      "input": {
+        "from": "N332.branch_1"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N333.text_1"
+      ]
+    }
+  },
+  {
+    "id": 365,
+    "type": "Trigger",
+    "order": 359,
+    "in": {
+      "input": {
+        "from": "N332.branch_2"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N364.text_1"
+      ]
+    }
+  },
+  {
+    "id": 367,
+    "type": "Trigger",
+    "order": 360,
+    "in": {
+      "input": {
+        "from": "N332.branch_3"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N366.text_1"
+      ]
+    }
+  },
+  {
+    "id": 371,
+    "type": "Trigger",
+    "order": 361,
+    "in": {
+      "input": {
+        "from": "N332.branch_4"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N377.text_1"
+      ]
+    }
+  },
+  {
+    "id": 437,
+    "type": "Trigger",
+    "order": 362,
+    "in": {
+      "input": {
+        "from": "N332.branch_5"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N433.text_12"
+      ]
+    }
+  },
+  {
+    "id": 341,
+    "type": "Reroute",
+    "order": 363,
+    "in": {
+      "input_0": {
+        "from": "N332.index_output"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N342.input_0"
+      ]
+    }
+  },
+  {
+    "id": 297,
+    "type": "File_Write",
+    "order": 364,
+    "in": {
+      "file_path": {
+        "from": "N306.STRING"
+      },
+      "text_input": {
+        "from": "N309.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "Module 4 body branch updated AGENT_STATE."
+    },
+    "out": {
+      "output_text": [
+        "N310.on_true"
+      ]
+    }
+  },
+  {
+    "id": 333,
+    "type": "Prompt_Combine",
+    "order": 365,
+    "in": {
+      "text_1": {
+        "from": "N361.trigger_string"
+      },
+      "text_2": {
+        "from": "N355.escaped_json"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N345.value_text"
+      ]
+    }
+  },
+  {
+    "id": 364,
+    "type": "Prompt_Combine",
+    "order": 366,
+    "in": {
+      "text_1": {
+        "from": "N365.trigger_string"
+      },
+      "text_2": {
+        "from": "N355.escaped_json"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N349.value_text"
+      ]
+    }
+  },
+  {
+    "id": 366,
+    "type": "Prompt_Combine",
+    "order": 367,
+    "in": {
+      "text_1": {
+        "from": "N367.trigger_string"
+      },
+      "text_2": {
+        "from": "N355.escaped_json"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N357.value_text"
+      ]
+    }
+  },
+  {
+    "id": 377,
+    "type": "Prompt_Combine",
+    "order": 368,
+    "in": {
+      "text_1": {
+        "from": "N371.trigger_string"
+      },
+      "text_2": {
+        "from": "N376.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N372.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 433,
+    "type": "Prompt_Combine",
+    "order": 369,
+    "in": {
+      "text_1": "CONTEXT:\n\nCURRENT_GOAL:\n",
+      "text_2": {
+        "from": "N430.STRING"
+      },
+      "text_3": "\nCURRENT_STEP:\n",
+      "text_4": {
+        "from": "N416.STRING"
+      },
+      "text_5": "\n\nShort Term Memory (STM):\n",
+      "text_6": {
+        "from": "N418.STRING"
+      },
+      "text_7": "\n\nLAST_RESPONSES:\n",
+      "text_8": {
+        "from": "N431.STRING"
+      },
+      "text_9": "\n\nTHOUGHT/REQUEST:\n",
+      "text_10": {
+        "from": "N436.output_0"
+      },
+      "text_11": {
+        "from": "N420.STRING"
+      },
+      "text_12": {
+        "from": "N437.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nShort Term Memory (STM):\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nTHOUGHT/REQUEST:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N424.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 342,
+    "type": "Reroute",
+    "order": 370,
+    "in": {
+      "input_0": {
+        "from": "N341.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N340.index"
+      ]
+    }
+  },
+  {
+    "id": 345,
+    "type": "JSON_Edit",
+    "order": 371,
+    "in": {
+      "json_input": {
+        "from": "N358.STRING"
+      },
+      "key_path": "PURPOSE",
+      "value_text": {
+        "from": "N333.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N346.json_input"
+      ]
+    }
+  },
+  {
+    "id": 349,
+    "type": "JSON_Edit",
+    "order": 372,
+    "in": {
+      "json_input": {
+        "from": "N358.STRING"
+      },
+      "key_path": "CURRENT_GOAL",
+      "value_text": {
+        "from": "N364.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N350.json_input"
+      ]
+    }
+  },
+  {
+    "id": 357,
+    "type": "JSON_Edit",
+    "order": 373,
+    "in": {
+      "json_input": {
+        "from": "N358.STRING"
+      },
+      "key_path": "CURRENT_STEP",
+      "value_text": {
+        "from": "N366.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N356.json_input"
+      ]
+    }
+  },
+  {
+    "id": 372,
+    "type": "Embedding_Bundle_To_JSON",
+    "order": 374,
+    "in": {
+      "embedding_bundle_string": {
+        "from": "N377.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N374.json_input",
+        "N381.input"
+      ]
+    }
+  },
+  {
+    "id": 424,
+    "type": "LLMCall",
+    "order": 375,
+    "in": {
+      "llm_provider": {
+        "from": "N434.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N433.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N432.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N421.query_text"
+      ]
+    }
+  },
+  {
+    "id": 346,
+    "type": "JSON_Edit",
+    "order": 376,
+    "in": {
+      "json_input": {
+        "from": "N345.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I updated my purpose. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N347.text_input"
+      ]
+    }
+  },
+  {
+    "id": 350,
+    "type": "JSON_Edit",
+    "order": 377,
+    "in": {
+      "json_input": {
+        "from": "N349.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I updated my current goal. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N351.text_input"
+      ]
+    }
+  },
+  {
+    "id": 356,
+    "type": "JSON_Edit",
+    "order": 378,
+    "in": {
+      "json_input": {
+        "from": "N357.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I updated my current step. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N352.text_input"
+      ]
+    }
+  },
+  {
+    "id": 374,
+    "type": "JSON_Count_keys",
+    "order": 379,
+    "in": {
+      "json_input": {
+        "from": "N372.json_string"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N373.b"
+      ]
+    }
+  },
+  {
+    "id": 421,
+    "type": "Embedding_Query",
+    "order": 380,
+    "in": {
+      "embedding_provider": {
+        "from": "N423.EMBEDDING_PROVIDER"
+      },
+      "embedding_bundle_string": {
+        "from": "N425.STRING"
+      },
+      "query_text": {
+        "from": "N424.response_text"
+      },
+      "top_k": {
+        "from": "N422.INT"
+      },
+      "timeout": 30
+    },
+    "out": {
+      "results_json_string": [
+        "N417.json_input"
+      ]
+    }
+  },
+  {
+    "id": 347,
+    "type": "File_Write",
+    "order": 381,
+    "in": {
+      "file_path": {
+        "from": "N344.STRING"
+      },
+      "text_input": {
+        "from": "N346.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N340.value0"
+      ]
+    }
+  },
+  {
+    "id": 351,
+    "type": "File_Write",
+    "order": 382,
+    "in": {
+      "file_path": {
+        "from": "N344.STRING"
+      },
+      "text_input": {
+        "from": "N350.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N340.value1"
+      ]
+    }
+  },
+  {
+    "id": 352,
+    "type": "File_Write",
+    "order": 383,
+    "in": {
+      "file_path": {
+        "from": "N344.STRING"
+      },
+      "text_input": {
+        "from": "N356.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N340.value2"
+      ]
+    }
+  },
+  {
+    "id": 373,
+    "type": "easy compare",
+    "order": 384,
+    "in": {
+      "a": {
+        "from": "N375.INT"
+      },
+      "b": {
+        "from": "N374.key_count"
+      },
+      "comparison": "a < b"
+    },
+    "out": {
+      "boolean": [
+        "N381.boolean"
+      ]
+    }
+  },
+  {
+    "id": 417,
+    "type": "Embedding_Query_To_JSON",
+    "order": 385,
+    "in": {
+      "json_input": {
+        "from": "N421.results_json_string"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N426.json_source",
+        "N485.input_0"
+      ]
+    }
+  },
+  {
+    "id": 381,
+    "type": "Boolean_Output_Switch",
+    "order": 386,
+    "in": {
+      "input": {
+        "from": "N372.json_string"
+      },
+      "boolean": {
+        "from": "N373.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N404.json_destination"
+      ],
+      "on_false": [
+        "N379.input"
+      ],
+      "index_output": [
+        "N408.input_0"
+      ]
+    }
+  },
+  {
+    "id": 426,
+    "type": "JSON_Tally_Found_Keys",
+    "order": 387,
+    "in": {
+      "json_source": {
+        "from": "N417.json_output"
+      },
+      "json_destination": {
+        "from": "N427.STRING"
+      },
+      "sub_key_path": "IMPORTANCE"
+    },
+    "out": {
+      "json_output": [
+        "N428.text_input"
+      ]
+    }
+  },
+  {
+    "id": 485,
+    "type": "Reroute",
+    "order": 388,
+    "in": {
+      "input_0": {
+        "from": "N417.json_output"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N454.text_10"
+      ]
+    }
+  },
+  {
+    "id": 404,
+    "type": "JSON_Mass_Math_Keys",
+    "order": 389,
+    "in": {
+      "json_destination": {
+        "from": "N381.on_true"
+      },
+      "operation": "add",
+      "json_source": {
+        "from": "N405.STRING"
+      },
+      "min": 0,
+      "max": 999999
+    },
+    "out": {
+      "json_output": [
+        "N403.json_input"
+      ]
+    }
+  },
+  {
+    "id": 379,
+    "type": "Trigger",
+    "order": 390,
+    "in": {
+      "input": {
+        "from": "N381.on_false"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N382.text_1"
+      ]
+    }
+  },
+  {
+    "id": 408,
+    "type": "Reroute",
+    "order": 391,
+    "in": {
+      "input_0": {
+        "from": "N381.index_output"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N407.input_0"
+      ]
+    }
+  },
+  {
+    "id": 428,
+    "type": "File_Write",
+    "order": 392,
+    "in": {
+      "file_path": {
+        "from": "N435.STRING"
+      },
+      "text_input": {
+        "from": "N426.json_output"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 454,
+    "type": "Prompt_Combine",
+    "order": 393,
+    "in": {
+      "text_1": "PURPOSE:\n",
+      "text_2": {
+        "from": "N460.output_0"
+      },
+      "text_3": "\n\nCURRENT_GOAL:\n",
+      "text_4": {
+        "from": "N460.output_1"
+      },
+      "text_5": "\n\nCURRENT_STEP:\n",
+      "text_6": {
+        "from": "N460.output_2"
+      },
+      "text_7": "\n\nEMOTION:\n",
+      "text_8": {
+        "from": "N460.output_3"
+      },
+      "text_9": "\n\nRECALLED_LTM_JSON:\n",
+      "text_10": {
+        "from": "N485.output_0"
+      },
+      "text_11": "\n\nShort Term Memory (STM):\n",
+      "text_12": {
+        "from": "N457.STRING"
+      },
+      "text_13": "\n\nLAST_RESPONSES:\n",
+      "text_14": {
+        "from": "N455.STRING"
+      },
+      "text_15": "\n\nCONSCIOUS_THOUGHT:\n",
+      "text_16": {
+        "from": "N459.STRING"
+      },
+      "text_17": "\n\nReturn only one strict JSON object. No markdown fences. Allowed TOOL values are USE_TEXT or GENERATE_IMAGE. CONTENT must be no more than 30 words.\n",
+      "text_18": {
+        "from": "N456.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nCURRENT_GOAL:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nCURRENT_STEP:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nEMOTION:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nRECALLED_LTM_JSON:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nShort Term Memory (STM):\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nCONSCIOUS_THOUGHT:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nReturn only one strict JSON object. No markdown fences. Allowed TOOL values are USE_TEXT or GENERATE_IMAGE. CONTENT must be no more than 30 words.\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N452.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 403,
+    "type": "JSON_Mass_Math",
+    "order": 394,
+    "in": {
+      "json_input": {
+        "from": "N404.json_output"
+      },
+      "sub_key_path": "IMPORTANCE",
+      "operation": "multiply",
+      "int": 1,
+      "min": 0,
+      "max": 999999
+    },
+    "out": {
+      "json_output": [
+        "N399.json_input"
+      ],
+      "lowest_value": [
+        "N399.int"
+      ]
+    }
+  },
+  {
+    "id": 382,
+    "type": "Prompt_Combine",
+    "order": 395,
+    "in": {
+      "text_1": {
+        "from": "N379.trigger_string"
+      },
+      "text_2": {
+        "from": "N409.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N383.json_input"
+      ]
+    }
+  },
+  {
+    "id": 407,
+    "type": "Reroute",
+    "order": 396,
+    "in": {
+      "input_0": {
+        "from": "N408.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N414.index"
+      ]
+    }
+  },
+  {
+    "id": 452,
+    "type": "LLMCall",
+    "order": 397,
+    "in": {
+      "llm_provider": {
+        "from": "N451.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N454.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N453.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N462.string_input"
+      ]
+    }
+  },
+  {
+    "id": 399,
+    "type": "JSON_Mass_Math",
+    "order": 398,
+    "in": {
+      "json_input": {
+        "from": "N403.json_output"
+      },
+      "sub_key_path": "IMPORTANCE",
+      "operation": "subtract",
+      "int": {
+        "from": "N403.lowest_value"
+      },
+      "min": 0,
+      "max": 99
+    },
+    "out": {
+      "json_output": [
+        "N396.json_input"
+      ]
+    }
+  },
+  {
+    "id": 383,
+    "type": "JSON_Edit",
+    "order": 399,
+    "in": {
+      "json_input": {
+        "from": "N382.combined_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I tried to sleep. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N415.text_input"
+      ]
+    }
+  },
+  {
+    "id": 462,
+    "type": "JSON_Cleaner",
+    "order": 400,
+    "in": {
+      "string_input": {
+        "from": "N452.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N463.json_input",
+        "N471.json_input"
+      ]
+    }
+  },
+  {
+    "id": 396,
+    "type": "JSON_Mass_Remove",
+    "order": 401,
+    "in": {
+      "json_input": {
+        "from": "N399.json_output"
+      },
+      "max_rootkeys": {
+        "from": "N400.INT"
+      },
+      "sub_key_path": "IMPORTANCE",
+      "logic": "<=",
+      "int": {
+        "from": "N398.INT"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N394.json_input",
+        "N406.chunk_input"
+      ]
+    }
+  },
+  {
+    "id": 415,
+    "type": "File_Write",
+    "order": 402,
+    "in": {
+      "file_path": {
+        "from": "N384.STRING"
+      },
+      "text_input": {
+        "from": "N383.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N414.value1"
+      ]
+    }
+  },
+  {
+    "id": 463,
+    "type": "JSON_Read",
+    "order": 403,
+    "in": {
+      "json_input": {
+        "from": "N462.json_string"
+      },
+      "key_path": "TOOL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N470.input_string"
+      ]
+    }
+  },
+  {
+    "id": 471,
+    "type": "JSON_Read",
+    "order": 404,
+    "in": {
+      "json_input": {
+        "from": "N462.json_string"
+      },
+      "key_path": "CONTENT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N472.text_2",
+        "N479.string_input"
+      ]
+    }
+  },
+  {
+    "id": 394,
+    "type": "JSON_Count_keys",
+    "order": 405,
+    "in": {
+      "json_input": {
+        "from": "N396.json_output"
+      },
+      "count_mode": "Root"
+    }
+  },
+  {
+    "id": 406,
+    "type": "Embedding",
+    "order": 406,
+    "in": {
+      "embedding_provider": {
+        "from": "N397.EMBEDDING_PROVIDER"
+      },
+      "chunk_input": {
+        "from": "N396.json_output"
+      },
+      "input_format": "json_list",
+      "chunk_break_marker": "\n---CHUNK_BREAK---\n",
+      "mode": "Overwrite"
+    },
+    "out": {
+      "embedding_bundle_string": [
+        "N410.text_input"
+      ]
+    }
+  },
+  {
+    "id": 470,
+    "type": "Route",
+    "order": 407,
+    "in": {
+      "input_string": {
+        "from": "N463.value_text"
+      },
+      "default_branch": 1
+    },
+    "dynamic": {
+      "branches": [
+        {
+          "left": "contains",
+          "right": "USE_TEXT"
+        },
+        {
+          "left": "contains",
+          "right": "GENERATE_IMAGE"
+        }
+      ]
+    },
+    "out": {
+      "branch_1": [
+        "N468.input"
+      ],
+      "branch_2": [
+        "N473.input"
+      ],
+      "index_output": [
+        "N465.a"
+      ]
+    }
+  },
+  {
+    "id": 479,
+    "type": "String_To_Escaped_JSON",
+    "order": 408,
+    "in": {
+      "string_input": {
+        "from": "N471.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N469.value_text",
+        "N477.value_text"
+      ]
+    }
+  },
+  {
+    "id": 410,
+    "type": "File_Write",
+    "order": 409,
+    "in": {
+      "file_path": {
+        "from": "N395.STRING"
+      },
+      "text_input": {
+        "from": "N406.embedding_bundle_string"
+      },
+      "mode": "overwrite",
+      "success_text": "M"
+    },
+    "out": {
+      "output_text": [
+        "N392.text_1"
+      ]
+    }
+  },
+  {
+    "id": 468,
+    "type": "Trigger",
+    "order": 410,
+    "in": {
+      "input": {
+        "from": "N470.branch_1"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N476.text_1"
+      ]
+    }
+  },
+  {
+    "id": 473,
+    "type": "Trigger",
+    "order": 411,
+    "in": {
+      "input": {
+        "from": "N470.branch_2"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N472.text_1"
+      ]
+    }
+  },
+  {
+    "id": 465,
+    "type": "easy mathInt",
+    "order": 412,
+    "in": {
+      "a": {
+        "from": "N470.index_output"
+      },
+      "b": 1,
+      "operation": "subtract"
+    },
+    "out": {
+      "INT": [
+        "N466.input_0"
+      ]
+    }
+  },
+  {
+    "id": 392,
+    "type": "Prompt_Combine",
+    "order": 413,
+    "in": {
+      "text_1": {
+        "from": "N410.output_text"
+      },
+      "text_2": {
+        "from": "N393.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N390.json_input"
+      ]
+    }
+  },
+  {
+    "id": 476,
+    "type": "Prompt_Combine",
+    "order": 414,
+    "in": {
+      "text_1": {
+        "from": "N468.trigger_string"
+      },
+      "text_2": {
+        "from": "N464.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N477.json_input"
+      ]
+    }
+  },
+  {
+    "id": 472,
+    "type": "Prompt_Combine",
+    "order": 415,
+    "in": {
+      "text_1": {
+        "from": "N473.trigger_string"
+      },
+      "text_2": {
+        "from": "N471.value_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N444.text"
+      ]
+    }
+  },
+  {
+    "id": 466,
+    "type": "Reroute",
+    "order": 416,
+    "in": {
+      "input_0": {
+        "from": "N465.INT"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N449.index"
+      ]
+    }
+  },
+  {
+    "id": 390,
+    "type": "JSON_Edit",
+    "order": 417,
+    "in": {
+      "json_input": {
+        "from": "N392.combined_string"
+      },
+      "key_path": "LTM_ENTRY_COUNT",
+      "value_text": "False"
+    },
+    "out": {
+      "json_string": [
+        "N411.text_input"
+      ]
+    }
+  },
+  {
+    "id": 477,
+    "type": "JSON_Edit",
+    "order": 418,
+    "in": {
+      "json_input": {
+        "from": "N476.combined_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": {
+        "from": "N479.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N483.text_input"
+      ]
+    }
+  },
+  {
+    "id": 444,
+    "type": "CLIPTextEncode",
+    "order": 419,
+    "in": {
+      "clip": {
+        "from": "N446.CLIP"
+      },
+      "text": {
+        "from": "N472.combined_string"
+      }
+    },
+    "out": {
+      "CONDITIONING": [
+        "N442.positive"
+      ]
+    }
+  },
+  {
+    "id": 411,
+    "type": "File_Write",
+    "order": 420,
+    "in": {
+      "file_path": {
+        "from": "N391.STRING"
+      },
+      "text_input": {
+        "from": "N390.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "{}"
+    },
+    "out": {
+      "output_text": [
+        "N412.text_input"
+      ]
+    }
+  },
+  {
+    "id": 483,
+    "type": "File_Write",
+    "order": 421,
+    "in": {
+      "file_path": {
+        "from": "N467.STRING"
+      },
+      "text_input": {
+        "from": "N477.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N449.value0"
+      ]
+    }
+  },
+  {
+    "id": 442,
+    "type": "KSampler",
+    "order": 422,
+    "in": {
+      "model": {
+        "from": "N443.MODEL"
+      },
+      "positive": {
+        "from": "N444.CONDITIONING"
+      },
+      "negative": {
+        "from": "N438.CONDITIONING"
+      },
+      "latent_image": {
+        "from": "N445.LATENT"
+      },
+      "seed": 0,
+      "steps": "fixed",
+      "cfg": 8,
+      "sampler_name": 1,
+      "scheduler": "res_multistep",
+      "denoise": "simple"
+    },
+    "out": {
+      "LATENT": [
+        "N440.samples"
+      ]
+    }
+  },
+  {
+    "id": 412,
+    "type": "File_Write",
+    "order": 423,
+    "in": {
+      "file_path": {
+        "from": "N389.STRING"
+      },
+      "text_input": {
+        "from": "N411.output_text"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N387.text_1"
+      ]
+    }
+  },
+  {
+    "id": 440,
+    "type": "VAEDecode",
+    "order": 424,
+    "in": {
+      "samples": {
+        "from": "N442.LATENT"
+      },
+      "vae": {
+        "from": "N439.VAE"
+      }
+    },
+    "out": {
+      "IMAGE": [
+        "N484.image_input"
+      ]
+    }
+  },
+  {
+    "id": 387,
+    "type": "Prompt_Combine",
+    "order": 425,
+    "in": {
+      "text_1": {
+        "from": "N412.output_text"
+      },
+      "text_2": {
+        "from": "N388.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N385.json_input"
+      ]
+    }
+  },
+  {
+    "id": 484,
+    "type": "Save_Media_As",
+    "order": 426,
+    "in": {
+      "image_input": {
+        "from": "N440.IMAGE"
+      },
+      "media_format": "png"
+    },
+    "out": {
+      "file_path": [
+        "N475.input"
+      ]
+    }
+  },
+  {
+    "id": 385,
+    "type": "JSON_Edit",
+    "order": 427,
+    "in": {
+      "json_input": {
+        "from": "N387.combined_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I just woke up from my sleep. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N413.text_input"
+      ]
+    }
+  },
+  {
+    "id": 475,
+    "type": "Trigger",
+    "order": 428,
+    "in": {
+      "input": {
+        "from": "N484.file_path"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N478.text_1"
+      ]
+    }
+  },
+  {
+    "id": 413,
+    "type": "File_Write",
+    "order": 429,
+    "in": {
+      "file_path": {
+        "from": "N386.STRING"
+      },
+      "text_input": {
+        "from": "N385.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N414.value0"
+      ]
+    }
+  },
+  {
+    "id": 478,
+    "type": "Prompt_Combine",
+    "order": 430,
+    "in": {
+      "text_1": {
+        "from": "N475.trigger_string"
+      },
+      "text_2": {
+        "from": "N464.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N469.json_input"
+      ]
+    }
+  },
+  {
+    "id": 414,
+    "type": "easy anythingIndexSwitch",
+    "order": 431,
+    "in": {
+      "value0": {
+        "from": "N413.output_text"
+      },
+      "value1": {
+        "from": "N415.output_text"
+      },
+      "index": {
+        "from": "N407.output_0"
+      }
+    },
+    "out": {
+      "value": [
+        "N340.value3"
+      ]
+    }
+  },
+  {
+    "id": 469,
+    "type": "JSON_Edit",
+    "order": 432,
+    "in": {
+      "json_input": {
+        "from": "N478.combined_string"
+      },
+      "key_path": "IMAGE_DESCRIPTION_OR_PROMPT",
+      "value_text": {
+        "from": "N479.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N480.json_input"
+      ]
+    }
+  },
+  {
+    "id": 480,
+    "type": "JSON_Edit",
+    "order": 433,
+    "in": {
+      "json_input": {
+        "from": "N469.json_string"
+      },
+      "key_path": "OCR",
+      "value_text": "Imagined"
+    },
+    "out": {
+      "json_string": [
+        "N481.json_input"
+      ]
+    }
+  },
+  {
+    "id": 481,
+    "type": "JSON_Edit",
+    "order": 434,
+    "in": {
+      "json_input": {
+        "from": "N480.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I imagined this image. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N482.text_input"
+      ]
+    }
+  },
+  {
+    "id": 482,
+    "type": "File_Write",
+    "order": 435,
+    "in": {
+      "file_path": {
+        "from": "N467.STRING"
+      },
+      "text_input": {
+        "from": "N481.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N449.value1"
+      ]
+    }
+  },
+  {
+    "id": 449,
+    "type": "easy anythingIndexSwitch",
+    "order": 436,
+    "in": {
+      "value0": {
+        "from": "N483.output_text"
+      },
+      "value1": {
+        "from": "N482.output_text"
+      },
+      "index": {
+        "from": "N466.output_0"
+      }
+    },
+    "out": {
+      "value": [
+        "N340.value4"
+      ]
+    }
+  },
+  {
+    "id": 340,
+    "type": "easy anythingIndexSwitch",
+    "order": 437,
+    "in": {
+      "value0": {
+        "from": "N347.output_text"
+      },
+      "value1": {
+        "from": "N351.output_text"
+      },
+      "index": {
+        "from": "N342.output_0"
+      },
+      "value2": {
+        "from": "N352.output_text"
+      },
+      "value3": {
+        "from": "N414.value"
+      },
+      "value4": {
+        "from": "N449.value"
+      }
+    },
+    "out": {
+      "value": [
+        "N486.input_0"
+      ]
+    }
+  },
+  {
+    "id": 486,
+    "type": "Reroute",
+    "order": 438,
+    "in": {
+      "input_0": {
+        "from": "N340.value"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N310.on_false"
+      ]
+    }
+  },
+  {
+    "id": 310,
+    "type": "easy ifElse",
+    "order": 439,
+    "in": {
+      "on_true": {
+        "from": "N297.output_text"
+      },
+      "on_false": {
+        "from": "N486.output_0"
+      },
+      "boolean": {
+        "from": "N314.output_0"
+      }
+    },
+    "out": {
+      "*": [
+        "N502.input"
+      ]
+    }
+  },
+  {
+    "id": 502,
+    "type": "Trigger",
+    "order": 440,
+    "in": {
+      "input": {
+        "from": "N310.*"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N497.text_1",
+        "N500.input_0",
+        "N504.input_0"
+      ]
+    }
+  },
+  {
+    "id": 497,
+    "type": "Prompt_Combine",
+    "order": 441,
+    "in": {
+      "text_1": {
+        "from": "N502.trigger_string"
+      },
+      "text_2": {
+        "from": "N496.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N498.file_path"
+      ]
+    }
+  },
+  {
+    "id": 500,
+    "type": "Reroute",
+    "order": 442,
+    "in": {
+      "input_0": {
+        "from": "N502.trigger_string"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N505.text_1"
+      ]
+    }
+  },
+  {
+    "id": 504,
+    "type": "Reroute",
+    "order": 443,
+    "in": {
+      "input_0": {
+        "from": "N502.trigger_string"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N503.text_1"
+      ]
+    }
+  },
+  {
+    "id": 498,
+    "type": "File_Read",
+    "order": 444,
+    "in": {
+      "file_path": {
+        "from": "N497.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N488.json_input",
+        "N499.json_input",
+        "N508.json_input"
+      ]
+    }
+  },
+  {
+    "id": 505,
+    "type": "Prompt_Combine",
+    "order": 445,
+    "in": {
+      "text_1": {
+        "from": "N500.output_0"
+      },
+      "text_2": {
+        "from": "N495.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N506.file_path"
+      ]
+    }
+  },
+  {
+    "id": 503,
+    "type": "Prompt_Combine",
+    "order": 446,
+    "in": {
+      "text_1": {
+        "from": "N504.output_0"
+      },
+      "text_2": {
+        "from": "N493.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N494.file_path"
+      ]
+    }
+  },
+  {
+    "id": 488,
+    "type": "JSON_Read",
+    "order": 447,
+    "in": {
+      "json_input": {
+        "from": "N498.file_text"
+      },
+      "key_path": "OCR",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N507.text_6",
+        "N509.text_8"
+      ]
+    }
+  },
+  {
+    "id": 499,
+    "type": "JSON_Read",
+    "order": 448,
+    "in": {
+      "json_input": {
+        "from": "N498.file_text"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N507.text_8",
+        "N509.text_2"
+      ]
+    }
+  },
+  {
+    "id": 508,
+    "type": "JSON_Read",
+    "order": 449,
+    "in": {
+      "json_input": {
+        "from": "N498.file_text"
+      },
+      "key_path": "IMAGE_DESCRIPTION_OR_PROMPT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N507.text_4",
+        "N509.text_6"
+      ]
+    }
+  },
+  {
+    "id": 506,
+    "type": "File_Read",
+    "order": 450,
+    "in": {
+      "file_path": {
+        "from": "N505.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N512.json_input"
+      ]
+    }
+  },
+  {
+    "id": 494,
+    "type": "File_Read",
+    "order": 451,
+    "in": {
+      "file_path": {
+        "from": "N503.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N491.json_input"
+      ]
+    }
+  },
+  {
+    "id": 507,
+    "type": "Prompt_Combine",
+    "order": 452,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N510.escaped_json"
+      },
+      "text_3": "\",\"QUERY\":{\"IMAGE_DESCRIPTION_OR_PROMPT\":\"",
+      "text_4": {
+        "from": "N508.value_text"
+      },
+      "text_5": "\",\"OCR\":\"",
+      "text_6": {
+        "from": "N488.value_text"
+      },
+      "text_7": "\",\"SUBCONSCIOUS_USER\":\"",
+      "text_8": {
+        "from": "N499.value_text"
+      },
+      "text_9": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"IMAGE_DESCRIPTION_OR_PROMPT\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"OCR\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"SUBCONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N491.value_text"
+      ]
+    }
+  },
+  {
+    "id": 509,
+    "type": "Prompt_Combine",
+    "order": 453,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N499.value_text"
+      },
+      "text_3": "\",\"QUERY\":{\"CONSCIOUS_USER\":\"",
+      "text_4": {
+        "from": "N510.escaped_json"
+      },
+      "text_5": "\",\"IMAGE_DESCRIPTION_OR_PROMPT\":\"",
+      "text_6": {
+        "from": "N508.value_text"
+      },
+      "text_7": "\",\"OCR\":\"",
+      "text_8": {
+        "from": "N488.value_text"
+      },
+      "text_9": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"CONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"IMAGE_DESCRIPTION_OR_PROMPT\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"OCR\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N512.value_text"
+      ]
+    }
+  },
+  {
+    "id": 491,
+    "type": "JSON_Append",
+    "order": 454,
+    "in": {
+      "json_input": {
+        "from": "N494.file_text"
+      },
+      "key_path": {
+        "from": "N501.combined_string"
+      },
+      "value_text": {
+        "from": "N507.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N487.text_input"
+      ]
+    }
+  },
+  {
+    "id": 512,
+    "type": "JSON_Append",
+    "order": 455,
+    "in": {
+      "json_input": {
+        "from": "N506.file_text"
+      },
+      "key_path": {
+        "from": "N501.combined_string"
+      },
+      "value_text": {
+        "from": "N509.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N514.text_input"
+      ]
+    }
+  },
+  {
+    "id": 487,
+    "type": "File_Write",
+    "order": 456,
+    "in": {
+      "file_path": {
+        "from": "N490.STRING"
+      },
+      "text_input": {
+        "from": "N491.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N489.text_1"
+      ]
+    }
+  },
+  {
+    "id": 514,
+    "type": "File_Write",
+    "order": 457,
+    "in": {
+      "file_path": {
+        "from": "N513.STRING"
+      },
+      "text_input": {
+        "from": "N512.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N489.text_2"
+      ]
+    }
+  },
+  {
+    "id": 489,
+    "type": "Prompt_Combine",
+    "order": 458,
+    "in": {
+      "text_1": {
+        "from": "N487.output_text"
+      },
+      "text_2": {
+        "from": "N514.output_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N555.input"
+      ]
+    }
+  },
+  {
+    "id": 555,
+    "type": "Trigger",
+    "order": 459,
+    "in": {
+      "input": {
+        "from": "N489.combined_string"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N521.text_1",
+        "N522.text_1",
+        "N539.text_1"
+      ]
+    }
+  },
+  {
+    "id": 521,
+    "type": "Prompt_Combine",
+    "order": 460,
+    "in": {
+      "text_1": {
+        "from": "N555.trigger_string"
+      },
+      "text_2": {
+        "from": "N541.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N554.file_path"
+      ]
+    }
+  },
+  {
+    "id": 522,
+    "type": "Prompt_Combine",
+    "order": 461,
+    "in": {
+      "text_1": {
+        "from": "N555.trigger_string"
+      },
+      "text_2": {
+        "from": "N556.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N553.file_path"
+      ]
+    }
+  },
+  {
+    "id": 539,
+    "type": "Prompt_Combine",
+    "order": 462,
+    "in": {
+      "text_1": {
+        "from": "N555.trigger_string"
+      },
+      "text_2": {
+        "from": "N540.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N538.file_path"
+      ]
+    }
+  },
+  {
+    "id": 554,
+    "type": "File_Read",
+    "order": 463,
+    "in": {
+      "file_path": {
+        "from": "N521.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N523.json_input",
+        "N524.json_input",
+        "N533.json_input"
+      ]
+    }
+  },
+  {
+    "id": 553,
+    "type": "File_Read",
+    "order": 464,
+    "in": {
+      "file_path": {
+        "from": "N522.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N531.json_input"
+      ]
+    }
+  },
+  {
+    "id": 538,
+    "type": "File_Read",
+    "order": 465,
+    "in": {
+      "file_path": {
+        "from": "N539.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N519.input_0",
+        "N537.json_input"
+      ]
+    }
+  },
+  {
+    "id": 523,
+    "type": "JSON_Read",
+    "order": 466,
+    "in": {
+      "json_input": {
+        "from": "N554.file_text"
+      },
+      "key_path": "LTM_ENTRY_COUNT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N536.input",
+        "N543.text_12"
+      ]
+    }
+  },
+  {
+    "id": 524,
+    "type": "JSON_Read",
+    "order": 467,
+    "in": {
+      "json_input": {
+        "from": "N554.file_text"
+      },
+      "key_path": "LTM_MAX_WINDOW",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N525.input"
+      ]
+    }
+  },
+  {
+    "id": 533,
+    "type": "JSON_Read",
+    "order": 468,
+    "in": {
+      "json_input": {
+        "from": "N554.file_text"
+      },
+      "key_path": "LTM_MAX_ENTRIES",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N534.input_0",
+        "N535.input"
+      ]
+    }
+  },
+  {
+    "id": 531,
+    "type": "JSON_TO_Markdown",
+    "order": 469,
+    "in": {
+      "json_input": {
+        "from": "N553.file_text"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N543.text_10"
+      ]
+    }
+  },
+  {
+    "id": 519,
+    "type": "Reroute",
+    "order": 470,
+    "in": {
+      "input_0": {
+        "from": "N538.file_text"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N520.input_0"
+      ]
+    }
+  },
+  {
+    "id": 537,
+    "type": "JSON_to_outputs",
+    "order": 471,
+    "in": {
+      "json_input": {
+        "from": "N538.file_text"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N543.text_2"
+      ],
+      "output_1": [
+        "N543.text_4"
+      ],
+      "output_2": [
+        "N543.text_6"
+      ]
+    }
+  },
+  {
+    "id": 536,
+    "type": "Any_To_Something",
+    "order": 472,
+    "in": {
+      "input": {
+        "from": "N523.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N527.a",
+        "N529.a"
+      ]
+    }
+  },
+  {
+    "id": 525,
+    "type": "Any_To_Something",
+    "order": 473,
+    "in": {
+      "input": {
+        "from": "N524.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N526.b"
+      ]
+    }
+  },
+  {
+    "id": 534,
+    "type": "Reroute",
+    "order": 474,
+    "in": {
+      "input_0": {
+        "from": "N533.value_text"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N543.text_14"
+      ]
+    }
+  },
+  {
+    "id": 535,
+    "type": "Any_To_Something",
+    "order": 475,
+    "in": {
+      "input": {
+        "from": "N533.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N526.a",
+        "N529.b"
+      ]
+    }
+  },
+  {
+    "id": 520,
+    "type": "Reroute",
+    "order": 476,
+    "in": {
+      "input_0": {
+        "from": "N519.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N547.json_input"
+      ]
+    }
+  },
+  {
+    "id": 526,
+    "type": "easy mathInt",
+    "order": 477,
+    "in": {
+      "a": {
+        "from": "N535.int_output"
+      },
+      "b": {
+        "from": "N525.int_output"
+      },
+      "operation": "add"
+    },
+    "out": {
+      "INT": [
+        "N527.b"
+      ]
+    }
+  },
+  {
+    "id": 529,
+    "type": "easy compare",
+    "order": 478,
+    "in": {
+      "a": {
+        "from": "N536.int_output"
+      },
+      "b": {
+        "from": "N535.int_output"
+      },
+      "comparison": "a >= b"
+    },
+    "out": {
+      "boolean": [
+        "N532.input"
+      ]
+    }
+  },
+  {
+    "id": 527,
+    "type": "easy compare",
+    "order": 479,
+    "in": {
+      "a": {
+        "from": "N536.int_output"
+      },
+      "b": {
+        "from": "N526.INT"
+      },
+      "comparison": "a >= b"
+    },
+    "out": {
+      "boolean": [
+        "N528.input"
+      ]
+    }
+  },
+  {
+    "id": 532,
+    "type": "Any_To_Something",
+    "order": 480,
+    "in": {
+      "input": {
+        "from": "N529.boolean"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "string_output": [
+        "N551.input_string"
+      ]
+    }
+  },
+  {
+    "id": 528,
+    "type": "Any_To_Something",
+    "order": 481,
+    "in": {
+      "input": {
+        "from": "N527.boolean"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "string_output": [
+        "N552.input_string"
+      ]
+    }
+  },
+  {
+    "id": 551,
+    "type": "Text_Gate",
+    "order": 482,
+    "in": {
+      "input_string": {
+        "from": "N532.string_output"
+      },
+      "mode": true,
+      "override_text": "\nMemory Overload. Sleep needed. If no urgent emotions are expected, then resort to being tired.",
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "true"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N543.text_16"
+      ]
+    }
+  },
+  {
+    "id": 552,
+    "type": "Text_Gate",
+    "order": 483,
+    "in": {
+      "input_string": {
+        "from": "N528.string_output"
+      },
+      "mode": true,
+      "override_text": "\nHowever, since memory is greatly overloaded, if possible resort to being exhausted.",
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "true"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N543.text_17"
+      ]
+    }
+  },
+  {
+    "id": 543,
+    "type": "Prompt_Combine",
+    "order": 484,
+    "in": {
+      "text_1": "CONTEXT:\n\nPURPOSE: ",
+      "text_2": {
+        "from": "N537.output_0"
+      },
+      "text_3": "\nCURRENT_GOAL: ",
+      "text_4": {
+        "from": "N537.output_1"
+      },
+      "text_5": "\nCURRENT_STEP: ",
+      "text_6": {
+        "from": "N537.output_2"
+      },
+      "text_7": "\n\nSTM:\n",
+      "text_8": {
+        "from": "N530.STRING"
+      },
+      "text_9": "\n\nLAST_RESPONSES:\n",
+      "text_10": {
+        "from": "N531.markdown_output"
+      },
+      "text_11": "\n\nMEMORY_PRESSURE:\nLTM_ENTRY_COUNT: ",
+      "text_12": {
+        "from": "N523.value_text"
+      },
+      "text_13": "\nLTM_MAX_ENTRIES: ",
+      "text_14": {
+        "from": "N534.output_0"
+      },
+      "text_15": "\n\nMEMORY STATUS:\n",
+      "text_16": {
+        "from": "N551.string_output"
+      },
+      "text_17": {
+        "from": "N552.string_output"
+      },
+      "text_18": {
+        "from": "N542.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_GOAL: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nSTM:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nMEMORY_PRESSURE:\nLTM_ENTRY_COUNT: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nLTM_MAX_ENTRIES: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nMEMORY STATUS:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N544.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 544,
+    "type": "LLMCall",
+    "order": 485,
+    "in": {
+      "llm_provider": {
+        "from": "N517.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N543.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N518.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N545.string_input"
+      ]
+    }
+  },
+  {
+    "id": 545,
+    "type": "JSON_Cleaner",
+    "order": 486,
+    "in": {
+      "string_input": {
+        "from": "N544.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N515.json_input",
+        "N516.json_input"
+      ]
+    }
+  },
+  {
+    "id": 515,
+    "type": "JSON_Read",
+    "order": 487,
+    "in": {
+      "json_input": {
+        "from": "N545.json_string"
+      },
+      "key_path": "EMOTION",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N547.value_text"
+      ]
+    }
+  },
+  {
+    "id": 516,
+    "type": "JSON_Read",
+    "order": 488,
+    "in": {
+      "json_input": {
+        "from": "N545.json_string"
+      },
+      "key_path": "ROLE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N548.value_text"
+      ]
+    }
+  },
+  {
+    "id": 547,
+    "type": "JSON_Edit",
+    "order": 489,
+    "in": {
+      "json_input": {
+        "from": "N520.output_0"
+      },
+      "key_path": "EMOTION",
+      "value_text": {
+        "from": "N515.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N548.json_input"
+      ]
+    }
+  },
+  {
+    "id": 548,
+    "type": "JSON_Edit",
+    "order": 490,
+    "in": {
+      "json_input": {
+        "from": "N547.json_string"
+      },
+      "key_path": "ROLE",
+      "value_text": {
+        "from": "N516.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N549.text_input"
+      ]
+    }
+  },
+  {
+    "id": 549,
+    "type": "File_Write",
+    "order": 491,
+    "in": {
+      "file_path": {
+        "from": "N550.STRING"
+      },
+      "text_input": {
+        "from": "N548.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N609.text_2"
+      ]
+    }
+  },
+  {
+    "id": 609,
+    "type": "Prompt_Combine",
+    "order": 492,
+    "in": {
+      "text_1": {
+        "from": "N608.STRING"
+      },
+      "text_2": {
+        "from": "N549.output_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N613.file_path"
+      ]
+    }
+  },
+  {
+    "id": 613,
+    "type": "File_Read",
+    "order": 493,
+    "in": {
+      "file_path": {
+        "from": "N609.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N603.json_input",
+        "N679.input"
+      ]
+    }
+  },
+  {
+    "id": 603,
+    "type": "JSON_Count_keys",
+    "order": 494,
+    "in": {
+      "json_input": {
+        "from": "N613.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N600.b"
+      ]
+    }
+  },
+  {
+    "id": 600,
+    "type": "easy compare",
+    "order": 495,
+    "in": {
+      "a": {
+        "from": "N612.int_output"
+      },
+      "b": {
+        "from": "N603.key_count"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N679.boolean",
+        "N682.input_0"
+      ]
+    }
+  },
+  {
+    "id": 679,
+    "type": "Boolean_Output_Switch",
+    "order": 496,
+    "in": {
+      "input": {
+        "from": "N613.file_text"
+      },
+      "boolean": {
+        "from": "N600.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N680.input_0"
+      ],
+      "on_false": [
+        "N615.json_input"
+      ]
+    }
+  },
+  {
+    "id": 682,
+    "type": "Reroute",
+    "order": 497,
+    "in": {
+      "input_0": {
+        "from": "N600.boolean"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N683.input_0"
+      ]
+    }
+  },
+  {
+    "id": 680,
+    "type": "Reroute",
+    "order": 498,
+    "in": {
+      "input_0": {
+        "from": "N679.on_true"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N681.on_true"
+      ]
+    }
+  },
+  {
+    "id": 615,
+    "type": "JSON_Read",
+    "order": 499,
+    "in": {
+      "json_input": {
+        "from": "N679.on_false"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N584.key_path"
+      ],
+      "value_json": [
+        "N570.json_input",
+        "N571.json_input",
+        "N572.json_input",
+        "N596.json_input"
+      ]
+    }
+  },
+  {
+    "id": 683,
+    "type": "Reroute",
+    "order": 500,
+    "in": {
+      "input_0": {
+        "from": "N682.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N681.boolean"
+      ]
+    }
+  },
+  {
+    "id": 570,
+    "type": "JSON_Read",
+    "order": 501,
+    "in": {
+      "json_input": {
+        "from": "N615.value_json"
+      },
+      "key_path": "QUERY.SUBCONSCIOUS_USER",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N579.string_input"
+      ]
+    }
+  },
+  {
+    "id": 571,
+    "type": "JSON_Read",
+    "order": 502,
+    "in": {
+      "json_input": {
+        "from": "N615.value_json"
+      },
+      "key_path": "QUERY.OCR",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N594.text_10"
+      ]
+    }
+  },
+  {
+    "id": 572,
+    "type": "JSON_Read",
+    "order": 503,
+    "in": {
+      "json_input": {
+        "from": "N615.value_json"
+      },
+      "key_path": "QUERY.IMAGE_DESCRIPTION_OR_PROMPT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N594.text_8"
+      ]
+    }
+  },
+  {
+    "id": 596,
+    "type": "JSON_Read",
+    "order": 504,
+    "in": {
+      "json_input": {
+        "from": "N615.value_json"
+      },
+      "key_path": "RESPONSE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N585.string_input"
+      ]
+    }
+  },
+  {
+    "id": 579,
+    "type": "String_To_Escaped_JSON",
+    "order": 505,
+    "in": {
+      "string_input": {
+        "from": "N570.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N578.text_6"
+      ]
+    }
+  },
+  {
+    "id": 594,
+    "type": "Prompt_Combine",
+    "order": 506,
+    "in": {
+      "text_1": "CURRENT_CONTEXT:\n\nCURRENT_GOAL: ",
+      "text_2": {
+        "from": "N606.value_text"
+      },
+      "text_3": "\nCURRENT_STEP: ",
+      "text_4": {
+        "from": "N582.value_text"
+      },
+      "text_5": "\n\nSTM:\n",
+      "text_6": {
+        "from": "N604.markdown_output"
+      },
+      "text_7": "\n\nOLD_EVENT_TO_SUMMARISE:\nIMAGE_DESCRIPTION_OR_PROMPT:\n",
+      "text_8": {
+        "from": "N572.value_text"
+      },
+      "text_9": "\n\nOCR:\n",
+      "text_10": {
+        "from": "N571.value_text"
+      },
+      "text_11": {
+        "from": "N595.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nSTM:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nOLD_EVENT_TO_SUMMARISE:\nIMAGE_DESCRIPTION_OR_PROMPT:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nOCR:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N573.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 585,
+    "type": "String_To_Escaped_JSON",
+    "order": 507,
+    "in": {
+      "string_input": {
+        "from": "N596.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N578.text_2"
+      ]
+    }
+  },
+  {
+    "id": 573,
+    "type": "LLMCall",
+    "order": 508,
+    "in": {
+      "llm_provider": {
+        "from": "N605.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N594.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N574.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N598.string_input"
+      ]
+    }
+  },
+  {
+    "id": 598,
+    "type": "String_To_Escaped_JSON",
+    "order": 509,
+    "in": {
+      "string_input": {
+        "from": "N573.response_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N578.text_4",
+        "N618.text_6"
+      ]
+    }
+  },
+  {
+    "id": 578,
+    "type": "Prompt_Combine",
+    "order": 510,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N585.escaped_json"
+      },
+      "text_3": "\",\"QUERY\":{\"SCENE_SUMMARY\":\"",
+      "text_4": {
+        "from": "N598.escaped_json"
+      },
+      "text_5": "\",\"SUBCONSCIOUS_USER\":\"",
+      "text_6": {
+        "from": "N579.escaped_json"
+      },
+      "text_7": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"SCENE_SUMMARY\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"SUBCONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N584.value_text"
+      ]
+    }
+  },
+  {
+    "id": 584,
+    "type": "JSON_Append",
+    "order": 511,
+    "in": {
+      "json_input": {
+        "from": "N583.file_text"
+      },
+      "key_path": {
+        "from": "N615.key"
+      },
+      "value_text": {
+        "from": "N578.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N607.text_input"
+      ]
+    }
+  },
+  {
+    "id": 607,
+    "type": "File_Write",
+    "order": 512,
+    "in": {
+      "file_path": {
+        "from": "N580.STRING"
+      },
+      "text_input": {
+        "from": "N584.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N591.text_1"
+      ]
+    }
+  },
+  {
+    "id": 591,
+    "type": "Prompt_Combine",
+    "order": 513,
+    "in": {
+      "text_1": {
+        "from": "N607.output_text"
+      },
+      "text_2": {
+        "from": "N565.file_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N592.json_input"
+      ]
+    }
+  },
+  {
+    "id": 592,
+    "type": "JSON_Read",
+    "order": 514,
+    "in": {
+      "json_input": {
+        "from": "N591.combined_string"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N586.key_path"
+      ],
+      "value_json": [
+        "N587.json_input",
+        "N589.json_input"
+      ]
+    }
+  },
+  {
+    "id": 587,
+    "type": "JSON_Read",
+    "order": 515,
+    "in": {
+      "json_input": {
+        "from": "N592.value_json"
+      },
+      "key_path": "QUERY.CONSCIOUS_USER",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N590.string_input"
+      ]
+    }
+  },
+  {
+    "id": 589,
+    "type": "JSON_Read",
+    "order": 516,
+    "in": {
+      "json_input": {
+        "from": "N592.value_json"
+      },
+      "key_path": "RESPONSE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N588.string_input"
+      ]
+    }
+  },
+  {
+    "id": 590,
+    "type": "String_To_Escaped_JSON",
+    "order": 517,
+    "in": {
+      "string_input": {
+        "from": "N587.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N618.text_4"
+      ]
+    }
+  },
+  {
+    "id": 588,
+    "type": "String_To_Escaped_JSON",
+    "order": 518,
+    "in": {
+      "string_input": {
+        "from": "N589.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N618.text_2"
+      ]
+    }
+  },
+  {
+    "id": 618,
+    "type": "Prompt_Combine",
+    "order": 519,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N588.escaped_json"
+      },
+      "text_3": "\",\"QUERY\":{\"CONSCIOUS_USER\":\"",
+      "text_4": {
+        "from": "N590.escaped_json"
+      },
+      "text_5": "\",\"SCENE_SUMMARY\":\"",
+      "text_6": {
+        "from": "N598.escaped_json"
+      },
+      "text_7": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"CONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"SCENE_SUMMARY\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N586.value_text"
+      ]
+    }
+  },
+  {
+    "id": 586,
+    "type": "JSON_Append",
+    "order": 520,
+    "in": {
+      "json_input": {
+        "from": "N575.file_text"
+      },
+      "key_path": {
+        "from": "N592.key"
+      },
+      "value_text": {
+        "from": "N618.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N616.text_input"
+      ]
+    }
+  },
+  {
+    "id": 616,
+    "type": "File_Write",
+    "order": 521,
+    "in": {
+      "file_path": {
+        "from": "N581.STRING"
+      },
+      "text_input": {
+        "from": "N586.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N681.on_false"
+      ]
+    }
+  },
+  {
+    "id": 681,
+    "type": "easy ifElse",
+    "order": 522,
+    "in": {
+      "on_true": {
+        "from": "N680.output_0"
+      },
+      "on_false": {
+        "from": "N616.output_text"
+      },
+      "boolean": {
+        "from": "N683.output_0"
+      }
+    },
+    "out": {
+      "*": [
+        "N622.input"
+      ]
+    }
+  },
+  {
+    "id": 622,
+    "type": "Trigger",
+    "order": 523,
+    "in": {
+      "input": {
+        "from": "N681.*"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N632.text_1"
+      ]
+    }
+  },
+  {
+    "id": 632,
+    "type": "Prompt_Combine",
+    "order": 524,
+    "in": {
+      "text_1": {
+        "from": "N622.trigger_string"
+      },
+      "text_2": {
+        "from": "N621.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N631.file_path"
+      ]
+    }
+  },
+  {
+    "id": 631,
+    "type": "File_Read",
+    "order": 525,
+    "in": {
+      "file_path": {
+        "from": "N632.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N629.json_input",
+        "N673.input"
+      ]
+    }
+  },
+  {
+    "id": 629,
+    "type": "JSON_Read",
+    "order": 526,
+    "in": {
+      "json_input": {
+        "from": "N631.file_text"
+      },
+      "key_path": "STM_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N671.input"
+      ]
+    }
+  },
+  {
+    "id": 671,
+    "type": "Any_To_Something",
+    "order": 527,
+    "in": {
+      "input": {
+        "from": "N629.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N672.a"
+      ]
+    }
+  },
+  {
+    "id": 672,
+    "type": "easy compare",
+    "order": 528,
+    "in": {
+      "a": {
+        "from": "N671.int_output"
+      },
+      "b": {
+        "from": "N628.key_count"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N669.input_0",
+        "N673.boolean"
+      ]
+    }
+  },
+  {
+    "id": 669,
+    "type": "Reroute",
+    "order": 529,
+    "in": {
+      "input_0": {
+        "from": "N672.boolean"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N698.input_0"
+      ]
+    }
+  },
+  {
+    "id": 673,
+    "type": "Boolean_Output_Switch",
+    "order": 530,
+    "in": {
+      "input": {
+        "from": "N631.file_text"
+      },
+      "boolean": {
+        "from": "N672.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N699.input_0"
+      ],
+      "on_false": [
+        "N630.input_0"
+      ]
+    }
+  },
+  {
+    "id": 698,
+    "type": "Reroute",
+    "order": 531,
+    "in": {
+      "input_0": {
+        "from": "N669.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N695.boolean"
+      ]
+    }
+  },
+  {
+    "id": 699,
+    "type": "Reroute",
+    "order": 532,
+    "in": {
+      "input_0": {
+        "from": "N673.on_true"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N695.on_true"
+      ]
+    }
+  },
+  {
+    "id": 630,
+    "type": "Reroute",
+    "order": 533,
+    "in": {
+      "input_0": {
+        "from": "N673.on_false"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N620.json_input",
+        "N634.json_input",
+        "N635.json_input"
+      ]
+    }
+  },
+  {
+    "id": 620,
+    "type": "JSON_Read",
+    "order": 534,
+    "in": {
+      "json_input": {
+        "from": "N630.output_0"
+      },
+      "key_path": "CURRENT_GOAL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N643.text_4"
+      ]
+    }
+  },
+  {
+    "id": 634,
+    "type": "JSON_Read",
+    "order": 535,
+    "in": {
+      "json_input": {
+        "from": "N630.output_0"
+      },
+      "key_path": "CURRENT_STEP",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N643.text_6"
+      ]
+    }
+  },
+  {
+    "id": 635,
+    "type": "JSON_Read",
+    "order": 536,
+    "in": {
+      "json_input": {
+        "from": "N630.output_0"
+      },
+      "key_path": "PURPOSE",
+      "index": 21,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N643.text_2"
+      ]
+    }
+  },
+  {
+    "id": 643,
+    "type": "Prompt_Combine",
+    "order": 537,
+    "in": {
+      "text_1": "CONTEXT:\n\nPURPOSE: ",
+      "text_2": {
+        "from": "N635.value_text"
+      },
+      "text_3": "\nCURRENT_GOAL: ",
+      "text_4": {
+        "from": "N620.value_text"
+      },
+      "text_5": "\nCURRENT_STEP: ",
+      "text_6": {
+        "from": "N634.value_text"
+      },
+      "text_7": "\n\nOLDEST_STM:\n",
+      "text_8": {
+        "from": "N637.markdown_output"
+      },
+      "text_9": "\n\nSTM:\n",
+      "text_10": {
+        "from": "N638.markdown_output"
+      },
+      "text_11": "\n\nLAST_RESPONSES:\n",
+      "text_12": {
+        "from": "N639.markdown_output"
+      },
+      "text_13": {
+        "from": "N642.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_GOAL: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nOLDEST_STM:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nSTM:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N625.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 625,
+    "type": "LLMCall",
+    "order": 538,
+    "in": {
+      "llm_provider": {
+        "from": "N624.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N643.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N623.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N644.string_input"
+      ]
+    }
+  },
+  {
+    "id": 644,
+    "type": "JSON_Cleaner",
+    "order": 539,
+    "in": {
+      "string_input": {
+        "from": "N625.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N674.input_string"
+      ]
+    }
+  },
+  {
+    "id": 674,
+    "type": "Text_Gate",
+    "order": 540,
+    "in": {
+      "input_string": {
+        "from": "N644.json_string"
+      },
+      "mode": false,
+      "use_override": false
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "contains",
+          "right": "Nothing new"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N666.boolean",
+        "N670.input_0"
+      ]
+    }
+  },
+  {
+    "id": 666,
+    "type": "Boolean_Output_Switch",
+    "order": 541,
+    "in": {
+      "boolean": {
+        "from": "N674.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N697.input_0"
+      ],
+      "on_false": [
+        "N648.input",
+        "N649.json_input",
+        "N650.json_input",
+        "N651.json_input"
+      ]
+    }
+  },
+  {
+    "id": 670,
+    "type": "Reroute",
+    "order": 542,
+    "in": {
+      "input_0": {
+        "from": "N674.is_match"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N696.input_0"
+      ]
+    }
+  },
+  {
+    "id": 697,
+    "type": "Reroute",
+    "order": 543,
+    "in": {
+      "input_0": {
+        "from": "N666.on_true"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N694.on_true"
+      ]
+    }
+  },
+  {
+    "id": 648,
+    "type": "Trigger",
+    "order": 544,
+    "in": {
+      "input": {
+        "from": "N666.on_false"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N662.text_1"
+      ]
+    }
+  },
+  {
+    "id": 649,
+    "type": "JSON_Read",
+    "order": 545,
+    "in": {
+      "json_input": {
+        "from": "N666.on_false"
+      },
+      "key_path": "CATEGORY",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N647.string_input"
+      ]
+    }
+  },
+  {
+    "id": 650,
+    "type": "JSON_Read",
+    "order": 546,
+    "in": {
+      "json_input": {
+        "from": "N666.on_false"
+      },
+      "key_path": "IMPORTANCE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N653.text_6"
+      ]
+    }
+  },
+  {
+    "id": 651,
+    "type": "JSON_Read",
+    "order": 547,
+    "in": {
+      "json_input": {
+        "from": "N666.on_false"
+      },
+      "key_path": "CONTENT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N652.string_input"
+      ]
+    }
+  },
+  {
+    "id": 696,
+    "type": "Reroute",
+    "order": 548,
+    "in": {
+      "input_0": {
+        "from": "N670.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N694.boolean"
+      ]
+    }
+  },
+  {
+    "id": 647,
+    "type": "String_To_Escaped_JSON",
+    "order": 549,
+    "in": {
+      "string_input": {
+        "from": "N649.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N653.text_4"
+      ]
+    }
+  },
+  {
+    "id": 652,
+    "type": "String_To_Escaped_JSON",
+    "order": 550,
+    "in": {
+      "string_input": {
+        "from": "N651.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N653.text_8"
+      ]
+    }
+  },
+  {
+    "id": 653,
+    "type": "Prompt_Combine",
+    "order": 551,
+    "in": {
+      "text_1": "{\"SCENE_SUMMARY\":\"",
+      "text_2": {
+        "from": "N645.escaped_json"
+      },
+      "text_3": "\",\"CATEGORIES\":\"",
+      "text_4": {
+        "from": "N647.escaped_json"
+      },
+      "text_5": "\",\"IMPORTANCE\":",
+      "text_6": {
+        "from": "N650.value_text"
+      },
+      "text_7": ",\"INSIGHTS\":\"",
+      "text_8": {
+        "from": "N652.escaped_json"
+      },
+      "text_9": "\"}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"CATEGORIES\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"IMPORTANCE\":"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ",\"INSIGHTS\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N662.text_5"
+      ]
+    }
+  },
+  {
+    "id": 662,
+    "type": "Prompt_Combine",
+    "order": 552,
+    "in": {
+      "text_1": {
+        "from": "N648.trigger_string"
+      },
+      "text_2": "{\"",
+      "text_3": {
+        "from": "N654.key"
+      },
+      "text_4": "\":",
+      "text_5": {
+        "from": "N653.combined_string"
+      },
+      "text_6": "}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "{\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\":"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N657.json_input",
+        "N703.input"
+      ]
+    }
+  },
+  {
+    "id": 657,
+    "type": "JSON_TO_Markdown",
+    "order": 553,
+    "in": {
+      "json_input": {
+        "from": "N662.combined_string"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N656.text_2",
+        "N659.text_4"
+      ]
+    }
+  },
+  {
+    "id": 656,
+    "type": "Prompt_Combine",
+    "order": 554,
+    "in": {
+      "text_1": "Find similar LTM memories for this STM candidate:\n",
+      "text_2": {
+        "from": "N657.markdown_output"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N627.query_text"
+      ]
+    }
+  },
+  {
+    "id": 627,
+    "type": "Embedding_Query",
+    "order": 555,
+    "in": {
+      "embedding_provider": {
+        "from": "N664.EMBEDDING_PROVIDER"
+      },
+      "embedding_bundle_string": {
+        "from": "N663.file_text"
+      },
+      "query_text": {
+        "from": "N656.combined_string"
+      },
+      "top_k": {
+        "from": "N655.INT"
+      },
+      "timeout": 30
+    },
+    "out": {
+      "results_json_string": [
+        "N658.json_input"
+      ]
+    }
+  },
+  {
+    "id": 658,
+    "type": "Embedding_Query_To_JSON",
+    "order": 556,
+    "in": {
+      "json_input": {
+        "from": "N627.results_json_string"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N659.text_2"
+      ]
+    }
+  },
+  {
+    "id": 659,
+    "type": "Prompt_Combine",
+    "order": 557,
+    "in": {
+      "text_1": "CONTEXT:\n\n# LONG TERM MEMORIES:\n\n\n\n",
+      "text_2": {
+        "from": "N658.json_output"
+      },
+      "text_3": "\n\n# MEMORY TO COMPARE:\n\n",
+      "text_4": {
+        "from": "N657.markdown_output"
+      },
+      "text_5": "\n\nIs the MEMORY TO COMPARE significantly similar to the LONG TERM MEMORIES, where there is nothing new in the MEMORY TO COMPARE?\n\nIf the MEMORY TO COMPARE is significantly similar, reply with one word: \"Yes\".\n\nIf it's not significantly similar, and has something seignificantly new, respond with 1 word: \"No\""
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n# MEMORY TO COMPARE:\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nIs the MEMORY TO COMPARE significantly similar to the LONG TERM MEMORIES, where there is nothing new in the MEMORY TO COMPARE?\n\nIf the MEMORY TO COMPARE is significantly similar, reply with one word: \"Yes\".\n\nIf it's not significantly similar, and has something seignificantly new, respond with 1 word: \"No\""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N661.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 661,
+    "type": "LLMCall",
+    "order": 558,
+    "in": {
+      "llm_provider": {
+        "from": "N660.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N659.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N667.input_string"
+      ]
+    }
+  },
+  {
+    "id": 667,
+    "type": "Text_Gate",
+    "order": 559,
+    "in": {
+      "input_string": {
+        "from": "N661.response_text"
+      },
+      "mode": true,
+      "use_override": false
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "contains",
+          "right": "Yes"
+        },
+        {
+          "left": "contains",
+          "right": "yes"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N703.boolean",
+        "N700.input_0"
+      ]
+    }
+  },
+  {
+    "id": 703,
+    "type": "Boolean_Output_Switch",
+    "order": 560,
+    "in": {
+      "input": {
+        "from": "N662.combined_string"
+      },
+      "boolean": {
+        "from": "N667.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N685.chunk_input"
+      ],
+      "on_false": [
+        "N701.input_0"
+      ]
+    }
+  },
+  {
+    "id": 700,
+    "type": "Reroute",
+    "order": 561,
+    "in": {
+      "input_0": {
+        "from": "N667.is_match"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N702.boolean"
+      ]
+    }
+  },
+  {
+    "id": 685,
+    "type": "Embedding",
+    "order": 562,
+    "in": {
+      "chunk_input": {
+        "from": "N703.on_true"
+      },
+      "input_format": "json_list",
+      "chunk_break_marker": "\n---CHUNK_BREAK---\n",
+      "mode": "Append"
+    },
+    "out": {
+      "embedding_bundle_string": [
+        "N688.text_2",
+        "N691.text_input"
+      ]
+    }
+  },
+  {
+    "id": 701,
+    "type": "Reroute",
+    "order": 563,
+    "in": {
+      "input_0": {
+        "from": "N703.on_false"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N702.on_false"
+      ]
+    }
+  },
+  {
+    "id": 691,
+    "type": "File_Write",
+    "order": 564,
+    "in": {
+      "text_input": {
+        "from": "N685.embedding_bundle_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N688.text_1",
+        "N689.text_1"
+      ]
+    }
+  },
+  {
+    "id": 688,
+    "type": "Prompt_Combine",
+    "order": 565,
+    "in": {
+      "text_1": {
+        "from": "N691.output_text"
+      },
+      "text_2": {
+        "from": "N685.embedding_bundle_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N690.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 689,
+    "type": "Prompt_Combine",
+    "order": 566,
+    "in": {
+      "text_1": {
+        "from": "N691.output_text"
+      },
+      "text_2": {
+        "from": "N684.file_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N686.json_input"
+      ]
+    }
+  },
+  {
+    "id": 690,
+    "type": "Embedding_Bundle_To_JSON",
+    "order": 567,
+    "in": {
+      "embedding_bundle_string": {
+        "from": "N688.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N687.json_input"
+      ]
+    }
+  },
+  {
+    "id": 686,
+    "type": "JSON_Edit",
+    "order": 568,
+    "in": {
+      "json_input": {
+        "from": "N689.combined_string"
+      },
+      "key_path": "LTM_ENTRY_COUNT",
+      "value_text": "False"
+    },
+    "out": {
+      "json_string": [
+        "N693.text_input"
+      ]
+    }
+  },
+  {
+    "id": 687,
+    "type": "JSON_Count_keys",
+    "order": 569,
+    "in": {
+      "json_input": {
+        "from": "N690.json_string"
+      },
+      "count_mode": "Root"
+    }
+  },
+  {
+    "id": 693,
+    "type": "File_Write",
+    "order": 570,
+    "in": {
+      "file_path": {
+        "from": "N692.STRING"
+      },
+      "text_input": {
+        "from": "N686.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N702.on_true"
+      ]
+    }
+  },
+  {
+    "id": 702,
+    "type": "easy ifElse",
+    "order": 571,
+    "in": {
+      "on_true": {
+        "from": "N693.output_text"
+      },
+      "on_false": {
+        "from": "N701.output_0"
+      },
+      "boolean": {
+        "from": "N700.output_0"
+      }
+    },
+    "out": {
+      "*": [
+        "N694.on_false"
+      ]
+    }
+  },
+  {
+    "id": 694,
+    "type": "easy ifElse",
+    "order": 572,
+    "in": {
+      "on_true": {
+        "from": "N697.output_0"
+      },
+      "on_false": {
+        "from": "N702.*"
+      },
+      "boolean": {
+        "from": "N696.output_0"
+      }
+    },
+    "out": {
+      "*": [
+        "N695.on_false"
+      ]
+    }
+  },
+  {
+    "id": 695,
+    "type": "easy ifElse",
+    "order": 573,
+    "in": {
+      "on_true": {
+        "from": "N699.output_0"
+      },
+      "on_false": {
+        "from": "N694.*"
+      },
+      "boolean": {
+        "from": "N698.output_0"
+      }
+    },
+    "out": {
+      "*": [
+        "N739.input"
+      ]
+    }
+  },
+  {
+    "id": 739,
+    "type": "Trigger",
+    "order": 574,
+    "in": {
+      "input": {
+        "from": "N695.*"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N705.text_1"
+      ]
+    }
+  },
+  {
+    "id": 705,
+    "type": "Prompt_Combine",
+    "order": 575,
+    "in": {
+      "text_1": {
+        "from": "N739.trigger_string"
+      },
+      "text_2": {
+        "from": "N740.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N727.file_path"
+      ]
+    }
+  },
+  {
+    "id": 727,
+    "type": "File_Read",
+    "order": 576,
+    "in": {
+      "file_path": {
+        "from": "N705.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N714.json_input",
+        "N726.json_input"
+      ]
+    }
+  },
+  {
+    "id": 714,
+    "type": "JSON_Read",
+    "order": 577,
+    "in": {
+      "json_input": {
+        "from": "N727.file_text"
+      },
+      "key_path": "STM_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N730.input"
+      ]
+    }
+  },
+  {
+    "id": 726,
+    "type": "JSON_Read",
+    "order": 578,
+    "in": {
+      "json_input": {
+        "from": "N727.file_text"
+      },
+      "key_path": "LAST_RESPONSES_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N725.input"
+      ]
+    }
+  },
+  {
+    "id": 730,
+    "type": "Any_To_Something",
+    "order": 579,
+    "in": {
+      "input": {
+        "from": "N714.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N728.b",
+        "N729.b"
+      ]
+    }
+  },
+  {
+    "id": 725,
+    "type": "Any_To_Something",
+    "order": 580,
+    "in": {
+      "input": {
+        "from": "N726.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N720.b",
+        "N733.b"
+      ]
+    }
+  },
+  {
+    "id": 728,
+    "type": "easy compare",
+    "order": 581,
+    "in": {
+      "a": {
+        "from": "N706.key_count"
+      },
+      "b": {
+        "from": "N730.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N711.boolean"
+      ]
+    }
+  },
+  {
+    "id": 729,
+    "type": "easy compare",
+    "order": 582,
+    "in": {
+      "a": {
+        "from": "N708.key_count"
+      },
+      "b": {
+        "from": "N730.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N713.boolean"
+      ]
+    }
+  },
+  {
+    "id": 720,
+    "type": "easy compare",
+    "order": 583,
+    "in": {
+      "a": {
+        "from": "N731.key_count"
+      },
+      "b": {
+        "from": "N725.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N719.boolean"
+      ]
+    }
+  },
+  {
+    "id": 733,
+    "type": "easy compare",
+    "order": 584,
+    "in": {
+      "a": {
+        "from": "N723.key_count"
+      },
+      "b": {
+        "from": "N725.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N732.boolean"
+      ]
+    }
+  },
+  {
+    "id": 711,
+    "type": "Boolean_Output_Switch",
+    "order": 585,
+    "in": {
+      "input": {
+        "from": "N718.file_text"
+      },
+      "boolean": {
+        "from": "N728.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N712.json_input"
+      ]
+    }
+  },
+  {
+    "id": 713,
+    "type": "Boolean_Output_Switch",
+    "order": 586,
+    "in": {
+      "input": {
+        "from": "N717.file_text"
+      },
+      "boolean": {
+        "from": "N729.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N715.json_input"
+      ]
+    }
+  },
+  {
+    "id": 719,
+    "type": "Boolean_Output_Switch",
+    "order": 587,
+    "in": {
+      "input": {
+        "from": "N724.file_text"
+      },
+      "boolean": {
+        "from": "N720.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N721.json_input"
+      ]
+    }
+  },
+  {
+    "id": 732,
+    "type": "Boolean_Output_Switch",
+    "order": 588,
+    "in": {
+      "input": {
+        "from": "N722.file_text"
+      },
+      "boolean": {
+        "from": "N733.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N710.json_input"
+      ]
+    }
+  },
+  {
+    "id": 712,
+    "type": "JSON_Remove_Entry",
+    "order": 589,
+    "in": {
+      "json_input": {
+        "from": "N711.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N707.text_input"
+      ]
+    }
+  },
+  {
+    "id": 715,
+    "type": "JSON_Remove_Entry",
+    "order": 590,
+    "in": {
+      "json_input": {
+        "from": "N713.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N716.text_input"
+      ]
+    }
+  },
+  {
+    "id": 721,
+    "type": "JSON_Remove_Entry",
+    "order": 591,
+    "in": {
+      "json_input": {
+        "from": "N719.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N735.text_input"
+      ]
+    }
+  },
+  {
+    "id": 710,
+    "type": "JSON_Remove_Entry",
+    "order": 592,
+    "in": {
+      "json_input": {
+        "from": "N732.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N734.text_input"
+      ]
+    }
+  },
+  {
+    "id": 707,
+    "type": "File_Write",
+    "order": 593,
+    "in": {
+      "file_path": {
+        "from": "N736.STRING"
+      },
+      "text_input": {
+        "from": "N712.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "STM cleaned"
+    }
+  },
+  {
+    "id": 716,
+    "type": "File_Write",
+    "order": 594,
+    "in": {
+      "file_path": {
+        "from": "N709.STRING"
+      },
+      "text_input": {
+        "from": "N715.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "STM_SUB cleaned"
+    }
+  },
+  {
+    "id": 735,
+    "type": "File_Write",
+    "order": 595,
+    "in": {
+      "file_path": {
+        "from": "N738.STRING"
+      },
+      "text_input": {
+        "from": "N721.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "LAST_RESPONSES_SUB cleaned"
+    }
+  },
+  {
+    "id": 734,
+    "type": "File_Write",
+    "order": 596,
+    "in": {
+      "file_path": {
+        "from": "N737.STRING"
+      },
+      "text_input": {
+        "from": "N710.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "LAST_RESPONSES cleaned"
+    }
+  }
+]

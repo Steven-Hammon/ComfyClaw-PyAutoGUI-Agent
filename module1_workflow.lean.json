@@ -1,0 +1,2628 @@
+[
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 0,
+    "var": "PATHS_PATH",
+    "out": {
+      "STRING": [
+        "N7.file_path"
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "type": "GetNode",
+    "order": 1,
+    "var": "LTM_CREATOR_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N120.file_path"
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "type": "GetNode",
+    "order": 2,
+    "var": "STM_SUMMARISER_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N117.file_path"
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "type": "GetNode",
+    "order": 3,
+    "var": "EMOTION_ROLE_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N114.file_path"
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "type": "GetNode",
+    "order": 4,
+    "var": "THINKER_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N111.file_path"
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "type": "GetNode",
+    "order": 5,
+    "var": "LTM_QUERY_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N108.file_path"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "type": "GetNode",
+    "order": 6,
+    "var": "PLANNER_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N105.file_path"
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "type": "GetNode",
+    "order": 7,
+    "var": "STM_PATH",
+    "out": {
+      "STRING": [
+        "N93.file_path"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "type": "GetNode",
+    "order": 8,
+    "var": "IDENTITY_PATH",
+    "out": {
+      "STRING": [
+        "N84.file_path"
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "type": "GetNode",
+    "order": 9,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N87.file_path"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "type": "GetNode",
+    "order": 10,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N90.file_path"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "type": "GetNode",
+    "order": 11,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N62.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 12,
+    "var": "ROOT_PATH",
+    "out": {
+      "STRING": [
+        "N165.input_0",
+        "N168.input_0"
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "type": "GetNode",
+    "order": 13,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N123.json_input"
+      ]
+    }
+  },
+  {
+    "id": 149,
+    "type": "GetNode",
+    "order": 14,
+    "var": "SUBCONSCIOUS_LLM_MODEL",
+    "out": {
+      "STRING": [
+        "N150.model_name"
+      ]
+    }
+  },
+  {
+    "id": 152,
+    "type": "GetNode",
+    "order": 15,
+    "var": "EMBEDDING_MODEL",
+    "out": {
+      "STRING": [
+        "N153.model_name"
+      ]
+    }
+  },
+  {
+    "id": 145,
+    "type": "GetNode",
+    "order": 16,
+    "var": "OLLAMA_BASE_URL",
+    "out": {
+      "STRING": [
+        "N147.ollama_base_url",
+        "N150.ollama_base_url"
+      ]
+    }
+  },
+  {
+    "id": 146,
+    "type": "GetNode",
+    "order": 17,
+    "var": "CONSCIOUS_LLM_MODEL",
+    "out": {
+      "STRING": [
+        "N147.model_name"
+      ]
+    }
+  },
+  {
+    "id": 173,
+    "type": "Label (rgthree)",
+    "order": 18
+  },
+  {
+    "id": 172,
+    "type": "Label (rgthree)",
+    "order": 19
+  },
+  {
+    "id": 169,
+    "type": "Label (rgthree)",
+    "order": 20
+  },
+  {
+    "id": 171,
+    "type": "Label (rgthree)",
+    "order": 21
+  },
+  {
+    "id": 170,
+    "type": "Label (rgthree)",
+    "order": 22
+  },
+  {
+    "id": 246,
+    "type": "GetNode",
+    "order": 23,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N247.file_path"
+      ]
+    }
+  },
+  {
+    "id": 249,
+    "type": "GetNode",
+    "order": 24,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N250.file_path"
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "type": "GetNode",
+    "order": 25,
+    "var": "CONSCIOUS_PROMPT_PATH",
+    "out": {
+      "STRING": [
+        "N102.file_path"
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "type": "GetNode",
+    "order": 26,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "out": {
+      "STRING": [
+        "N99.file_path"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "type": "GetNode",
+    "order": 27,
+    "var": "LTM_PATH",
+    "out": {
+      "STRING": [
+        "N96.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 28,
+    "in": {
+      "value": "C:\\ComfyClaw_Agent_Codex\\Agent_files"
+    },
+    "out": {
+      "STRING": [
+        "N2.STRING"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "File_Read",
+    "order": 29,
+    "in": {
+      "file_path": {
+        "from": "N6.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N8.STRING",
+        "N9.json_input",
+        "N10.json_input"
+      ],
+      "error_string": [
+        "N164.source"
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "type": "File_Read",
+    "order": 30,
+    "in": {
+      "file_path": {
+        "from": "N119.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N121.STRING"
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "type": "File_Read",
+    "order": 31,
+    "in": {
+      "file_path": {
+        "from": "N116.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N118.STRING"
+      ]
+    }
+  },
+  {
+    "id": 114,
+    "type": "File_Read",
+    "order": 32,
+    "in": {
+      "file_path": {
+        "from": "N113.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N115.STRING"
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "type": "File_Read",
+    "order": 33,
+    "in": {
+      "file_path": {
+        "from": "N110.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N112.STRING"
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "type": "File_Read",
+    "order": 34,
+    "in": {
+      "file_path": {
+        "from": "N107.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N109.STRING"
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "type": "File_Read",
+    "order": 35,
+    "in": {
+      "file_path": {
+        "from": "N104.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N106.STRING"
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "type": "File_Read",
+    "order": 36,
+    "in": {
+      "file_path": {
+        "from": "N92.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N94.STRING"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "type": "File_Read",
+    "order": 37,
+    "in": {
+      "file_path": {
+        "from": "N83.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N85.STRING"
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "type": "File_Read",
+    "order": 38,
+    "in": {
+      "file_path": {
+        "from": "N86.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N88.STRING"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "type": "File_Read",
+    "order": 39,
+    "in": {
+      "file_path": {
+        "from": "N89.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N91.STRING"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "type": "File_Read",
+    "order": 40,
+    "in": {
+      "file_path": {
+        "from": "N61.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N63.STRING",
+        "N64.json_input"
+      ]
+    }
+  },
+  {
+    "id": 165,
+    "type": "Reroute",
+    "order": 41,
+    "in": {
+      "input_0": {
+        "from": "N3.STRING"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N4.text_1",
+        "N13.text_1",
+        "N15.text_1",
+        "N17.text_1",
+        "N19.text_1",
+        "N21.text_1",
+        "N23.text_1",
+        "N25.text_1",
+        "N27.text_1",
+        "N31.text_1",
+        "N29.text_1",
+        "N33.text_1",
+        "N35.text_1",
+        "N37.text_1",
+        "N39.text_1",
+        "N41.text_1",
+        "N242.text_1",
+        "N244.text_1"
+      ]
+    }
+  },
+  {
+    "id": 168,
+    "type": "Reroute",
+    "order": 42,
+    "in": {
+      "input_0": {
+        "from": "N3.STRING"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N167.input_0"
+      ]
+    }
+  },
+  {
+    "id": 123,
+    "type": "JSON_to_outputs",
+    "order": 43,
+    "in": {
+      "json_input": {
+        "from": "N122.STRING"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N124.STRING"
+      ],
+      "output_1": [
+        "N125.STRING"
+      ],
+      "output_2": [
+        "N126.STRING"
+      ],
+      "output_3": [
+        "N127.STRING"
+      ],
+      "output_4": [
+        "N128.STRING"
+      ]
+    }
+  },
+  {
+    "id": 153,
+    "type": "Load_Embedding_Model",
+    "order": 44,
+    "in": {
+      "model_name": {
+        "from": "N152.STRING"
+      }
+    },
+    "out": {
+      "embedding_provider": [
+        "N154.EMBEDDING_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 150,
+    "type": "LLM_Model_Loader",
+    "order": 45,
+    "in": {
+      "ollama_base_url": {
+        "from": "N145.STRING"
+      },
+      "model_name": {
+        "from": "N149.STRING"
+      }
+    },
+    "out": {
+      "llm_provider": [
+        "N151.LLM_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 147,
+    "type": "LLM_Model_Loader",
+    "order": 46,
+    "in": {
+      "ollama_base_url": {
+        "from": "N145.STRING"
+      },
+      "model_name": {
+        "from": "N146.STRING"
+      }
+    },
+    "out": {
+      "llm_provider": [
+        "N148.LLM_PROVIDER"
+      ]
+    }
+  },
+  {
+    "id": 247,
+    "type": "File_Read",
+    "order": 47,
+    "in": {
+      "file_path": {
+        "from": "N246.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N245.STRING"
+      ]
+    }
+  },
+  {
+    "id": 250,
+    "type": "File_Read",
+    "order": 48,
+    "in": {
+      "file_path": {
+        "from": "N249.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N248.STRING"
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "type": "File_Read",
+    "order": 49,
+    "in": {
+      "file_path": {
+        "from": "N101.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N103.STRING"
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "type": "File_Read",
+    "order": 50,
+    "in": {
+      "file_path": {
+        "from": "N98.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N100.STRING"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "type": "File_Read",
+    "order": 51,
+    "in": {
+      "file_path": {
+        "from": "N95.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N97.STRING"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "SetNode",
+    "order": 52,
+    "var": "ROOT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N1.STRING"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N281.source"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "SetNode",
+    "order": 53,
+    "var": "PATHS_JSON",
+    "in": {
+      "STRING": {
+        "from": "N7.file_text"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "type": "JSON_Read",
+    "order": 54,
+    "in": {
+      "json_input": {
+        "from": "N7.file_text"
+      },
+      "key_path": "CORE_PATHS",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_json": [
+        "N11.json_input"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "JSON_Read",
+    "order": 55,
+    "in": {
+      "json_input": {
+        "from": "N7.file_text"
+      },
+      "key_path": "RESOURCE_PATHS",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_json": [
+        "N12.json_input"
+      ]
+    }
+  },
+  {
+    "id": 164,
+    "type": "PreviewAny",
+    "order": 56,
+    "in": {
+      "source": {
+        "from": "N7.error_string"
+      }
+    }
+  },
+  {
+    "id": 121,
+    "type": "SetNode",
+    "order": 57,
+    "var": "LTM_CREATOR_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N120.file_text"
+      }
+    }
+  },
+  {
+    "id": 118,
+    "type": "SetNode",
+    "order": 58,
+    "var": "STM_SUMMARISER_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N117.file_text"
+      }
+    }
+  },
+  {
+    "id": 115,
+    "type": "SetNode",
+    "order": 59,
+    "var": "EMOTION_ROLE_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N114.file_text"
+      }
+    }
+  },
+  {
+    "id": 112,
+    "type": "SetNode",
+    "order": 60,
+    "var": "THINKER_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N111.file_text"
+      }
+    }
+  },
+  {
+    "id": 109,
+    "type": "SetNode",
+    "order": 61,
+    "var": "LTM_QUERY_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N108.file_text"
+      }
+    }
+  },
+  {
+    "id": 106,
+    "type": "SetNode",
+    "order": 62,
+    "var": "PLANNER_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N105.file_text"
+      }
+    }
+  },
+  {
+    "id": 94,
+    "type": "SetNode",
+    "order": 63,
+    "var": "STM_JSON",
+    "in": {
+      "STRING": {
+        "from": "N93.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N253.json_input"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "type": "SetNode",
+    "order": 64,
+    "var": "IDENTITY_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N84.file_text"
+      }
+    }
+  },
+  {
+    "id": 88,
+    "type": "SetNode",
+    "order": 65,
+    "var": "AGENT_STATE_JSON",
+    "in": {
+      "STRING": {
+        "from": "N87.file_text"
+      }
+    }
+  },
+  {
+    "id": 91,
+    "type": "SetNode",
+    "order": 66,
+    "var": "LAST_RESPONSES_JSON",
+    "in": {
+      "STRING": {
+        "from": "N90.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N251.json_input"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "type": "SetNode",
+    "order": 67,
+    "var": "VARS_JSON",
+    "in": {
+      "STRING": {
+        "from": "N62.file_text"
+      }
+    }
+  },
+  {
+    "id": 64,
+    "type": "JSON_to_outputs",
+    "order": 68,
+    "in": {
+      "json_input": {
+        "from": "N62.file_text"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N65.STRING"
+      ],
+      "output_1": [
+        "N66.STRING"
+      ],
+      "output_2": [
+        "N67.STRING"
+      ],
+      "output_3": [
+        "N68.STRING"
+      ],
+      "output_4": [
+        "N69.input"
+      ],
+      "output_5": [
+        "N71.input"
+      ],
+      "output_6": [
+        "N73.input"
+      ],
+      "output_7": [
+        "N75.input"
+      ],
+      "output_8": [
+        "N263.input"
+      ],
+      "output_9": [
+        "N77.input"
+      ],
+      "output_10": [
+        "N79.input"
+      ],
+      "output_11": [
+        "N81.input"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "Prompt_Combine",
+    "order": 69,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": "\\PATHS.json"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "\\PATHS.json"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N5.STRING"
+      ]
+    }
+  },
+  {
+    "id": 167,
+    "type": "Reroute",
+    "order": 70,
+    "in": {
+      "input_0": {
+        "from": "N168.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N43.text_1",
+        "N45.text_1",
+        "N47.text_1",
+        "N51.text_1",
+        "N49.text_1",
+        "N53.text_1",
+        "N55.text_1",
+        "N57.text_1",
+        "N59.text_1"
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "type": "SetNode",
+    "order": 71,
+    "var": "PURPOSE",
+    "in": {
+      "STRING": {
+        "from": "N123.output_0"
+      }
+    }
+  },
+  {
+    "id": 125,
+    "type": "SetNode",
+    "order": 72,
+    "var": "CURRENT_GOAL",
+    "in": {
+      "STRING": {
+        "from": "N123.output_1"
+      }
+    }
+  },
+  {
+    "id": 126,
+    "type": "SetNode",
+    "order": 73,
+    "var": "CURRENT_STEP",
+    "in": {
+      "STRING": {
+        "from": "N123.output_2"
+      }
+    }
+  },
+  {
+    "id": 127,
+    "type": "SetNode",
+    "order": 74,
+    "var": "EMOTION",
+    "in": {
+      "STRING": {
+        "from": "N123.output_3"
+      }
+    }
+  },
+  {
+    "id": 128,
+    "type": "SetNode",
+    "order": 75,
+    "var": "ROLE",
+    "in": {
+      "STRING": {
+        "from": "N123.output_4"
+      }
+    }
+  },
+  {
+    "id": 154,
+    "type": "SetNode",
+    "order": 76,
+    "var": "EMBEDDING_PROVIDER",
+    "in": {
+      "EMBEDDING_PROVIDER": {
+        "from": "N153.embedding_provider"
+      }
+    }
+  },
+  {
+    "id": 151,
+    "type": "SetNode",
+    "order": 77,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "in": {
+      "LLM_PROVIDER": {
+        "from": "N150.llm_provider"
+      }
+    }
+  },
+  {
+    "id": 148,
+    "type": "SetNode",
+    "order": 78,
+    "var": "CONSCIOUS_LLM_PROVIDER",
+    "in": {
+      "LLM_PROVIDER": {
+        "from": "N147.llm_provider"
+      }
+    }
+  },
+  {
+    "id": 245,
+    "type": "SetNode",
+    "order": 79,
+    "var": "LAST_RESPONSES_SUB_JSON",
+    "in": {
+      "STRING": {
+        "from": "N247.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N252.json_input"
+      ]
+    }
+  },
+  {
+    "id": 248,
+    "type": "SetNode",
+    "order": 80,
+    "var": "STM_SUB_JSON",
+    "in": {
+      "STRING": {
+        "from": "N250.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N254.json_input"
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "type": "SetNode",
+    "order": 81,
+    "var": "CONSCIOUS_PROMPT_TEXT",
+    "in": {
+      "STRING": {
+        "from": "N102.file_text"
+      }
+    }
+  },
+  {
+    "id": 100,
+    "type": "SetNode",
+    "order": 82,
+    "var": "LTM_RECALL_TALLY_JSON",
+    "in": {
+      "STRING": {
+        "from": "N99.file_text"
+      }
+    }
+  },
+  {
+    "id": 97,
+    "type": "SetNode",
+    "order": 83,
+    "var": "LTM_BUNDLE_JSON",
+    "in": {
+      "STRING": {
+        "from": "N96.file_text"
+      }
+    }
+  },
+  {
+    "id": 281,
+    "type": "PreviewAny",
+    "order": 84,
+    "in": {
+      "source": {
+        "from": "N2.STRING"
+      }
+    }
+  },
+  {
+    "id": 11,
+    "type": "JSON_to_outputs",
+    "order": 85,
+    "in": {
+      "json_input": {
+        "from": "N9.value_json"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N13.text_2"
+      ],
+      "output_1": [
+        "N15.text_2"
+      ],
+      "output_2": [
+        "N17.text_2"
+      ],
+      "output_3": [
+        "N19.text_2"
+      ],
+      "output_4": [
+        "N242.text_2"
+      ],
+      "output_5": [
+        "N244.text_2"
+      ],
+      "output_6": [
+        "N21.text_2"
+      ],
+      "output_7": [
+        "N23.text_2"
+      ],
+      "output_8": [
+        "N25.text_2"
+      ],
+      "output_9": [
+        "N27.text_2"
+      ],
+      "output_10": [
+        "N29.text_2"
+      ],
+      "output_11": [
+        "N31.text_2"
+      ],
+      "output_12": [
+        "N33.text_2"
+      ],
+      "output_13": [
+        "N35.text_2"
+      ],
+      "output_14": [
+        "N37.text_2"
+      ],
+      "output_15": [
+        "N39.text_2"
+      ],
+      "output_16": [
+        "N41.text_2"
+      ],
+      "error_string": [
+        "N166.source"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "JSON_to_outputs",
+    "order": 86,
+    "in": {
+      "json_input": {
+        "from": "N10.value_json"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N43.text_2"
+      ],
+      "output_1": [
+        "N45.text_2"
+      ],
+      "output_2": [
+        "N47.text_2"
+      ],
+      "output_3": [
+        "N49.text_2"
+      ],
+      "output_4": [
+        "N51.text_2"
+      ],
+      "output_5": [
+        "N53.text_2"
+      ],
+      "output_6": [
+        "N55.text_2"
+      ],
+      "output_7": [
+        "N57.text_2"
+      ],
+      "output_8": [
+        "N59.text_2"
+      ]
+    }
+  },
+  {
+    "id": 253,
+    "type": "JSON_TO_Markdown",
+    "order": 87,
+    "in": {
+      "json_input": {
+        "from": "N94.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N257.STRING"
+      ]
+    }
+  },
+  {
+    "id": 251,
+    "type": "JSON_TO_Markdown",
+    "order": 88,
+    "in": {
+      "json_input": {
+        "from": "N91.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N255.STRING"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "type": "SetNode",
+    "order": 89,
+    "var": "OLLAMA_BASE_URL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_0"
+      }
+    }
+  },
+  {
+    "id": 66,
+    "type": "SetNode",
+    "order": 90,
+    "var": "CONSCIOUS_LLM_MODEL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_1"
+      }
+    }
+  },
+  {
+    "id": 67,
+    "type": "SetNode",
+    "order": 91,
+    "var": "SUBCONSCIOUS_LLM_MODEL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_2"
+      }
+    }
+  },
+  {
+    "id": 68,
+    "type": "SetNode",
+    "order": 92,
+    "var": "EMBEDDING_MODEL",
+    "in": {
+      "STRING": {
+        "from": "N64.output_3"
+      }
+    }
+  },
+  {
+    "id": 69,
+    "type": "Any_To_Something",
+    "order": 93,
+    "in": {
+      "input": {
+        "from": "N64.output_4"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N70.INT"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "type": "Any_To_Something",
+    "order": 94,
+    "in": {
+      "input": {
+        "from": "N64.output_5"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N72.INT"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "type": "Any_To_Something",
+    "order": 95,
+    "in": {
+      "input": {
+        "from": "N64.output_6"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N74.INT"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "type": "Any_To_Something",
+    "order": 96,
+    "in": {
+      "input": {
+        "from": "N64.output_7"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N76.INT"
+      ]
+    }
+  },
+  {
+    "id": 263,
+    "type": "Any_To_Something",
+    "order": 97,
+    "in": {
+      "input": {
+        "from": "N64.output_8"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N262.INT"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "type": "Any_To_Something",
+    "order": 98,
+    "in": {
+      "input": {
+        "from": "N64.output_9"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N78.INT"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "type": "Any_To_Something",
+    "order": 99,
+    "in": {
+      "input": {
+        "from": "N64.output_10"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N80.INT"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "type": "Any_To_Something",
+    "order": 100,
+    "in": {
+      "input": {
+        "from": "N64.output_11"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N82.INT"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "SetNode",
+    "order": 101,
+    "var": "PATHS_PATH",
+    "in": {
+      "STRING": {
+        "from": "N4.combined_string"
+      }
+    }
+  },
+  {
+    "id": 252,
+    "type": "JSON_TO_Markdown",
+    "order": 102,
+    "in": {
+      "json_input": {
+        "from": "N245.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N256.STRING"
+      ]
+    }
+  },
+  {
+    "id": 254,
+    "type": "JSON_TO_Markdown",
+    "order": 103,
+    "in": {
+      "json_input": {
+        "from": "N248.STRING"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N258.STRING"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "Prompt_Combine",
+    "order": 104,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_0"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N14.STRING"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "Prompt_Combine",
+    "order": 105,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_1"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N16.STRING"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "Prompt_Combine",
+    "order": 106,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_2"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N18.STRING"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "Prompt_Combine",
+    "order": 107,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_3"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N20.STRING"
+      ]
+    }
+  },
+  {
+    "id": 242,
+    "type": "Prompt_Combine",
+    "order": 108,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_4"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N241.STRING"
+      ]
+    }
+  },
+  {
+    "id": 244,
+    "type": "Prompt_Combine",
+    "order": 109,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_5"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N243.STRING"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "type": "Prompt_Combine",
+    "order": 110,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_6"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N22.STRING"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "type": "Prompt_Combine",
+    "order": 111,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_7"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N24.STRING"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "type": "Prompt_Combine",
+    "order": 112,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_8"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N26.STRING"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "type": "Prompt_Combine",
+    "order": 113,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_9"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N28.STRING"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "Prompt_Combine",
+    "order": 114,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_10"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N30.STRING"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "type": "Prompt_Combine",
+    "order": 115,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_11"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N32.STRING"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "Prompt_Combine",
+    "order": 116,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_12"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N34.STRING"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "type": "Prompt_Combine",
+    "order": 117,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_13"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N36.STRING"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "type": "Prompt_Combine",
+    "order": 118,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_14"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N38.STRING"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "type": "Prompt_Combine",
+    "order": 119,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_15"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N40.STRING"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "type": "Prompt_Combine",
+    "order": 120,
+    "in": {
+      "text_1": {
+        "from": "N165.output_0"
+      },
+      "text_2": {
+        "from": "N11.output_16"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N42.STRING"
+      ]
+    }
+  },
+  {
+    "id": 166,
+    "type": "PreviewAny",
+    "order": 121,
+    "in": {
+      "source": {
+        "from": "N11.error_string"
+      }
+    }
+  },
+  {
+    "id": 43,
+    "type": "Prompt_Combine",
+    "order": 122,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_0"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N44.STRING"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "type": "Prompt_Combine",
+    "order": 123,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_1"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N46.STRING"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "type": "Prompt_Combine",
+    "order": 124,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_2"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N48.STRING"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "type": "Prompt_Combine",
+    "order": 125,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_3"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N50.STRING"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "type": "Prompt_Combine",
+    "order": 126,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_4"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N52.STRING"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "type": "Prompt_Combine",
+    "order": 127,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_5"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N54.STRING"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "type": "Prompt_Combine",
+    "order": 128,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_6"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N56.STRING"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "type": "Prompt_Combine",
+    "order": 129,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_7"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N58.STRING"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "type": "Prompt_Combine",
+    "order": 130,
+    "in": {
+      "text_1": {
+        "from": "N167.output_0"
+      },
+      "text_2": {
+        "from": "N12.output_8"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N60.STRING"
+      ]
+    }
+  },
+  {
+    "id": 257,
+    "type": "SetNode",
+    "order": 131,
+    "var": "STM_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N253.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 255,
+    "type": "SetNode",
+    "order": 132,
+    "var": "LAST_RESPONSES_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N251.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 70,
+    "type": "SetNode",
+    "order": 133,
+    "var": "LAST_RESPONSES_MAX",
+    "in": {
+      "INT": {
+        "from": "N69.int_output"
+      }
+    }
+  },
+  {
+    "id": 72,
+    "type": "SetNode",
+    "order": 134,
+    "var": "STM_MAX",
+    "in": {
+      "INT": {
+        "from": "N71.int_output"
+      }
+    }
+  },
+  {
+    "id": 74,
+    "type": "SetNode",
+    "order": 135,
+    "var": "LTM_MAX_ENTRIES",
+    "in": {
+      "INT": {
+        "from": "N73.int_output"
+      }
+    }
+  },
+  {
+    "id": 76,
+    "type": "SetNode",
+    "order": 136,
+    "var": "LTM_ENTRY_COUNT",
+    "in": {
+      "INT": {
+        "from": "N75.int_output"
+      }
+    }
+  },
+  {
+    "id": 262,
+    "type": "SetNode",
+    "order": 137,
+    "var": "LTM_MAX_WINDOW",
+    "in": {
+      "INT": {
+        "from": "N263.int_output"
+      }
+    }
+  },
+  {
+    "id": 78,
+    "type": "SetNode",
+    "order": 138,
+    "var": "LTM_RETRIEVAL_TOP_K",
+    "in": {
+      "INT": {
+        "from": "N77.int_output"
+      }
+    }
+  },
+  {
+    "id": 80,
+    "type": "SetNode",
+    "order": 139,
+    "var": "LTM_RECALL_INCREMENT",
+    "in": {
+      "INT": {
+        "from": "N79.int_output"
+      }
+    }
+  },
+  {
+    "id": 82,
+    "type": "SetNode",
+    "order": 140,
+    "var": "LTM_FORGET_THRESHOLD",
+    "in": {
+      "INT": {
+        "from": "N81.int_output"
+      }
+    }
+  },
+  {
+    "id": 256,
+    "type": "SetNode",
+    "order": 141,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N252.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 258,
+    "type": "SetNode",
+    "order": 142,
+    "var": "STM_SUB_MARKDOWN",
+    "in": {
+      "STRING": {
+        "from": "N254.markdown_output"
+      }
+    }
+  },
+  {
+    "id": 14,
+    "type": "SetNode",
+    "order": 143,
+    "var": "VARS_PATH",
+    "in": {
+      "STRING": {
+        "from": "N13.combined_string"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "type": "SetNode",
+    "order": 144,
+    "var": "IDENTITY_PATH",
+    "in": {
+      "STRING": {
+        "from": "N15.combined_string"
+      }
+    }
+  },
+  {
+    "id": 18,
+    "type": "SetNode",
+    "order": 145,
+    "var": "AGENT_STATE_PATH",
+    "in": {
+      "STRING": {
+        "from": "N17.combined_string"
+      }
+    }
+  },
+  {
+    "id": 20,
+    "type": "SetNode",
+    "order": 146,
+    "var": "LAST_RESPONSES_PATH",
+    "in": {
+      "STRING": {
+        "from": "N19.combined_string"
+      }
+    }
+  },
+  {
+    "id": 241,
+    "type": "SetNode",
+    "order": 147,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "in": {
+      "STRING": {
+        "from": "N242.combined_string"
+      }
+    }
+  },
+  {
+    "id": 243,
+    "type": "SetNode",
+    "order": 148,
+    "var": "STM_PATH",
+    "in": {
+      "STRING": {
+        "from": "N244.combined_string"
+      }
+    }
+  },
+  {
+    "id": 22,
+    "type": "SetNode",
+    "order": 149,
+    "var": "STM_SUB_PATH",
+    "in": {
+      "STRING": {
+        "from": "N21.combined_string"
+      }
+    }
+  },
+  {
+    "id": 24,
+    "type": "SetNode",
+    "order": 150,
+    "var": "LTM_PATH",
+    "in": {
+      "STRING": {
+        "from": "N23.combined_string"
+      }
+    }
+  },
+  {
+    "id": 26,
+    "type": "SetNode",
+    "order": 151,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "in": {
+      "STRING": {
+        "from": "N25.combined_string"
+      }
+    }
+  },
+  {
+    "id": 28,
+    "type": "SetNode",
+    "order": 152,
+    "var": "CONSCIOUS_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N27.combined_string"
+      }
+    }
+  },
+  {
+    "id": 30,
+    "type": "SetNode",
+    "order": 153,
+    "var": "PLANNER_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N29.combined_string"
+      }
+    }
+  },
+  {
+    "id": 32,
+    "type": "SetNode",
+    "order": 154,
+    "var": "LTM_QUERY_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N31.combined_string"
+      }
+    }
+  },
+  {
+    "id": 34,
+    "type": "SetNode",
+    "order": 155,
+    "var": "THINKER_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N33.combined_string"
+      }
+    }
+  },
+  {
+    "id": 36,
+    "type": "SetNode",
+    "order": 156,
+    "var": "EMOTION_ROLE_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N35.combined_string"
+      }
+    }
+  },
+  {
+    "id": 38,
+    "type": "SetNode",
+    "order": 157,
+    "var": "STM_SUMMARISER_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N37.combined_string"
+      }
+    }
+  },
+  {
+    "id": 40,
+    "type": "SetNode",
+    "order": 158,
+    "var": "LTM_CREATOR_PROMPT_PATH",
+    "in": {
+      "STRING": {
+        "from": "N39.combined_string"
+      }
+    }
+  },
+  {
+    "id": 42,
+    "type": "SetNode",
+    "order": 159,
+    "var": "CURRENT_IMAGE_PATH",
+    "in": {
+      "STRING": {
+        "from": "N41.combined_string"
+      }
+    }
+  },
+  {
+    "id": 44,
+    "type": "SetNode",
+    "order": 160,
+    "var": "PYAUTOGUI_ASSETS_DIR",
+    "in": {
+      "STRING": {
+        "from": "N43.combined_string"
+      }
+    }
+  },
+  {
+    "id": 46,
+    "type": "SetNode",
+    "order": 161,
+    "var": "PYAUTOGUI_BG_PATH",
+    "in": {
+      "STRING": {
+        "from": "N45.combined_string"
+      }
+    }
+  },
+  {
+    "id": 48,
+    "type": "SetNode",
+    "order": 162,
+    "var": "PYAUTOGUI_OVERLAY_PATH",
+    "in": {
+      "STRING": {
+        "from": "N47.combined_string"
+      }
+    }
+  },
+  {
+    "id": 50,
+    "type": "SetNode",
+    "order": 163,
+    "var": "PYAUTOGUI_CURSOR_PATH",
+    "in": {
+      "STRING": {
+        "from": "N49.combined_string"
+      }
+    }
+  },
+  {
+    "id": 52,
+    "type": "SetNode",
+    "order": 164,
+    "var": "PYAUTOGUI_SMALL_CURSOR_PATH",
+    "in": {
+      "STRING": {
+        "from": "N51.combined_string"
+      }
+    }
+  },
+  {
+    "id": 54,
+    "type": "SetNode",
+    "order": 165,
+    "var": "LOGS_DIR",
+    "in": {
+      "STRING": {
+        "from": "N53.combined_string"
+      }
+    }
+  },
+  {
+    "id": 56,
+    "type": "SetNode",
+    "order": 166,
+    "var": "WORKSPACE_DIR",
+    "in": {
+      "STRING": {
+        "from": "N55.combined_string"
+      }
+    }
+  },
+  {
+    "id": 58,
+    "type": "SetNode",
+    "order": 167,
+    "var": "TODO_LIST_PATH",
+    "in": {
+      "STRING": {
+        "from": "N57.combined_string"
+      }
+    }
+  },
+  {
+    "id": 60,
+    "type": "SetNode",
+    "order": 168,
+    "var": "DOWNLOADS_DIR",
+    "in": {
+      "STRING": {
+        "from": "N59.combined_string"
+      }
+    }
+  }
+]

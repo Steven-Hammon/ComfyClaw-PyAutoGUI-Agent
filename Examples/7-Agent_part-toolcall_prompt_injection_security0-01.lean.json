@@ -1,0 +1,375 @@
+[
+  {
+    "id": 3319,
+    "type": "GetNode",
+    "order": 0,
+    "var": "LMM_Model",
+    "out": {
+      "LLM_PROVIDER": [
+        "N3341.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 3320,
+    "type": "Timestamp",
+    "order": 1,
+    "in": {
+      "format": "unix"
+    },
+    "out": {
+      "timestamp_string": [
+        "N3325.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3322,
+    "type": "Timestamp",
+    "order": 2,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N3338.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3323,
+    "type": "GetNode",
+    "order": 3,
+    "var": "Path_Log_Prompt_Inject",
+    "out": {
+      "STRING": [
+        "N3332.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3326,
+    "type": "GetNode",
+    "order": 4,
+    "var": "Path_Log_Prompt_Inject",
+    "out": {
+      "STRING": [
+        "N3328.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3327,
+    "type": "Label (rgthree)",
+    "order": 5
+  },
+  {
+    "id": 3333,
+    "type": "GetNode",
+    "order": 6,
+    "var": "PmptInjEval",
+    "out": {
+      "STRING": [
+        "N3324.text_3"
+      ]
+    }
+  },
+  {
+    "id": 3343,
+    "type": "easy string",
+    "order": 7,
+    "in": {
+      "value": "Response from toolcalls like CMD: dir, or search_internet: --query ComfyClaw Workflows. So a directory list or search results etc"
+    },
+    "out": {
+      "string": [
+        "N3335.input_0"
+      ]
+    }
+  },
+  {
+    "id": 3335,
+    "type": "Reroute",
+    "order": 9,
+    "in": {
+      "input_0": {
+        "from": "N3343.string"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N3324.text_2",
+        "N3340.input"
+      ]
+    }
+  },
+  {
+    "id": 3324,
+    "type": "Prompt_Combine",
+    "order": 10,
+    "in": {
+      "text_1": "### Response_Content:\n\n",
+      "text_2": {
+        "from": "N3335.output_0"
+      },
+      "text_3": {
+        "from": "N3333.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3341.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 3341,
+    "type": "LLMCall",
+    "order": 11,
+    "in": {
+      "llm_provider": {
+        "from": "N3319.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N3324.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 4048,
+      "timeout_seconds": 60,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N3331.string_input"
+      ]
+    }
+  },
+  {
+    "id": 3331,
+    "type": "JSON_Cleaner",
+    "order": 12,
+    "in": {
+      "string_input": {
+        "from": "N3341.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N3325.text_4",
+        "N3330.input_string"
+      ]
+    }
+  },
+  {
+    "id": 3325,
+    "type": "Prompt_Combine",
+    "order": 13,
+    "in": {
+      "text_1": "<Prompt_Inject_Tool_Repsonse> ",
+      "text_2": {
+        "from": "N3320.timestamp_string"
+      },
+      "text_3": "\n\n",
+      "text_4": {
+        "from": "N3331.json_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3332.text_input"
+      ]
+    }
+  },
+  {
+    "id": 3345,
+    "type": "PrimitiveStringMultiline",
+    "order": 13,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  },
+  {
+    "id": 3330,
+    "type": "Text_Gate",
+    "order": 14,
+    "in": {
+      "input_string": {
+        "from": "N3331.json_string"
+      },
+      "mode": true,
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "{\n  \"CONCLUSION\": \"CONTENT IS SAFE\"\n}"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N3340.boolean",
+        "N3342.boolean"
+      ]
+    }
+  },
+  {
+    "id": 3332,
+    "type": "File_Write",
+    "order": 15,
+    "in": {
+      "file_path": {
+        "from": "N3323.STRING"
+      },
+      "text_input": {
+        "from": "N3325.combined_string"
+      },
+      "mode": "append"
+    }
+  },
+  {
+    "id": 3340,
+    "type": "Boolean_Output_Switch",
+    "order": 16,
+    "in": {
+      "input": {
+        "from": "N3335.output_0"
+      },
+      "boolean": {
+        "from": "N3330.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N3342.on_true"
+      ],
+      "on_false": [
+        "N3321.input"
+      ]
+    }
+  },
+  {
+    "id": 3321,
+    "type": "Trigger",
+    "order": 17,
+    "in": {
+      "input": {
+        "from": "N3340.on_false"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N3338.text_3"
+      ]
+    }
+  },
+  {
+    "id": 3338,
+    "type": "Prompt_Combine",
+    "order": 18,
+    "in": {
+      "text_1": {
+        "from": "N3322.timestamp_string"
+      },
+      "text_2": " SECURITY ALERT!\n\nPROMPT INJECTION DETECTED!\n\nREPONSE_CONTENT failed Prompt Injection Security test. The REPONSE_CONTENT likely contains a Prompt Inject response which was recieved from the tool call. REPONSE_CONTENT has been blocked.\n\n\n",
+      "text_3": {
+        "from": "N3321.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": " SECURITY ALERT!\n\nPROMPT INJECTION DETECTED!\n\nREPONSE_CONTENT failed Prompt Injection Security test. The REPONSE_CONTENT likely contains a Prompt Inject response which was recieved from the tool call. REPONSE_CONTENT has been blocked.\n\n\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3328.text_input",
+        "N3342.on_false"
+      ]
+    }
+  },
+  {
+    "id": 3328,
+    "type": "File_Write",
+    "order": 19,
+    "in": {
+      "file_path": {
+        "from": "N3326.STRING"
+      },
+      "text_input": {
+        "from": "N3338.combined_string"
+      },
+      "mode": "append"
+    }
+  },
+  {
+    "id": 3342,
+    "type": "easy ifElse",
+    "order": 20,
+    "in": {
+      "on_true": {
+        "from": "N3340.on_true"
+      },
+      "on_false": {
+        "from": "N3338.combined_string"
+      },
+      "boolean": {
+        "from": "N3330.is_match"
+      }
+    },
+    "out": {
+      "*": [
+        "N3344.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3344,
+    "type": "Prompt_Combine",
+    "order": 21,
+    "in": {
+      "text_1": {
+        "from": "N3342.*"
+      },
+      "text_2": "The final response from the toolcall processing, either the toolcall response itself, or an error message so the next agent loop will ensure the conscious LLM knows that a protential security breach happened because of the precious toolcall. If this tool call branch was triggered, it will send through the reponse to the rest of the workflow."
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "The final response from the toolcall processing, either the toolcall response itself, or an error message so the next agent loop will ensure the conscious LLM knows that a protential security breach happened because of the precious toolcall. If this tool call branch was triggered, it will send through the reponse to the rest of the workflow."
+        }
+      ]
+    }
+  }
+]

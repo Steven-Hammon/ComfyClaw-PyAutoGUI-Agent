@@ -1,0 +1,1346 @@
+[
+  {
+    "id": 107,
+    "type": "PrimitiveString",
+    "order": 0,
+    "in": {
+      "value": "C:\\ComfyUI\\ComfyUI\\custom_nodes\\ComfyClaw\\ComfyClaw-Agent\\text.txt"
+    },
+    "out": {
+      "STRING": [
+        "N104.STRING",
+        "N1303.file_path",
+        "N3303.source"
+      ]
+    }
+  },
+  {
+    "id": 3354,
+    "type": "GetNode",
+    "order": 1,
+    "var": "example_label_text",
+    "out": {
+      "STRING": [
+        "N3353.file_to_check",
+        "N3358.output_path"
+      ]
+    }
+  },
+  {
+    "id": 3360,
+    "type": "Timestamp",
+    "order": 2,
+    "in": {
+      "format": "unix"
+    },
+    "out": {
+      "timestamp_string": [
+        "N3333.key_path"
+      ]
+    }
+  },
+  {
+    "id": 3361,
+    "type": "Timer_Node",
+    "order": 3,
+    "in": {
+      "output_text": "timer fired",
+      "mode": "interval",
+      "every_mins": 30,
+      "target_time": "09:30",
+      "reset_ratio": 0.5,
+      "state_file_path": "timer_state.json",
+      "reset": false
+    },
+    "out": {
+      "output_text_out": [
+        "N3333.value_text"
+      ]
+    }
+  },
+  {
+    "id": 3371,
+    "type": "Load_Embedding_Model",
+    "order": 4,
+    "out": {
+      "embedding_provider": [
+        "N3370.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 3374,
+    "type": "Load_Embedding_API",
+    "order": 5,
+    "in": {
+      "api_base_url": "https://api.openai.com/v1"
+    },
+    "out": {
+      "embedding_provider": [
+        "N3373.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 3376,
+    "type": "LoadImage",
+    "order": 6,
+    "in": {
+      "image": "1.png",
+      "upload": "image"
+    },
+    "out": {
+      "IMAGE": [
+        "N3375.image_input"
+      ]
+    }
+  },
+  {
+    "id": 3378,
+    "type": "LLM_API_Loader",
+    "order": 7,
+    "in": {
+      "api_base_url": "https://api.openai.com/v1",
+      "api_key": "",
+      "model_name": "gpt-oss"
+    },
+    "out": {
+      "llm_provider": [
+        "N3375.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 3377,
+    "type": "LoadAudio",
+    "order": 8,
+    "in": {
+      "audio": "2xAnimateDiff_00005.mp4"
+    },
+    "out": {
+      "AUDIO": [
+        "N3375.audio_input"
+      ]
+    }
+  },
+  {
+    "id": 3381,
+    "type": "LLM_Model_Loader",
+    "order": 9,
+    "in": {
+      "ollama_base_url": "http://127.0.0.1:11434",
+      "model_name": "gemma4"
+    },
+    "out": {
+      "llm_provider": [
+        "N3379.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 2306,
+    "type": "Fast Groups Bypasser (rgthree)",
+    "order": 10
+  },
+  {
+    "id": 3389,
+    "type": "PrimitiveStringMultiline",
+    "order": 11,
+    "out": {
+      "STRING": [
+        "N3322.text_3"
+      ]
+    }
+  },
+  {
+    "id": 3390,
+    "type": "PrimitiveInt",
+    "order": 12,
+    "in": {
+      "value": 2
+    },
+    "out": {
+      "INT": [
+        "N3338.b"
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "type": "Label (rgthree)",
+    "order": 13
+  },
+  {
+    "id": 3395,
+    "type": "Embedding_Query_To_JSON",
+    "order": 14,
+    "in": {
+      "json_input": {
+        "from": "N3373.results_json_string"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N3375.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "type": "SetNode",
+    "order": 15,
+    "var": "example_label_text",
+    "in": {
+      "STRING": {
+        "from": "N107.STRING"
+      }
+    }
+  },
+  {
+    "id": 1303,
+    "type": "File_Read",
+    "order": 16,
+    "in": {
+      "file_path": {
+        "from": "N107.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N3317.string_input",
+        "N3320.any"
+      ]
+    }
+  },
+  {
+    "id": 3303,
+    "type": "PreviewAny",
+    "order": 17,
+    "in": {
+      "source": {
+        "from": "N107.STRING"
+      }
+    }
+  },
+  {
+    "id": 3317,
+    "type": "JSON_Cleaner",
+    "order": 18,
+    "in": {
+      "string_input": {
+        "from": "N1303.file_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N3322.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3320,
+    "type": "easy isNone",
+    "order": 19,
+    "in": {
+      "any": {
+        "from": "N1303.file_text"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N3319.boolean",
+        "N3351.boolean"
+      ]
+    }
+  },
+  {
+    "id": 3319,
+    "type": "Boolean_Output_Switch",
+    "order": 20,
+    "in": {
+      "boolean": {
+        "from": "N3320.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N3351.on_true"
+      ],
+      "on_false": [
+        "N3322.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3322,
+    "type": "Prompt_Combine",
+    "order": 21,
+    "in": {
+      "text_1": {
+        "from": "N3319.on_false"
+      },
+      "text_2": {
+        "from": "N3317.json_string"
+      },
+      "text_3": {
+        "from": "N3389.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3318.json_input",
+        "N3327.in"
+      ]
+    }
+  },
+  {
+    "id": 3318,
+    "type": "JSON_Count_keys",
+    "order": 22,
+    "in": {
+      "json_input": {
+        "from": "N3322.combined_string"
+      },
+      "count_mode": "All"
+    },
+    "out": {
+      "key_count": [
+        "N3325.index",
+        "N3327.index",
+        "N3328.index"
+      ]
+    }
+  },
+  {
+    "id": 3327,
+    "type": "easy anythingInversedSwitch",
+    "order": 23,
+    "in": {
+      "in": {
+        "from": "N3322.combined_string"
+      },
+      "index": {
+        "from": "N3318.key_count"
+      }
+    },
+    "out": {
+      "out0": [
+        "N3325.value0"
+      ],
+      "out1": [
+        "N3328.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3328,
+    "type": "JSON_Read",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N3327.out1"
+      },
+      "index": {
+        "from": "N3318.key_count"
+      },
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N3325.value1"
+      ]
+    }
+  },
+  {
+    "id": 3325,
+    "type": "easy anythingIndexSwitch",
+    "order": 25,
+    "in": {
+      "value0": {
+        "from": "N3327.out0"
+      },
+      "value1": {
+        "from": "N3328.key/value_json"
+      },
+      "index": {
+        "from": "N3318.key_count"
+      }
+    },
+    "out": {
+      "value": [
+        "N3351.on_false"
+      ]
+    }
+  },
+  {
+    "id": 3351,
+    "type": "easy ifElse",
+    "order": 26,
+    "in": {
+      "on_true": {
+        "from": "N3319.on_true"
+      },
+      "on_false": {
+        "from": "N3325.value"
+      },
+      "boolean": {
+        "from": "N3320.boolean"
+      }
+    },
+    "out": {
+      "*": [
+        "N3329.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3329,
+    "type": "JSON_TO_Markdown",
+    "order": 27,
+    "in": {
+      "json_input": {
+        "from": "N3351.*"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N3330.markdown_input"
+      ]
+    }
+  },
+  {
+    "id": 3330,
+    "type": "Markdown_TO_JSON",
+    "order": 28,
+    "in": {
+      "markdown_input": {
+        "from": "N3329.markdown_output"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N3331.escaped_json"
+      ]
+    }
+  },
+  {
+    "id": 3331,
+    "type": "Escaped_JSON_To_String",
+    "order": 29,
+    "in": {
+      "escaped_json": {
+        "from": "N3330.json_output"
+      }
+    },
+    "out": {
+      "string_output": [
+        "N3332.string_input"
+      ]
+    }
+  },
+  {
+    "id": 3332,
+    "type": "String_To_Escaped_JSON",
+    "order": 30,
+    "in": {
+      "string_input": {
+        "from": "N3331.string_output"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N3333.json_input",
+        "N3334.input_text"
+      ]
+    }
+  },
+  {
+    "id": 3333,
+    "type": "JSON_Append",
+    "order": 31,
+    "in": {
+      "json_input": {
+        "from": "N3332.escaped_json"
+      },
+      "key_path": {
+        "from": "N3360.timestamp_string"
+      },
+      "value_text": {
+        "from": "N3361.output_text_out"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N3335.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3334,
+    "type": "JSON_Find_First_Last",
+    "order": 32,
+    "in": {
+      "input_text": {
+        "from": "N3332.escaped_json"
+      },
+      "Find_Mode": "First",
+      "Search_In": "Value",
+      "Condition": "Does",
+      "Match_Type": "Contains"
+    },
+    "out": {
+      "Output_key": [
+        "N3335.key_path"
+      ],
+      "Output_value": [
+        "N3335.value_text"
+      ]
+    }
+  },
+  {
+    "id": 3335,
+    "type": "JSON_Edit",
+    "order": 33,
+    "in": {
+      "json_input": {
+        "from": "N3333.json_string"
+      },
+      "key_path": {
+        "from": "N3334.Output_key"
+      },
+      "value_text": {
+        "from": "N3334.Output_value"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N3336.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3336,
+    "type": "JSON_insert_key",
+    "order": 34,
+    "in": {
+      "json_input": {
+        "from": "N3335.json_string"
+      },
+      "index": 1,
+      "new_key_path": "one",
+      "value_text": "1",
+      "mode": "after",
+      "insert_mode": "index"
+    },
+    "out": {
+      "json_string": [
+        "N3337.json_input",
+        "N3342.input_0"
+      ]
+    }
+  },
+  {
+    "id": 3337,
+    "type": "JSON_Mass_Math",
+    "order": 35,
+    "in": {
+      "json_input": {
+        "from": "N3336.json_string"
+      },
+      "sub_key_path": "one",
+      "operation": "add",
+      "int": 2,
+      "min": 0,
+      "max": 999999
+    },
+    "out": {
+      "json_output": [
+        "N3341.json_destination"
+      ],
+      "lowest_value": [
+        "N3338.a",
+        "N3339.a"
+      ]
+    }
+  },
+  {
+    "id": 3342,
+    "type": "Reroute",
+    "order": 36,
+    "in": {
+      "input_0": {
+        "from": "N3336.json_string"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N3341.json_source"
+      ]
+    }
+  },
+  {
+    "id": 3338,
+    "type": "easy mathInt",
+    "order": 37,
+    "in": {
+      "a": {
+        "from": "N3337.lowest_value"
+      },
+      "b": {
+        "from": "N3390.INT"
+      },
+      "operation": "add"
+    },
+    "out": {
+      "INT": [
+        "N3339.b"
+      ]
+    }
+  },
+  {
+    "id": 3341,
+    "type": "JSON_Mass_Math_Keys",
+    "order": 38,
+    "in": {
+      "json_destination": {
+        "from": "N3337.json_output"
+      },
+      "operation": "add",
+      "json_source": {
+        "from": "N3342.output_0"
+      },
+      "min": 0,
+      "max": 999999
+    },
+    "out": {
+      "json_output": [
+        "N3343.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3339,
+    "type": "easy compare",
+    "order": 39,
+    "in": {
+      "a": {
+        "from": "N3337.lowest_value"
+      },
+      "b": {
+        "from": "N3338.INT"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N3340.input_1"
+      ]
+    }
+  },
+  {
+    "id": 3343,
+    "type": "JSON_Mass_Remove",
+    "order": 40,
+    "in": {
+      "json_input": {
+        "from": "N3341.json_output"
+      },
+      "max_rootkeys": 0,
+      "logic": "<",
+      "int": 1
+    },
+    "out": {
+      "json_output": [
+        "N3344.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3340,
+    "type": "Or_And",
+    "order": 41,
+    "in": {
+      "operation": "Or",
+      "input_1": {
+        "from": "N3339.boolean"
+      },
+      "input_2": false
+    },
+    "dynamic": {
+      "inputs": [
+        {
+          "value": false
+        },
+        {
+          "value": false
+        }
+      ]
+    },
+    "out": {
+      "output": [
+        "N3355.Source"
+      ]
+    }
+  },
+  {
+    "id": 3344,
+    "type": "JSON_Remove_Entry",
+    "order": 42,
+    "in": {
+      "json_input": {
+        "from": "N3343.json_output"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N3345.json_source"
+      ]
+    }
+  },
+  {
+    "id": 3355,
+    "type": "Preview_Any_As_Text",
+    "order": 43,
+    "in": {
+      "Source": {
+        "from": "N3340.output"
+      },
+      "display_time": 3
+    }
+  },
+  {
+    "id": 3345,
+    "type": "JSON_Tally_Found_Keys",
+    "order": 44,
+    "in": {
+      "json_source": {
+        "from": "N3344.json_string"
+      },
+      "json_destination": "{}",
+      "sub_key_path": "one"
+    },
+    "out": {
+      "json_output": [
+        "N3346.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3346,
+    "type": "JSON_to_outputs",
+    "order": 45,
+    "in": {
+      "json_input": {
+        "from": "N3345.json_output"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N3347.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3347,
+    "type": "JSON_To_YAML",
+    "order": 46,
+    "in": {
+      "json_input": {
+        "from": "N3346.output_0"
+      }
+    },
+    "out": {
+      "yaml_output": [
+        "N3348.yaml_input",
+        "N3349.yaml_input"
+      ]
+    }
+  },
+  {
+    "id": 3348,
+    "type": "YAML_To_JSON",
+    "order": 47,
+    "in": {
+      "yaml_input": {
+        "from": "N3347.yaml_output"
+      }
+    }
+  },
+  {
+    "id": 3349,
+    "type": "YAML_Read",
+    "order": 48,
+    "in": {
+      "yaml_input": {
+        "from": "N3347.yaml_output"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N3352.input"
+      ]
+    }
+  },
+  {
+    "id": 3352,
+    "type": "Any_To_Something",
+    "order": 49,
+    "in": {
+      "input": {
+        "from": "N3349.value_text"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "string_output": [
+        "N3353.data_file"
+      ]
+    }
+  },
+  {
+    "id": 3353,
+    "type": "Has_Changed",
+    "order": 50,
+    "in": {
+      "data_file": {
+        "from": "N3352.string_output"
+      },
+      "file_to_check": {
+        "from": "N3354.STRING"
+      }
+    },
+    "out": {
+      "last_modified": [
+        "N3356.input_text"
+      ]
+    }
+  },
+  {
+    "id": 3356,
+    "type": "Token_Estimator",
+    "order": 51,
+    "in": {
+      "input_text": {
+        "from": "N3353.last_modified"
+      },
+      "ratio": 1.3
+    },
+    "out": {
+      "token_estimate_string": [
+        "N3358.text_input"
+      ]
+    }
+  },
+  {
+    "id": 3358,
+    "type": "Save_Media_As",
+    "order": 52,
+    "in": {
+      "output_path": {
+        "from": "N3354.STRING"
+      },
+      "media_format": "txt",
+      "text_input": {
+        "from": "N3356.token_estimate_string"
+      }
+    },
+    "out": {
+      "file_path": [
+        "N3362.file_path",
+        "N3363.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3362,
+    "type": "File_Read",
+    "order": 53,
+    "in": {
+      "file_path": {
+        "from": "N3358.file_path"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N3363.success_text"
+      ]
+    }
+  },
+  {
+    "id": 3363,
+    "type": "File_Write",
+    "order": 54,
+    "in": {
+      "file_path": {
+        "from": "N3358.file_path"
+      },
+      "text_input": "ok",
+      "mode": "overwrite",
+      "success_text": {
+        "from": "N3362.file_text"
+      }
+    },
+    "out": {
+      "output_text": [
+        "N3364.input_string"
+      ]
+    }
+  },
+  {
+    "id": 3364,
+    "type": "Text_Gate",
+    "order": 55,
+    "in": {
+      "input_string": {
+        "from": "N3363.output_text"
+      },
+      "mode": true,
+      "override_text": "oh kay",
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "contains",
+          "right": "ok"
+        },
+        {
+          "left": "equals",
+          "right": "kay"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N3365.string_input",
+        "N3366.text_3"
+      ]
+    }
+  },
+  {
+    "id": 3365,
+    "type": "Text_Cleaner",
+    "order": 56,
+    "in": {
+      "string_input": {
+        "from": "N3364.string_output"
+      },
+      "start_text": "oh",
+      "include_start_end": false
+    },
+    "out": {
+      "output_string": [
+        "N3366.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3366,
+    "type": "Random_from_List",
+    "order": 57,
+    "in": {
+      "text_1": {
+        "from": "N3365.output_string"
+      },
+      "text_2": {
+        "from": "N3364.string_output"
+      },
+      "text_3": "asd"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "asd"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N3367.input_string"
+      ]
+    }
+  },
+  {
+    "id": 3367,
+    "type": "Route",
+    "order": 58,
+    "in": {
+      "input_string": {
+        "from": "N3366.string_output"
+      },
+      "default_branch": 0
+    },
+    "dynamic": {
+      "branches": [
+        {
+          "left": "contains",
+          "right": "oh"
+        },
+        {
+          "left": "equals",
+          "right": "asd"
+        }
+      ]
+    },
+    "out": {
+      "branch_1": [
+        "N3368.string_input"
+      ]
+    }
+  },
+  {
+    "id": 3368,
+    "type": "String_Find_Replace",
+    "order": 59,
+    "in": {
+      "string_input": {
+        "from": "N3367.branch_1"
+      },
+      "find_text": "oh",
+      "replace_text": "You"
+    },
+    "out": {
+      "output_string": [
+        "N3369.input_text"
+      ]
+    }
+  },
+  {
+    "id": 3369,
+    "type": "Chunk_Splitter",
+    "order": 60,
+    "in": {
+      "input_text": {
+        "from": "N3368.output_string"
+      },
+      "main_chunk_min": 5,
+      "main_chunk_split_type": "paragraphs",
+      "chunk_limit_min": 1,
+      "chunk_limit_max": 30,
+      "chunk_limit_split_type": "paragraphs",
+      "chunk_overlap_min": 0,
+      "chunk_overlap_split_type": "paragraphs"
+    },
+    "out": {
+      "chunks_json": [
+        "N3370.chunk_input"
+      ]
+    }
+  },
+  {
+    "id": 3370,
+    "type": "Embedding",
+    "order": 61,
+    "in": {
+      "embedding_provider": {
+        "from": "N3371.embedding_provider"
+      },
+      "chunk_input": {
+        "from": "N3369.chunks_json"
+      },
+      "input_format": "json_list",
+      "chunk_break_marker": "\n---CHUNK_BREAK---\n",
+      "mode": "Overwrite"
+    },
+    "out": {
+      "embedding_bundle_string": [
+        "N3372.embedding_bundle_string",
+        "N3373.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 3372,
+    "type": "Embedding_Bundle_To_JSON",
+    "order": 62,
+    "in": {
+      "embedding_bundle_string": {
+        "from": "N3370.embedding_bundle_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N3375.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 3373,
+    "type": "Embedding_Query",
+    "order": 63,
+    "in": {
+      "embedding_provider": {
+        "from": "N3374.embedding_provider"
+      },
+      "embedding_bundle_string": {
+        "from": "N3370.embedding_bundle_string"
+      },
+      "query_text": "why",
+      "top_k": 3,
+      "timeout": 30
+    },
+    "out": {
+      "results_json_string": [
+        "N3395.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3375,
+    "type": "LLMCall",
+    "order": 64,
+    "in": {
+      "llm_provider": {
+        "from": "N3378.llm_provider"
+      },
+      "image_input": {
+        "from": "N3376.IMAGE"
+      },
+      "audio_input": {
+        "from": "N3377.AUDIO"
+      },
+      "user_prompt": {
+        "from": "N3372.json_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 1024,
+      "timeout_seconds": 60,
+      "system_prompt": {
+        "from": "N3395.json_output"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N3379.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 3379,
+    "type": "LLMCall",
+    "order": 65,
+    "in": {
+      "llm_provider": {
+        "from": "N3381.llm_provider"
+      },
+      "user_prompt": {
+        "from": "N3375.response_text"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 1024,
+      "timeout_seconds": 60,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N3382.tool_path"
+      ]
+    }
+  },
+  {
+    "id": 3382,
+    "type": "Tool_Caller",
+    "order": 66,
+    "in": {
+      "tool_path": {
+        "from": "N3379.response_text"
+      },
+      "tool_call": "c:\\tools\\.venv",
+      "convert_to_json": true,
+      "timeout": 30
+    },
+    "out": {
+      "tool_output": [
+        "N3383.command_text"
+      ]
+    }
+  },
+  {
+    "id": 3383,
+    "type": "Exec",
+    "order": 67,
+    "in": {
+      "command_text": {
+        "from": "N3382.tool_output"
+      },
+      "output_mode": "Current Command",
+      "timeout": 30
+    },
+    "out": {
+      "terminal_text": [
+        "N3384.command_string",
+        "N3394.string_b"
+      ]
+    }
+  },
+  {
+    "id": 3384,
+    "type": "PyAutoGUI_Simple_OCR",
+    "order": 68,
+    "in": {
+      "command_string": {
+        "from": "N3383.terminal_text"
+      },
+      "ocr_engine": "Tesseract",
+      "max_text_chars": 15,
+      "max_box_width": 320,
+      "max_box_height": 80,
+      "min_confidence": 0.5,
+      "OCR_timeout": 10,
+      "screenshot_offset_x": 0,
+      "screenshot_offset_y": 0,
+      "cursor_offset_x": 0,
+      "cursor_offset_y": 0
+    },
+    "out": {
+      "OCR_JSON": [
+        "N3385.mcp_server_url",
+        "N3392.text1",
+        "N3394.string_a"
+      ]
+    }
+  },
+  {
+    "id": 3385,
+    "type": "MCP_Server_Loader",
+    "order": 69,
+    "in": {
+      "mcp_server_url": {
+        "from": "N3384.OCR_JSON"
+      }
+    },
+    "out": {
+      "mcp_provider": [
+        "N3386.mcp_provider",
+        "N3387.mcp_provider"
+      ]
+    }
+  },
+  {
+    "id": 3394,
+    "type": "StringCompare",
+    "order": 70,
+    "in": {
+      "string_a": {
+        "from": "N3384.OCR_JSON"
+      },
+      "string_b": {
+        "from": "N3383.terminal_text"
+      },
+      "mode": "Starts With",
+      "case_sensitive": true
+    },
+    "out": {
+      "BOOLEAN": [
+        "N3393.continue"
+      ]
+    }
+  },
+  {
+    "id": 3386,
+    "type": "MCP_List_Tools",
+    "order": 71,
+    "in": {
+      "mcp_provider": {
+        "from": "N3385.mcp_provider"
+      },
+      "timeout": 30
+    },
+    "out": {
+      "tools_json_string": [
+        "N3387.tool_call_json",
+        "N3392.text0"
+      ]
+    }
+  },
+  {
+    "id": 3387,
+    "type": "MCP_Call",
+    "order": 72,
+    "in": {
+      "mcp_provider": {
+        "from": "N3385.mcp_provider"
+      },
+      "tool_call_json": {
+        "from": "N3386.tools_json_string"
+      },
+      "timeout": 30
+    },
+    "out": {
+      "tool_result_text": [
+        "N3388.input"
+      ]
+    }
+  },
+  {
+    "id": 3392,
+    "type": "easy textIndexSwitch",
+    "order": 73,
+    "in": {
+      "text0": {
+        "from": "N3386.tools_json_string"
+      },
+      "text1": {
+        "from": "N3384.OCR_JSON"
+      },
+      "index": 0
+    },
+    "out": {
+      "text": [
+        "N3393.in"
+      ]
+    }
+  },
+  {
+    "id": 3388,
+    "type": "Trigger",
+    "order": 74,
+    "in": {
+      "input": {
+        "from": "N3387.tool_result_text"
+      }
+    }
+  },
+  {
+    "id": 3393,
+    "type": "easy blocker",
+    "order": 75,
+    "in": {
+      "in": {
+        "from": "N3392.text"
+      },
+      "continue": {
+        "from": "N3394.BOOLEAN"
+      }
+    }
+  }
+]

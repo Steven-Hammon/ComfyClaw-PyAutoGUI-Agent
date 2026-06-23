@@ -1,0 +1,604 @@
+[
+  {
+    "id": 157,
+    "type": "GetNode",
+    "order": 0,
+    "var": "LMM_Model",
+    "out": {
+      "LLM_PROVIDER": [
+        "N180.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 2074,
+    "type": "GetNode",
+    "order": 1,
+    "var": "STM",
+    "out": {
+      "STRING": [
+        "N2076.text_4"
+      ]
+    }
+  },
+  {
+    "id": 2804,
+    "type": "GetNode",
+    "order": 2,
+    "var": "STM",
+    "out": {
+      "STRING": [
+        "N2802.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2073,
+    "type": "GetNode",
+    "order": 3,
+    "var": "LTM_SUMMARY",
+    "out": {
+      "STRING": [
+        "N2076.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3058,
+    "type": "GetNode",
+    "order": 4,
+    "var": "OLDEST_LAST_RESPONSE",
+    "out": {
+      "STRING": [
+        "N2796.json_input"
+      ]
+    }
+  },
+  {
+    "id": 244,
+    "type": "Label (rgthree)",
+    "order": 5
+  },
+  {
+    "id": 2800,
+    "type": "GetNode",
+    "order": 6,
+    "var": "PmptSTMCreation",
+    "out": {
+      "STRING": [
+        "N2076.text_7"
+      ]
+    }
+  },
+  {
+    "id": 3052,
+    "type": "GetNode",
+    "order": 7,
+    "var": "OLDEST_LAST_RESPONSE",
+    "out": {
+      "STRING": [
+        "N3054.json_input",
+        "N3055.json_input",
+        "N3078.json_input"
+      ]
+    }
+  },
+  {
+    "id": 189,
+    "type": "GetNode",
+    "order": 8,
+    "var": "Path_STM",
+    "out": {
+      "STRING": [
+        "N188.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2168,
+    "type": "GetNode",
+    "order": 9,
+    "var": "Path_STM",
+    "out": {
+      "STRING": [
+        "N186.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3081,
+    "type": "GetNode",
+    "order": 10,
+    "var": "NUM_STM",
+    "out": {
+      "INT": [
+        "N192.a"
+      ]
+    }
+  },
+  {
+    "id": 3318,
+    "type": "easy string",
+    "order": 11,
+    "in": {
+      "value": "empty string signal from last response write file to ensure files are written before moving on"
+    },
+    "out": {
+      "string": [
+        "N2076.text_8"
+      ]
+    }
+  },
+  {
+    "id": 3078,
+    "type": "JSON_Read",
+    "order": 13,
+    "in": {
+      "json_input": {
+        "from": "N3052.STRING"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N3079.text_1",
+        "N3080.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3322,
+    "type": "PrimitiveStringMultiline",
+    "order": 13,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  },
+  {
+    "id": 3079,
+    "type": "Prompt_Combine",
+    "order": 14,
+    "in": {
+      "text_1": {
+        "from": "N3078.key"
+      },
+      "text_2": ".#TOOL_CALL:"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ".#TOOL_CALL:"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3054.key_path"
+      ]
+    }
+  },
+  {
+    "id": 3080,
+    "type": "Prompt_Combine",
+    "order": 15,
+    "in": {
+      "text_1": {
+        "from": "N3078.key"
+      },
+      "text_2": ".#TOOL_RESPONSE:"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ".#TOOL_RESPONSE:"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3055.key_path"
+      ]
+    }
+  },
+  {
+    "id": 3054,
+    "type": "JSON_Read",
+    "order": 16,
+    "in": {
+      "json_input": {
+        "from": "N3052.STRING"
+      },
+      "key_path": {
+        "from": "N3079.combined_string"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N3056.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3055,
+    "type": "JSON_Read",
+    "order": 17,
+    "in": {
+      "json_input": {
+        "from": "N3052.STRING"
+      },
+      "key_path": {
+        "from": "N3080.combined_string"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N3056.key_path"
+      ],
+      "value_text": [
+        "N3056.value_text"
+      ]
+    }
+  },
+  {
+    "id": 3056,
+    "type": "JSON_Append",
+    "order": 18,
+    "in": {
+      "json_input": {
+        "from": "N3054.key/value_json"
+      },
+      "key_path": {
+        "from": "N3055.key"
+      },
+      "value_text": {
+        "from": "N3055.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N2076.text_6"
+      ]
+    }
+  },
+  {
+    "id": 2076,
+    "type": "Prompt_Combine",
+    "order": 19,
+    "in": {
+      "text_1": "=== CONTEXT ===\n\n=== LONG_TERM_MEMORY_SUMMARY ===\n\n",
+      "text_2": {
+        "from": "N2073.STRING"
+      },
+      "text_3": "\n=== SHORT_TERM_MEMORY ===\n\n",
+      "text_4": {
+        "from": "N2074.STRING"
+      },
+      "text_5": "\n\n=== OLDEST_LAST_RESPONSE ===\n\n",
+      "text_6": {
+        "from": "N3056.json_string"
+      },
+      "text_7": {
+        "from": "N2800.STRING"
+      },
+      "text_8": {
+        "from": "N3318.string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n=== SHORT_TERM_MEMORY ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n=== OLDEST_LAST_RESPONSE ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N180.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 180,
+    "type": "LLMCall",
+    "order": 20,
+    "in": {
+      "llm_provider": {
+        "from": "N157.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N2076.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 4048,
+      "timeout_seconds": 60,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N181.string_input"
+      ]
+    }
+  },
+  {
+    "id": 181,
+    "type": "JSON_Cleaner",
+    "order": 21,
+    "in": {
+      "string_input": {
+        "from": "N180.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N2801.json_input",
+        "N2806.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2801,
+    "type": "JSON_Read",
+    "order": 22,
+    "in": {
+      "json_input": {
+        "from": "N181.json_string"
+      },
+      "key_path": "#TOOL_CALL:",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N2796.value_text"
+      ]
+    }
+  },
+  {
+    "id": 2806,
+    "type": "JSON_Read",
+    "order": 23,
+    "in": {
+      "json_input": {
+        "from": "N181.json_string"
+      },
+      "key_path": "#TOOL_RESPONSE:",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N2805.value_text"
+      ]
+    }
+  },
+  {
+    "id": 2796,
+    "type": "JSON_Edit",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N3058.STRING"
+      },
+      "key_path": "#TOOL_CALL:",
+      "value_text": {
+        "from": "N2801.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N2805.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2805,
+    "type": "JSON_Edit",
+    "order": 25,
+    "in": {
+      "json_input": {
+        "from": "N2796.json_string"
+      },
+      "value_text": {
+        "from": "N2806.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N2803.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2803,
+    "type": "JSON_Read",
+    "order": 26,
+    "in": {
+      "json_input": {
+        "from": "N2805.json_string"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N2802.key_path"
+      ],
+      "value_text": [
+        "N2802.value_text"
+      ]
+    }
+  },
+  {
+    "id": 2802,
+    "type": "JSON_Append",
+    "order": 27,
+    "in": {
+      "json_input": {
+        "from": "N2804.STRING"
+      },
+      "key_path": {
+        "from": "N2803.key"
+      },
+      "value_text": {
+        "from": "N2803.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N159.json_input",
+        "N187.input"
+      ]
+    }
+  },
+  {
+    "id": 159,
+    "type": "JSON_Count_keys",
+    "order": 28,
+    "in": {
+      "json_input": {
+        "from": "N2802.json_string"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N192.b"
+      ]
+    }
+  },
+  {
+    "id": 192,
+    "type": "easy compare",
+    "order": 29,
+    "in": {
+      "a": {
+        "from": "N3081.INT"
+      },
+      "b": {
+        "from": "N159.key_count"
+      },
+      "comparison": "a < b"
+    },
+    "out": {
+      "boolean": [
+        "N187.boolean"
+      ]
+    }
+  },
+  {
+    "id": 187,
+    "type": "Boolean_Output_Switch",
+    "order": 30,
+    "in": {
+      "input": {
+        "from": "N2802.json_string"
+      },
+      "boolean": {
+        "from": "N192.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N193.json_input"
+      ],
+      "on_false": [
+        "N188.text_input"
+      ]
+    }
+  },
+  {
+    "id": 193,
+    "type": "JSON_Remove_Entry",
+    "order": 31,
+    "in": {
+      "json_input": {
+        "from": "N187.on_true"
+      },
+      "index": 0,
+      "remove_mode": "index"
+    },
+    "out": {
+      "json_string": [
+        "N186.text_input",
+        "N3321.text_1"
+      ]
+    }
+  },
+  {
+    "id": 188,
+    "type": "File_Write",
+    "order": 32,
+    "in": {
+      "file_path": {
+        "from": "N189.STRING"
+      },
+      "text_input": {
+        "from": "N187.on_false"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 186,
+    "type": "File_Write",
+    "order": 33,
+    "in": {
+      "file_path": {
+        "from": "N2168.STRING"
+      },
+      "text_input": {
+        "from": "N193.json_string"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 3321,
+    "type": "Prompt_Combine",
+    "order": 34,
+    "in": {
+      "text_1": {
+        "from": "N193.json_string"
+      },
+      "text_2": "This is the updated STM that can be passed on to LTM processing."
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "This is the updated STM that can be passed on to LTM processing."
+        }
+      ]
+    }
+  }
+]

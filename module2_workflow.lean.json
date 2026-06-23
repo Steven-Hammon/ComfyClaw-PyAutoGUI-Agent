@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "type": "SetNode",
+    "order": 0,
+    "var": "CONSCIOUS_THINKING_OUTPUT",
+    "in": {
+      "STRING": {
+        "from": "N11.thinking_output"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "type": "SetNode",
+    "order": 1,
+    "var": "NEW_CONSCIOUS_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N11.response_text"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 2,
+    "var": "EMOTION",
+    "out": {
+      "STRING": [
+        "N14.text_4"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "GetNode",
+    "order": 3,
+    "var": "ROLE",
+    "out": {
+      "STRING": [
+        "N14.text_6"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 4,
+    "var": "STM_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N14.text_8"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 5,
+    "var": "LAST_RESPONSES_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N14.text_10"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "GetNode",
+    "order": 6,
+    "var": "CONSCIOUS_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N13.text_4"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "GetNode",
+    "order": 7,
+    "var": "CURRENT_STEP",
+    "out": {
+      "STRING": [
+        "N14.text_2"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "GetNode",
+    "order": 8,
+    "var": "CONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N11.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "GetNode",
+    "order": 9,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N13.text_2"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "LLMCall",
+    "order": 10,
+    "in": {
+      "llm_provider": {
+        "from": "N9.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N14.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N13.combined_string"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav",
+      "image_file_path": {
+        "from": "N12.STRING"
+      }
+    },
+    "out": {
+      "response_text": [
+        "N2.STRING"
+      ],
+      "thinking_output": [
+        "N1.STRING"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "GetNode",
+    "order": 11,
+    "var": "CURRENT_IMAGE_PATH",
+    "out": {
+      "STRING": [
+        "N11.image_file_path"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "Prompt_Combine",
+    "order": 12,
+    "in": {
+      "text_1": "## Immutable Identity\n\n",
+      "text_2": {
+        "from": "N10.STRING"
+      },
+      "text_3": "\n\n## Conscious Role Instructions\n\n",
+      "text_4": {
+        "from": "N7.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n## Conscious Role Instructions\n\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N11.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "Prompt_Combine",
+    "order": 62,
+    "in": {
+      "text_1": "## Current Mental State\nImmediate step: ",
+      "text_2": {
+        "from": "N8.STRING"
+      },
+      "text_3": "\nEmotion: ",
+      "text_4": {
+        "from": "N3.STRING"
+      },
+      "text_5": "\nRole: ",
+      "text_6": {
+        "from": "N4.STRING"
+      },
+      "text_7": "\n\nThe attached image is your one direct visual experience. The recent history contains its description or generation prompt and either desktop OCR or the marker \"Imagined\".\n\nContinue the conversation with one short RESPONSE. Use function-style parentheses only for a PyAutoGUI body command or wait(seconds).\n\n## Older Short-Term Memory\n",
+      "text_8": {
+        "from": "N5.STRING"
+      },
+      "text_9": "\n\n## Recent Conscious History\n",
+      "text_10": {
+        "from": "N6.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nEmotion: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nRole: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nThe attached image is your one direct visual experience. The recent history contains its description or generation prompt and either desktop OCR or the marker \"Imagined\".\n\nContinue the conversation with one short RESPONSE. Use function-style parentheses only for a PyAutoGUI body command or wait(seconds).\n\n## Older Short-Term Memory\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n## Recent Conscious History\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N11.user_prompt"
+      ]
+    }
+  }
+]

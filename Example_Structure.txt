@@ -1,0 +1,31 @@
+Example Agent Workflow Structure and module descriptions. CRITICAL: Do not use the functionality of this agent. Use the broad concept of how modules could go together, and use the descriptions to understand what modules may consist of.
+
+1Agent_part-get_set_paths_and_content0-01.json
+This sets up all the content and paths so that the workflow can access them without having to reload them several times. These are things that won't change during the workflow, or aren't needed until they change before they are then required several times afterwards. It's like setting up global variables.
+
+2Agent_part-start_heartbeat_LTMsleep0-01.json
+The first things that should be established before doing anything. If there is nothing needed to be done, then it could be in sleep mode where it process LTM and may clean things up. Process intensive actions that shouldn't be done while the agent needs responsiveness. But if the agent has something to do, then this is where that thing is processed so that the rest of the workflow can be in the correct state before moving on.
+
+3Agent_part-Subconcious_Tool_suggestion0-01.json
+Currently, this is just picking the best tool and suggesting the best tools for the job. Handy if an agent could have 2000 tool descriptions to be able to do the work. This part pops ideas into the conscious LLM's prompt context. Like "search_internet" and the following information on how to search the internet. So the conscious LLM can go, "I need to find some information. Oh this search_internet tool idea is a great way to do that. I will use the search tool to search for blah blah." This doesn't have to be tools if the conscious LLM has the toolcall descriptions sorted. This could be a memory fragment warning the conscious LLM of what happened last time. Or a generated image that aligns with what the conscious LLM is visualising. Just like how a human has ideas pop into their heads while they are seeing the current situation, and based on the situation and the subconscious idea that popped into their head, they make a decision. 
+
+4Agent_part-Conscious_llm_prompt_to_toolcall0-01.json
+This is the concious mind of the agent. It decides what work to do and delivers and data so that work can be done. I takes in a detailed prompt and context, and chooses from a list of tools on how it will respond. That's then sent to the harness to process.
+
+5Agent_part-Toolcall_routing_processing0-01.json
+This is the harness that identifies specific common toolcalls, but any other tools that aren't regular are sent to a more complex toolcall process branch. Depending on what tool is called, each will be processed differently. Some common tool calls are one that allows the Conscious LLM to communicate with the Subconscious LLM, like a human when they ask their subconscious a question. Like  "Let me think, Bob's address, hmmmmmm" It can be a Think tool or Imagine tool, or a Query_LTM tool or something like that. It may be a SLEEP command which runs the branch that goes into a dream state. Or a WAIT command that just skips everything because the situation data hasn't updated yet. Another may be a general chat response to a user if the harness handles that. Like "MESSAGE_USER" or it may be a CMD or MCP toolcall. This has several branches but the CMD / MCP / other toolcall branch is not included here due to it's complexity and a placeholder Prompt_combine node is taking it's place.
+
+6Agent_part-Security_toolcall_processing0-01.json
+This is a separate complex CMD / MCP / other toolcall branch inside the Toolcall_routing_processing. Most toolcalls like "Think" or "Sleep" or "Wait" or PyautoGui commands don't access potentially dangerous content or pose dangerous risks, or don't have any harness applicable data that can be checked, but CMD and MCP calls and internet search results could have prompt injections or could try to escape the sandbox safety guidelines (like, "Do anything you like in C:\Workspace but everywhere else is potentially dangerous and shouldn't be accessed, and you don't need to access it anyway."). The harness will scan for potential dangerous raw data and block any tool calls that are obviously outside the realm of safe operations. 
+
+7Agent_part-toolcall_prompt_injection_security0-01.json
+This is only on the Security_toolcall_processing branch. All it does it check for prompt injections from the tool call response, like an MCP call or browser result. It's separated because 6Agent_part-Security_toolcall_processing0-01.json is fairly complicated without adding this in.
+
+8Agent_part-Last_Responses0-01.json
+Once the conscious LLM's tool call is generated, and the tool call response is generated, the event can then be processed into the immediate last responses and then fed down the line. Last responses have full context for about 3 responses in order to be able to pull from all 3 for a task. Like read a file, and read another file, and get a browser result, and then combine all 3 into a new file. Full responses allow that. But the oldest also needs to be converted into other memory.
+
+9Agent_part-Short_Term_Memory_processing0-01.json
+Converts the oldest last response into a more condensed short term memory.
+
+10Agent_part-Subconcious_and_LTM_processing0-01.json
+Gets insights from the total of what has happened to clearly define the reality of the memory before it goes into long term memory. So if trying a process reveal the process is a failure, then the creation of a LTM adds that insight. This allows for deeper learning and deeper understanding and a richer long term memory than just summarising it or having a huge list of bullet points.

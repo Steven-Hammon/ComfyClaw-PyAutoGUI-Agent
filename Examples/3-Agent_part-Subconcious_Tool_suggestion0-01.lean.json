@@ -1,0 +1,586 @@
+[
+  {
+    "id": 2644,
+    "type": "GetNode",
+    "order": 0,
+    "var": "TOOLS_json",
+    "out": {
+      "STRING": [
+        "N2901.json_input",
+        "N2905.json_input",
+        "N2906.json_input",
+        "N2908.json_input",
+        "N2910.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2636,
+    "type": "GetNode",
+    "order": 1,
+    "var": "PmptToolSuggestion",
+    "out": {
+      "STRING": [
+        "N461.text_13"
+      ]
+    }
+  },
+  {
+    "id": 1175,
+    "type": "GetNode",
+    "order": 2,
+    "var": "USER_MESSAGE",
+    "out": {
+      "STRING": [
+        "N461.text_12"
+      ]
+    }
+  },
+  {
+    "id": 1179,
+    "type": "GetNode",
+    "order": 3,
+    "var": "TASK_REQUEST",
+    "out": {
+      "STRING": [
+        "N461.text_10"
+      ]
+    }
+  },
+  {
+    "id": 1180,
+    "type": "GetNode",
+    "order": 4,
+    "var": "LAST_RESPONSES",
+    "out": {
+      "STRING": [
+        "N461.text_8"
+      ]
+    }
+  },
+  {
+    "id": 1182,
+    "type": "GetNode",
+    "order": 5,
+    "var": "STM",
+    "out": {
+      "STRING": [
+        "N461.text_6"
+      ]
+    }
+  },
+  {
+    "id": 1181,
+    "type": "GetNode",
+    "order": 6,
+    "var": "LTM_SUMMARY",
+    "out": {
+      "STRING": [
+        "N461.text_4"
+      ]
+    }
+  },
+  {
+    "id": 2635,
+    "type": "GetNode",
+    "order": 7,
+    "var": "TOOLS",
+    "out": {
+      "STRING": [
+        "N461.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2640,
+    "type": "Label (rgthree)",
+    "order": 8
+  },
+  {
+    "id": 2637,
+    "type": "GetNode",
+    "order": 9,
+    "var": "LMM_Model",
+    "out": {
+      "LLM_PROVIDER": [
+        "N2638.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 3316,
+    "type": "GetNode",
+    "order": 10,
+    "var": "IDENTITY_SOUL",
+    "out": {
+      "STRING": [
+        "N2638.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 3317,
+    "type": "easy string",
+    "order": 11,
+    "in": {
+      "value": "Output from all the preparation upstream to ensure the agent subconscious can prepare whatever is needed for the conscious LLM prompt context"
+    },
+    "out": {
+      "string": [
+        "N1102.input"
+      ]
+    }
+  },
+  {
+    "id": 1102,
+    "type": "Trigger",
+    "order": 13,
+    "in": {
+      "input": {
+        "from": "N3317.string"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N461.text_14"
+      ]
+    }
+  },
+  {
+    "id": 461,
+    "type": "Prompt_Combine",
+    "order": 14,
+    "in": {
+      "text_1": "=== CONTEXT ===\n\n=== AVAILABLE_TOOLS ===\n\n",
+      "text_2": {
+        "from": "N2635.STRING"
+      },
+      "text_3": "\n\n=== LONG_TERM_MEMORY_SUMMARY ===\n\n",
+      "text_4": {
+        "from": "N1181.STRING"
+      },
+      "text_5": "\n\n=== SHORT_TERM_MEMORY ===\n\n",
+      "text_6": {
+        "from": "N1182.STRING"
+      },
+      "text_7": "\n\n=== LAST_RESPONSES_RAW ===\n\n",
+      "text_8": {
+        "from": "N1180.STRING"
+      },
+      "text_9": "\n\n=== SCHEDULED_TASK ===\n\n",
+      "text_10": {
+        "from": "N1179.STRING"
+      },
+      "text_11": "\n\n=== CURRENT_USER_MESSAGE ===\n\n",
+      "text_12": {
+        "from": "N1175.STRING"
+      },
+      "text_13": {
+        "from": "N2636.STRING"
+      },
+      "text_14": {
+        "from": "N1102.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n=== LONG_TERM_MEMORY_SUMMARY ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n=== SHORT_TERM_MEMORY ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n=== LAST_RESPONSES_RAW ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n=== SCHEDULED_TASK ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n=== CURRENT_USER_MESSAGE ===\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2638.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 2638,
+    "type": "LLMCall",
+    "order": 15,
+    "in": {
+      "llm_provider": {
+        "from": "N2637.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N461.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 4048,
+      "timeout_seconds": 60,
+      "system_prompt": {
+        "from": "N3316.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N2639.string_input"
+      ]
+    }
+  },
+  {
+    "id": 2639,
+    "type": "JSON_Cleaner",
+    "order": 16,
+    "in": {
+      "string_input": {
+        "from": "N2638.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N2641.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2641,
+    "type": "JSON_to_outputs",
+    "order": 17,
+    "in": {
+      "json_input": {
+        "from": "N2639.json_string"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N2901.key_path"
+      ],
+      "output_1": [
+        "N2905.key_path"
+      ],
+      "output_2": [
+        "N2906.key_path"
+      ],
+      "output_3": [
+        "N2908.key_path"
+      ],
+      "output_4": [
+        "N2910.key_path"
+      ]
+    }
+  },
+  {
+    "id": 2901,
+    "type": "JSON_Read",
+    "order": 18,
+    "in": {
+      "json_input": {
+        "from": "N2644.STRING"
+      },
+      "key_path": {
+        "from": "N2641.output_0"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N2902.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2905,
+    "type": "JSON_Read",
+    "order": 19,
+    "in": {
+      "json_input": {
+        "from": "N2644.STRING"
+      },
+      "key_path": {
+        "from": "N2641.output_1"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N2904.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2906,
+    "type": "JSON_Read",
+    "order": 20,
+    "in": {
+      "json_input": {
+        "from": "N2644.STRING"
+      },
+      "key_path": {
+        "from": "N2641.output_2"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N2907.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2908,
+    "type": "JSON_Read",
+    "order": 21,
+    "in": {
+      "json_input": {
+        "from": "N2644.STRING"
+      },
+      "key_path": {
+        "from": "N2641.output_3"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N2909.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2910,
+    "type": "JSON_Read",
+    "order": 22,
+    "in": {
+      "json_input": {
+        "from": "N2644.STRING"
+      },
+      "key_path": {
+        "from": "N2641.output_4"
+      },
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "key/value_json": [
+        "N2911.json_input"
+      ]
+    }
+  },
+  {
+    "id": 2902,
+    "type": "JSON_TO_Markdown",
+    "order": 23,
+    "in": {
+      "json_input": {
+        "from": "N2901.key/value_json"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2642.text_1"
+      ]
+    }
+  },
+  {
+    "id": 2904,
+    "type": "JSON_TO_Markdown",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N2905.key/value_json"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2642.text_3"
+      ]
+    }
+  },
+  {
+    "id": 2907,
+    "type": "JSON_TO_Markdown",
+    "order": 25,
+    "in": {
+      "json_input": {
+        "from": "N2906.key/value_json"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2642.text_5"
+      ]
+    }
+  },
+  {
+    "id": 2909,
+    "type": "JSON_TO_Markdown",
+    "order": 26,
+    "in": {
+      "json_input": {
+        "from": "N2908.key/value_json"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2642.text_7"
+      ]
+    }
+  },
+  {
+    "id": 2911,
+    "type": "JSON_TO_Markdown",
+    "order": 27,
+    "in": {
+      "json_input": {
+        "from": "N2910.key/value_json"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N2642.text_9"
+      ]
+    }
+  },
+  {
+    "id": 2642,
+    "type": "Prompt_Combine",
+    "order": 28,
+    "in": {
+      "text_1": {
+        "from": "N2902.markdown_output"
+      },
+      "text_2": "\n",
+      "text_3": {
+        "from": "N2904.markdown_output"
+      },
+      "text_4": "\n",
+      "text_5": {
+        "from": "N2907.markdown_output"
+      },
+      "text_6": "\n",
+      "text_7": {
+        "from": "N2909.markdown_output"
+      },
+      "text_8": "\n",
+      "text_9": {
+        "from": "N2911.markdown_output"
+      },
+      "text_10": "\n"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3318.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3318,
+    "type": "Prompt_Combine",
+    "order": 29,
+    "in": {
+      "text_1": {
+        "from": "N2642.combined_string"
+      },
+      "text_2": "Prepared context that is injected into the conscious LLM's prompt context, so the concious LLM can get the sobconscious toughts, ideas, or memory fragments."
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "Prepared context that is injected into the conscious LLM's prompt context, so the concious LLM can get the sobconscious toughts, ideas, or memory fragments."
+        }
+      ]
+    }
+  },
+  {
+    "id": 3319,
+    "type": "PrimitiveStringMultiline",
+    "order": 39,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  }
+]

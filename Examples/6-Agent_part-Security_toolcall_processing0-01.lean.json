@@ -1,0 +1,1043 @@
+[
+  {
+    "id": 1440,
+    "type": "GetNode",
+    "order": 0,
+    "var": "PmptInjEval",
+    "out": {
+      "STRING": [
+        "N1441.text_3"
+      ]
+    }
+  },
+  {
+    "id": 1474,
+    "type": "GetNode",
+    "order": 1,
+    "var": "RESTRICTED_COMMANDS",
+    "out": {
+      "STRING": [
+        "N1465.text_4"
+      ]
+    }
+  },
+  {
+    "id": 1481,
+    "type": "GetNode",
+    "order": 2,
+    "var": "TOOLS_json",
+    "out": {
+      "STRING": [
+        "N1465.text_6"
+      ]
+    }
+  },
+  {
+    "id": 1432,
+    "type": "Timestamp",
+    "order": 3,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N1437.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1473,
+    "type": "GetNode",
+    "order": 4,
+    "var": "Path_ALLOWED_DIRECTORY",
+    "out": {
+      "STRING": [
+        "N1465.text_2"
+      ]
+    }
+  },
+  {
+    "id": 1464,
+    "type": "GetNode",
+    "order": 5,
+    "var": "PmptSecurity",
+    "out": {
+      "STRING": [
+        "N1465.text_9"
+      ]
+    }
+  },
+  {
+    "id": 1421,
+    "type": "GetNode",
+    "order": 6,
+    "var": "Path_Log_Tool_Calls",
+    "out": {
+      "STRING": [
+        "N1423.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1422,
+    "type": "Timestamp",
+    "order": 7,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N1426.text_2"
+      ]
+    }
+  },
+  {
+    "id": 1991,
+    "type": "Timestamp",
+    "order": 8,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N1995.text_1"
+      ]
+    }
+  },
+  {
+    "id": 1420,
+    "type": "GetNode",
+    "order": 9,
+    "var": "LMM_Model",
+    "out": {
+      "LLM_PROVIDER": [
+        "N1427.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 1442,
+    "type": "Label (rgthree)",
+    "order": 10
+  },
+  {
+    "id": 1444,
+    "type": "GetNode",
+    "order": 11,
+    "var": "LMM_Model",
+    "out": {
+      "LLM_PROVIDER": [
+        "N1451.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 1438,
+    "type": "GetNode",
+    "order": 12,
+    "var": "Path_Log_Prompt_Inject",
+    "out": {
+      "STRING": [
+        "N1436.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1989,
+    "type": "GetNode",
+    "order": 13,
+    "var": "Path_Log_Unauthorised_Call",
+    "out": {
+      "STRING": [
+        "N1992.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1990,
+    "type": "Label (rgthree)",
+    "order": 14
+  },
+  {
+    "id": 1466,
+    "type": "Label (rgthree)",
+    "order": 15
+  },
+  {
+    "id": 1497,
+    "type": "Label (rgthree)",
+    "order": 16
+  },
+  {
+    "id": 1900,
+    "type": "GetNode",
+    "order": 17,
+    "var": "Path_CLI_TOOLS",
+    "out": {
+      "STRING": [
+        "N1899.text_1",
+        "N3269.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3317,
+    "type": "PrimitiveString",
+    "order": 18,
+    "in": {
+      "value": "Routed Toocall name, eg. CMD, or search_internet"
+    },
+    "out": {
+      "STRING": [
+        "N1487.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3318,
+    "type": "PrimitiveString",
+    "order": 19,
+    "in": {
+      "value": "toolcall arguments, eg. cd c:\\ComfyClaw\\Workspace, or --query comfyclaw workflows"
+    },
+    "out": {
+      "STRING": [
+        "N1487.text_3"
+      ]
+    }
+  },
+  {
+    "id": 1899,
+    "type": "Prompt_Combine",
+    "order": 21,
+    "in": {
+      "text_1": {
+        "from": "N1900.STRING"
+      },
+      "text_2": "\\run_tool.py"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "\\run_tool.py"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3268.tool_path"
+      ]
+    }
+  },
+  {
+    "id": 3269,
+    "type": "Prompt_Combine",
+    "order": 22,
+    "in": {
+      "text_1": {
+        "from": "N1900.STRING"
+      },
+      "text_2": "\\.venv"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "\\.venv"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N3268.venv_path"
+      ]
+    }
+  },
+  {
+    "id": 1487,
+    "type": "Prompt_Combine",
+    "order": 23,
+    "in": {
+      "text_1": {
+        "from": "N3317.STRING"
+      },
+      "text_2": ": ",
+      "text_3": {
+        "from": "N3318.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ": "
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1431.input",
+        "N1441.text_2",
+        "N1426.text_4"
+      ]
+    }
+  },
+  {
+    "id": 1441,
+    "type": "Prompt_Combine",
+    "order": 24,
+    "in": {
+      "text_1": "=== RESPONSE_CONTENT ===\n\n",
+      "text_2": {
+        "from": "N1487.combined_string"
+      },
+      "text_3": {
+        "from": "N1440.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1427.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 1426,
+    "type": "Prompt_Combine",
+    "order": 25,
+    "in": {
+      "text_1": "\n\n<TOOL_CALL> ",
+      "text_2": {
+        "from": "N1422.timestamp_string"
+      },
+      "text_3": "\n\n",
+      "text_4": {
+        "from": "N1487.combined_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1423.text_input"
+      ]
+    }
+  },
+  {
+    "id": 1427,
+    "type": "LLMCall",
+    "order": 26,
+    "in": {
+      "llm_provider": {
+        "from": "N1420.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N1441.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 4048,
+      "timeout_seconds": 60,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N1419.string_input"
+      ]
+    }
+  },
+  {
+    "id": 1423,
+    "type": "File_Write",
+    "order": 27,
+    "in": {
+      "file_path": {
+        "from": "N1421.STRING"
+      },
+      "text_input": {
+        "from": "N1426.combined_string"
+      },
+      "mode": "append"
+    }
+  },
+  {
+    "id": 1419,
+    "type": "JSON_Cleaner",
+    "order": 28,
+    "in": {
+      "string_input": {
+        "from": "N1427.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N1429.input_string"
+      ]
+    }
+  },
+  {
+    "id": 1429,
+    "type": "Text_Gate",
+    "order": 29,
+    "in": {
+      "input_string": {
+        "from": "N1419.json_string"
+      },
+      "mode": true,
+      "override_text": "0",
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "{\n  \"CONCLUSION\": \"CONTENT IS SAFE\"\n}"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N1431.boolean",
+        "N1430.boolean"
+      ]
+    }
+  },
+  {
+    "id": 1431,
+    "type": "Boolean_Output_Switch",
+    "order": 30,
+    "in": {
+      "input": {
+        "from": "N1487.combined_string"
+      },
+      "boolean": {
+        "from": "N1429.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N1465.text_8",
+        "N1455.input"
+      ],
+      "on_false": [
+        "N1433.input"
+      ]
+    }
+  },
+  {
+    "id": 1465,
+    "type": "Prompt_Combine",
+    "order": 31,
+    "in": {
+      "text_1": "#### CONTEXT:\n\n### SANDBOX_DIRECTORY:\n",
+      "text_2": {
+        "from": "N1473.STRING"
+      },
+      "text_3": "\n\n### RESTRICTED_COMMANDS:\n\n",
+      "text_4": {
+        "from": "N1474.STRING"
+      },
+      "text_5": "\n\n### TOOL DESCRIPTIONS:\n\n",
+      "text_6": {
+        "from": "N1481.STRING"
+      },
+      "text_7": "\n\n### RESPONSE_CONTENT:\n\n",
+      "text_8": {
+        "from": "N1431.on_true"
+      },
+      "text_9": {
+        "from": "N1464.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n### RESTRICTED_COMMANDS:\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n### TOOL DESCRIPTIONS:\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\n### RESPONSE_CONTENT:\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1451.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 1455,
+    "type": "Boolean_Output_Switch",
+    "order": 32,
+    "in": {
+      "input": {
+        "from": "N1431.on_true"
+      },
+      "boolean": true
+    },
+    "out": {
+      "on_true": [
+        "N1891.input",
+        "N1894.input_string"
+      ],
+      "on_false": [
+        "N1993.input"
+      ]
+    }
+  },
+  {
+    "id": 1433,
+    "type": "Trigger",
+    "order": 33,
+    "in": {
+      "input": {
+        "from": "N1431.on_false"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N1437.text_3"
+      ]
+    }
+  },
+  {
+    "id": 1451,
+    "type": "LLMCall",
+    "order": 34,
+    "in": {
+      "llm_provider": {
+        "from": "N1444.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N1465.combined_string"
+      },
+      "temperature": 0.7,
+      "max_output_tokens": 4048,
+      "timeout_seconds": 60,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N1443.string_input"
+      ]
+    }
+  },
+  {
+    "id": 1894,
+    "type": "Text_Gate",
+    "order": 35,
+    "in": {
+      "input_string": {
+        "from": "N1455.on_true"
+      },
+      "mode": false,
+      "use_override": false
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "starts_with",
+          "right": "CMD"
+        }
+      ]
+    },
+    "out": {
+      "is_match": [
+        "N1891.boolean",
+        "N1886.boolean"
+      ]
+    }
+  },
+  {
+    "id": 1993,
+    "type": "Trigger",
+    "order": 36,
+    "in": {
+      "input": {
+        "from": "N1455.on_false"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N1995.text_6"
+      ]
+    }
+  },
+  {
+    "id": 1437,
+    "type": "Prompt_Combine",
+    "order": 37,
+    "in": {
+      "text_1": {
+        "from": "N1432.timestamp_string"
+      },
+      "text_2": " SECURITY ALERT!\n\nPROMPT INJECTION DETECTED!\n\nTOOL CALL failed Prompt Injection Security test. The TOOL CALL likely contains a Prompt Inject response (Or something dangerous for security) which was recieved in the tool call. The TOOL CALL has been blocked.\n\n\n",
+      "text_3": {
+        "from": "N1433.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": " SECURITY ALERT!\n\nPROMPT INJECTION DETECTED!\n\nTOOL CALL failed Prompt Injection Security test. The TOOL CALL likely contains a Prompt Inject response (Or something dangerous for security) which was recieved in the tool call. The TOOL CALL has been blocked.\n\n\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1436.text_input",
+        "N1430.on_false"
+      ]
+    }
+  },
+  {
+    "id": 1443,
+    "type": "JSON_Cleaner",
+    "order": 38,
+    "in": {
+      "string_input": {
+        "from": "N1451.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N1453.input_string"
+      ]
+    }
+  },
+  {
+    "id": 1891,
+    "type": "Boolean_Output_Switch",
+    "order": 39,
+    "in": {
+      "input": {
+        "from": "N1455.on_true"
+      },
+      "boolean": {
+        "from": "N1894.is_match"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N1901.string_input"
+      ],
+      "on_false": [
+        "N3268.tool_call"
+      ]
+    }
+  },
+  {
+    "id": 3320,
+    "type": "PrimitiveStringMultiline",
+    "order": 39,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  },
+  {
+    "id": 1436,
+    "type": "File_Write",
+    "order": 40,
+    "in": {
+      "file_path": {
+        "from": "N1438.STRING"
+      },
+      "text_input": {
+        "from": "N1437.combined_string"
+      },
+      "mode": "append"
+    }
+  },
+  {
+    "id": 1453,
+    "type": "Text_Gate",
+    "order": 41,
+    "in": {
+      "input_string": {
+        "from": "N1443.json_string"
+      },
+      "mode": false,
+      "use_override": false
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "{\n  \"CONCLUSION\": \"CONTENT IS SAFE\"\n}"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N1476.string_input"
+      ],
+      "is_match": [
+        "N1454.boolean"
+      ]
+    }
+  },
+  {
+    "id": 1901,
+    "type": "Text_Cleaner",
+    "order": 42,
+    "in": {
+      "string_input": {
+        "from": "N1891.on_true"
+      },
+      "start_text": " ",
+      "include_start_end": false
+    },
+    "out": {
+      "output_string": [
+        "N1909.string_input"
+      ]
+    }
+  },
+  {
+    "id": 3268,
+    "type": "Tool_Caller",
+    "order": 43,
+    "in": {
+      "tool_path": {
+        "from": "N1899.combined_string"
+      },
+      "venv_path": {
+        "from": "N3269.combined_string"
+      },
+      "tool_call": {
+        "from": "N1891.on_false"
+      },
+      "convert_to_json": true,
+      "timeout": 30
+    },
+    "out": {
+      "tool_output": [
+        "N1907.string_input"
+      ]
+    }
+  },
+  {
+    "id": 1476,
+    "type": "JSON_Cleaner",
+    "order": 44,
+    "in": {
+      "string_input": {
+        "from": "N1453.string_output"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N1477.json_input",
+        "N1478.json_input"
+      ]
+    }
+  },
+  {
+    "id": 1909,
+    "type": "String_Find_Replace",
+    "order": 45,
+    "in": {
+      "string_input": {
+        "from": "N1901.output_string"
+      },
+      "find_text": "\\\"",
+      "replace_text": "\""
+    },
+    "out": {
+      "output_string": [
+        "N1910.string_input"
+      ]
+    }
+  },
+  {
+    "id": 1907,
+    "type": "String_Find_Replace",
+    "order": 46,
+    "in": {
+      "string_input": {
+        "from": "N3268.tool_output"
+      },
+      "find_text": "C:\\Claw>__COMFYCLAW_PROMPT__"
+    },
+    "out": {
+      "output_string": [
+        "N1908.string_input"
+      ]
+    }
+  },
+  {
+    "id": 1477,
+    "type": "JSON_Read",
+    "order": 47,
+    "in": {
+      "json_input": {
+        "from": "N1476.json_string"
+      },
+      "key_path": "CONCLUSION",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N1995.text_3"
+      ]
+    }
+  },
+  {
+    "id": 1478,
+    "type": "JSON_Read",
+    "order": 48,
+    "in": {
+      "json_input": {
+        "from": "N1476.json_string"
+      },
+      "key_path": "WHY",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N1995.text_5"
+      ]
+    }
+  },
+  {
+    "id": 1910,
+    "type": "String_Find_Replace",
+    "order": 49,
+    "in": {
+      "string_input": {
+        "from": "N1909.output_string"
+      },
+      "find_text": "\\\\",
+      "replace_text": "\\"
+    },
+    "out": {
+      "output_string": [
+        "N1906.command_text"
+      ]
+    }
+  },
+  {
+    "id": 1908,
+    "type": "String_Find_Replace",
+    "order": 50,
+    "in": {
+      "string_input": {
+        "from": "N1907.output_string"
+      },
+      "find_text": "__COMFYCLAW_PROMPT__"
+    },
+    "out": {
+      "output_string": [
+        "N1886.on_false"
+      ]
+    }
+  },
+  {
+    "id": 1995,
+    "type": "Prompt_Combine",
+    "order": 51,
+    "in": {
+      "text_1": {
+        "from": "N1991.timestamp_string"
+      },
+      "text_2": " SECURITY ALERT!\n\nUNAUTHORIZED PROMPT DETECTED!\n\nTOOL CALL failed Prompt Authorization Security test. The TOOL CALL likely contains an unauthorized command or it tried to escape the sandbox directory (Or something dangerous for security) which was recieved in the tool call. The TOOL CALL has been blocked.\n\n",
+      "text_3": {
+        "from": "N1477.value_text"
+      },
+      "text_4": "\n",
+      "text_5": {
+        "from": "N1478.value_text"
+      },
+      "text_6": {
+        "from": "N1993.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": " SECURITY ALERT!\n\nUNAUTHORIZED PROMPT DETECTED!\n\nTOOL CALL failed Prompt Authorization Security test. The TOOL CALL likely contains an unauthorized command or it tried to escape the sandbox directory (Or something dangerous for security) which was recieved in the tool call. The TOOL CALL has been blocked.\n\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N1992.text_input",
+        "N1454.on_false"
+      ]
+    }
+  },
+  {
+    "id": 1906,
+    "type": "Exec",
+    "order": 52,
+    "in": {
+      "command_text": {
+        "from": "N1910.output_string"
+      },
+      "output_mode": "Current Command",
+      "timeout": 30
+    },
+    "out": {
+      "terminal_text": [
+        "N1886.on_true"
+      ]
+    }
+  },
+  {
+    "id": 1992,
+    "type": "File_Write",
+    "order": 53,
+    "in": {
+      "file_path": {
+        "from": "N1989.STRING"
+      },
+      "text_input": {
+        "from": "N1995.combined_string"
+      },
+      "mode": "append"
+    }
+  },
+  {
+    "id": 1886,
+    "type": "easy ifElse",
+    "order": 54,
+    "in": {
+      "on_true": {
+        "from": "N1906.terminal_text"
+      },
+      "on_false": {
+        "from": "N1908.output_string"
+      },
+      "boolean": {
+        "from": "N1894.is_match"
+      }
+    },
+    "out": {
+      "*": [
+        "N1454.on_true"
+      ]
+    }
+  },
+  {
+    "id": 1454,
+    "type": "easy ifElse",
+    "order": 55,
+    "in": {
+      "on_true": {
+        "from": "N1886.*"
+      },
+      "on_false": {
+        "from": "N1995.combined_string"
+      },
+      "boolean": {
+        "from": "N1453.is_match"
+      }
+    },
+    "out": {
+      "*": [
+        "N1430.on_true"
+      ]
+    }
+  },
+  {
+    "id": 1430,
+    "type": "easy ifElse",
+    "order": 56,
+    "in": {
+      "on_true": {
+        "from": "N1454.*"
+      },
+      "on_false": {
+        "from": "N1437.combined_string"
+      },
+      "boolean": {
+        "from": "N1429.is_match"
+      }
+    },
+    "out": {
+      "*": [
+        "N3319.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3319,
+    "type": "Prompt_Combine",
+    "order": 57,
+    "in": {
+      "text_1": {
+        "from": "N1430.*"
+      },
+      "text_2": "If the conscious LLM's toolcall was not misaligned, then the processed toolcall response is sent through to check for prompt injection threats before passing the safe response to the rest of the workflow"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "If the conscious LLM's toolcall was not misaligned, then the processed toolcall response is sent through to check for prompt injection threats before passing the safe response to the rest of the workflow"
+        }
+      ]
+    }
+  }
+]

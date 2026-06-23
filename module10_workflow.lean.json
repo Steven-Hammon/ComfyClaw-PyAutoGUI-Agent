@@ -1,0 +1,597 @@
+[
+  {
+    "id": 30,
+    "type": "GetNode",
+    "order": 0,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "*": [
+        "N27.file_path"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "type": "GetNode",
+    "order": 1,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "*": [
+        "N26.file_path"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "type": "Timestamp",
+    "order": 2,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N17.text_2"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 3,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "STRING": [
+        "N12.text_2"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 4,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "STRING": [
+        "N14.text_2"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "GetNode",
+    "order": 5,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N7.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 6,
+    "var": "NEW_CONSCIOUS_RESPONSE",
+    "out": {
+      "STRING": [
+        "N18.string_input"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 7,
+    "in": {
+      "value": "Replace/connect this with the branch completion handoff: To last responses, STM and LTM"
+    },
+    "out": {
+      "STRING": [
+        "N2.input"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "Prompt_Combine",
+    "order": 8,
+    "in": {
+      "text_1": "[EVENT_TIME_",
+      "text_2": {
+        "from": "N16.timestamp_string"
+      },
+      "text_3": "]"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "]"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N24.key_path",
+        "N25.key_path"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "type": "String_To_Escaped_JSON",
+    "order": 9,
+    "in": {
+      "string_input": {
+        "from": "N3.STRING"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N22.text_2",
+        "N23.text_4"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "Trigger",
+    "order": 10,
+    "in": {
+      "input": {
+        "from": "N1.STRING"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N7.text_1",
+        "N32.input_0",
+        "N33.input_0"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "Prompt_Combine",
+    "order": 11,
+    "in": {
+      "text_1": {
+        "from": "N2.trigger_string"
+      },
+      "text_2": {
+        "from": "N4.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N8.file_path"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "type": "Reroute",
+    "order": 12,
+    "in": {
+      "input_0": {
+        "from": "N2.trigger_string"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N14.text_1"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "Reroute",
+    "order": 13,
+    "in": {
+      "input_0": {
+        "from": "N2.trigger_string"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N12.text_1"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "File_Read",
+    "order": 14,
+    "in": {
+      "file_path": {
+        "from": "N7.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N9.json_input",
+        "N10.json_input",
+        "N11.json_input"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "Prompt_Combine",
+    "order": 15,
+    "in": {
+      "text_1": {
+        "from": "N32.output_0"
+      },
+      "text_2": {
+        "from": "N6.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N15.file_path"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "Prompt_Combine",
+    "order": 16,
+    "in": {
+      "text_1": {
+        "from": "N33.output_0"
+      },
+      "text_2": {
+        "from": "N5.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N13.file_path"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "JSON_Read",
+    "order": 17,
+    "in": {
+      "json_input": {
+        "from": "N8.file_text"
+      },
+      "key_path": "IMAGE_DESCRIPTION_OR_PROMPT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N22.text_4",
+        "N23.text_6"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "JSON_Read",
+    "order": 18,
+    "in": {
+      "json_input": {
+        "from": "N8.file_text"
+      },
+      "key_path": "OCR",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N22.text_6",
+        "N23.text_8"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "JSON_Read",
+    "order": 19,
+    "in": {
+      "json_input": {
+        "from": "N8.file_text"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N22.text_8",
+        "N23.text_2"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "File_Read",
+    "order": 20,
+    "in": {
+      "file_path": {
+        "from": "N14.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N25.json_input"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "File_Read",
+    "order": 21,
+    "in": {
+      "file_path": {
+        "from": "N12.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N24.json_input"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "type": "Prompt_Combine",
+    "order": 22,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N18.escaped_json"
+      },
+      "text_3": "\",\"QUERY\":{\"IMAGE_DESCRIPTION_OR_PROMPT\":\"",
+      "text_4": {
+        "from": "N9.value_text"
+      },
+      "text_5": "\",\"OCR\":\"",
+      "text_6": {
+        "from": "N10.value_text"
+      },
+      "text_7": "\",\"SUBCONSCIOUS_USER\":\"",
+      "text_8": {
+        "from": "N11.value_text"
+      },
+      "text_9": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"IMAGE_DESCRIPTION_OR_PROMPT\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"OCR\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"SUBCONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N24.value_text"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "type": "Prompt_Combine",
+    "order": 23,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N11.value_text"
+      },
+      "text_3": "\",\"QUERY\":{\"CONSCIOUS_USER\":\"",
+      "text_4": {
+        "from": "N18.escaped_json"
+      },
+      "text_5": "\",\"IMAGE_DESCRIPTION_OR_PROMPT\":\"",
+      "text_6": {
+        "from": "N9.value_text"
+      },
+      "text_7": "\",\"OCR\":\"",
+      "text_8": {
+        "from": "N10.value_text"
+      },
+      "text_9": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"CONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"IMAGE_DESCRIPTION_OR_PROMPT\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"OCR\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N25.value_text"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "type": "JSON_Append",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N13.file_text"
+      },
+      "key_path": {
+        "from": "N17.combined_string"
+      },
+      "value_text": {
+        "from": "N22.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N26.text_input"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "type": "JSON_Append",
+    "order": 25,
+    "in": {
+      "json_input": {
+        "from": "N15.file_text"
+      },
+      "key_path": {
+        "from": "N17.combined_string"
+      },
+      "value_text": {
+        "from": "N23.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N27.text_input"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "type": "File_Write",
+    "order": 26,
+    "in": {
+      "file_path": {
+        "from": "N31.*"
+      },
+      "text_input": {
+        "from": "N24.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N28.text_1"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "type": "File_Write",
+    "order": 27,
+    "in": {
+      "file_path": {
+        "from": "N30.*"
+      },
+      "text_input": {
+        "from": "N25.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N28.text_2"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "type": "Prompt_Combine",
+    "order": 28,
+    "in": {
+      "text_1": {
+        "from": "N26.output_text"
+      },
+      "text_2": {
+        "from": "N27.output_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N29.STRING"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "SetNode",
+    "order": 29,
+    "var": "LAST_RESPONSES_UPDATED",
+    "in": {
+      "STRING": {
+        "from": "N28.combined_string"
+      }
+    }
+  }
+]

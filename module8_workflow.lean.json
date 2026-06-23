@@ -1,0 +1,400 @@
+[
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 0,
+    "var": "CURRENT_GOAL",
+    "out": {
+      "STRING": [
+        "N15.text_2"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 1,
+    "var": "CURRENT_STEP",
+    "out": {
+      "STRING": [
+        "N15.text_4"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "GetNode",
+    "order": 2,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N16.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "GetNode",
+    "order": 3,
+    "var": "STM_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N15.text_6"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "GetNode",
+    "order": 4,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "out": {
+      "STRING": [
+        "N15.text_8"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 5,
+    "in": {
+      "value": "CONSCIOUS_THOUGHT placeholder from Module 5 No_Update branch"
+    },
+    "out": {
+      "STRING": [
+        "N15.text_10"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "GetNode",
+    "order": 6,
+    "var": "LTM_QUERY_PROMPT_TEXT",
+    "out": {
+      "STRING": [
+        "N15.text_11"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "GetNode",
+    "order": 7,
+    "var": "LTM_RETRIEVAL_TOP_K",
+    "out": {
+      "INT": [
+        "N18.top_k"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "GetNode",
+    "order": 8,
+    "var": "EMBEDDING_PROVIDER",
+    "out": {
+      "EMBEDDING_PROVIDER": [
+        "N18.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 9,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "STRING": [
+        "N16.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "GetNode",
+    "order": 10,
+    "var": "LTM_BUNDLE_JSON",
+    "out": {
+      "STRING": [
+        "N18.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "GetNode",
+    "order": 11,
+    "var": "LTM_RECALL_TALLY_JSON",
+    "out": {
+      "STRING": [
+        "N20.json_destination"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "GetNode",
+    "order": 12,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "out": {
+      "STRING": [
+        "N21.file_path"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "Prompt_Combine",
+    "order": 13,
+    "in": {
+      "text_1": "CONTEXT:\n\nCURRENT_GOAL:\n",
+      "text_2": {
+        "from": "N5.STRING"
+      },
+      "text_3": "\nCURRENT_STEP:\n",
+      "text_4": {
+        "from": "N6.STRING"
+      },
+      "text_5": "\n\nShort Term Memory (STM):\n",
+      "text_6": {
+        "from": "N7.STRING"
+      },
+      "text_7": "\n\nLAST_RESPONSES:\n",
+      "text_8": {
+        "from": "N8.STRING"
+      },
+      "text_9": "\n\nTHOUGHT/REQUEST:\n",
+      "text_10": {
+        "from": "N1.STRING"
+      },
+      "text_11": {
+        "from": "N9.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nShort Term Memory (STM):\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nTHOUGHT/REQUEST:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N16.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "type": "LLMCall",
+    "order": 14,
+    "in": {
+      "llm_provider": {
+        "from": "N2.LLM_PROVIDER"
+      },
+      "user_prompt": {
+        "from": "N15.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N3.STRING"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N18.query_text"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "type": "Embedding_Query",
+    "order": 15,
+    "in": {
+      "embedding_provider": {
+        "from": "N10.EMBEDDING_PROVIDER"
+      },
+      "embedding_bundle_string": {
+        "from": "N11.STRING"
+      },
+      "query_text": {
+        "from": "N16.response_text"
+      },
+      "top_k": {
+        "from": "N12.INT"
+      },
+      "timeout": 30
+    },
+    "out": {
+      "results_json_string": [
+        "N19.json_input"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "Embedding_Query_To_JSON",
+    "order": 16,
+    "in": {
+      "json_input": {
+        "from": "N18.results_json_string"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N20.json_source",
+        "N23.text_2"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "type": "JSON_Tally_Found_Keys",
+    "order": 17,
+    "in": {
+      "json_source": {
+        "from": "N19.json_output"
+      },
+      "json_destination": {
+        "from": "N13.STRING"
+      },
+      "sub_key_path": "IMPORTANCE"
+    },
+    "out": {
+      "json_output": [
+        "N21.text_input"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "type": "File_Write",
+    "order": 18,
+    "in": {
+      "file_path": {
+        "from": "N14.STRING"
+      },
+      "text_input": {
+        "from": "N20.json_output"
+      },
+      "mode": "overwrite",
+      "success_text": "Module 8 updated LTM recall tally."
+    },
+    "out": {
+      "output_text": [
+        "N22.input"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "type": "Trigger",
+    "order": 19,
+    "in": {
+      "input": {
+        "from": "N21.output_text"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N23.text_1"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "type": "Prompt_Combine",
+    "order": 20,
+    "in": {
+      "text_1": {
+        "from": "N22.trigger_string"
+      },
+      "text_2": {
+        "from": "N19.json_output"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N24.STRING",
+        "N25.text_4"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "type": "SetNode",
+    "order": 21,
+    "var": "RECALLED_LTM_JSON",
+    "in": {
+      "STRING": {
+        "from": "N23.combined_string"
+      }
+    }
+  },
+  {
+    "id": 25,
+    "type": "Prompt_Combine",
+    "order": 22,
+    "in": {
+      "text_1": "Module 9 placeholder: Subconscious Thinker receives recalled LTMs after recall tally write.\nCONSCIOUS_THOUGHT:\n",
+      "text_3": "\n\nRECALLED_LTM_JSON:\n",
+      "text_4": {
+        "from": "N23.combined_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nRECALLED_LTM_JSON:\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    }
+  }
+]

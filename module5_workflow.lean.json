@@ -1,0 +1,482 @@
+[
+  {
+    "id": 41,
+    "type": "GetNode",
+    "order": 0,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "*": [
+        "N31.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "type": "GetNode",
+    "order": 1,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "*": [
+        "N31.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "type": "GetNode",
+    "order": 2,
+    "var": "STM_SUB_MARKDOWN",
+    "out": {
+      "*": [
+        "N52.text_8"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "type": "GetNode",
+    "order": 3,
+    "var": "LAST_RESPONSES_SUB_MARKDOWN",
+    "out": {
+      "*": [
+        "N52.text_10"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "type": "GetNode",
+    "order": 4,
+    "var": "PLANNER_PROMPT_TEXT",
+    "out": {
+      "*": [
+        "N52.text_13"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 5,
+    "in": {
+      "value": "I think you should sleep."
+    },
+    "out": {
+      "STRING": [
+        "N54.input_0"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "type": "GetNode",
+    "order": 6,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "*": [
+        "N53.json_input"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "type": "Reroute",
+    "order": 7,
+    "in": {
+      "input_0": {
+        "from": "N1.STRING"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N52.text_12"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "type": "JSON_to_outputs",
+    "order": 8,
+    "in": {
+      "json_input": {
+        "from": "N40.*"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N52.text_2"
+      ],
+      "output_1": [
+        "N52.text_4"
+      ],
+      "output_2": [
+        "N52.text_6"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "type": "Prompt_Combine",
+    "order": 9,
+    "in": {
+      "text_1": "CURRENT_PURPOSE:\n",
+      "text_2": {
+        "from": "N53.output_0"
+      },
+      "text_3": "\nCURRENT_GOAL:\n",
+      "text_4": {
+        "from": "N53.output_1"
+      },
+      "text_5": "\nCURRENT_STEP:\n",
+      "text_6": {
+        "from": "N53.output_2"
+      },
+      "text_7": "\n\nShort Term Memory (STM):\n",
+      "text_8": {
+        "from": "N43.*"
+      },
+      "text_9": "\n\nLAST_RESPONSES:\n",
+      "text_10": {
+        "from": "N44.*"
+      },
+      "text_11": "\n\nTHOUGHT/REQUEST:\n",
+      "text_12": {
+        "from": "N54.output_0"
+      },
+      "text_13": {
+        "from": "N45.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_GOAL:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nShort Term Memory (STM):\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nTHOUGHT/REQUEST:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N31.user_prompt"
+      ],
+      "error_string": [
+        "N55.STRING"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "type": "LLMCall",
+    "order": 10,
+    "in": {
+      "llm_provider": {
+        "from": "N41.*"
+      },
+      "user_prompt": {
+        "from": "N52.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N42.*"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N49.string_input"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "type": "SetNode",
+    "order": 11,
+    "in": {
+      "STRING": {
+        "from": "N52.error_string"
+      }
+    }
+  },
+  {
+    "id": 49,
+    "type": "JSON_Cleaner",
+    "order": 12,
+    "in": {
+      "string_input": {
+        "from": "N31.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N47.json_input",
+        "N48.json_input"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "type": "JSON_Read",
+    "order": 13,
+    "in": {
+      "json_input": {
+        "from": "N49.json_string"
+      },
+      "key_path": "TOOL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N51.input_string"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "type": "JSON_Read",
+    "order": 14,
+    "in": {
+      "json_input": {
+        "from": "N49.json_string"
+      },
+      "key_path": "CONTENT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N33.text_4",
+        "N36.text_4",
+        "N46.text_4",
+        "N39.text_4"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "type": "Route",
+    "order": 15,
+    "in": {
+      "input_string": {
+        "from": "N47.value_text"
+      },
+      "default_branch": 5
+    },
+    "dynamic": {
+      "branches": [
+        {
+          "left": "contains",
+          "right": "Update_Purpose"
+        },
+        {
+          "left": "contains",
+          "right": "Update_Current_Goal"
+        },
+        {
+          "left": "contains",
+          "right": "Update_Current_Step"
+        },
+        {
+          "left": "contains",
+          "right": "Sleep"
+        },
+        {
+          "left": "contains",
+          "right": "No_Update"
+        }
+      ]
+    },
+    "out": {
+      "branch_1": [
+        "N46.text_2"
+      ],
+      "branch_2": [
+        "N33.text_2"
+      ],
+      "branch_3": [
+        "N36.text_2"
+      ],
+      "branch_4": [
+        "N37.text_2"
+      ],
+      "branch_5": [
+        "N39.text_2"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "type": "Prompt_Combine",
+    "order": 16,
+    "in": {
+      "text_1": "Module 6 placeholder: Update_Purpose branch.\nTOOL: ",
+      "text_2": {
+        "from": "N51.branch_1"
+      },
+      "text_3": "\nCONTENT:\n",
+      "text_4": {
+        "from": "N48.value_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCONTENT:\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "Prompt_Combine",
+    "order": 17,
+    "in": {
+      "text_1": "Module 6 placeholder: Update_Current_Goal branch.\nTOOL: ",
+      "text_2": {
+        "from": "N51.branch_2"
+      },
+      "text_3": "\nCONTENT:\n",
+      "text_4": {
+        "from": "N48.value_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCONTENT:\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "type": "Prompt_Combine",
+    "order": 18,
+    "in": {
+      "text_1": "Module 6 placeholder: Update_Current_Step branch.\nTOOL: ",
+      "text_2": {
+        "from": "N51.branch_3"
+      },
+      "text_3": "\nCONTENT:\n",
+      "text_4": {
+        "from": "N48.value_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCONTENT:\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "type": "Prompt_Combine",
+    "order": 19,
+    "in": {
+      "text_1": "Module 7 placeholder: LTM Sleep/Forgetting branch.\nTOOL: ",
+      "text_2": {
+        "from": "N51.branch_4"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "type": "Prompt_Combine",
+    "order": 20,
+    "in": {
+      "text_1": "Module 8 placeholder: LTM query/retrieval branch.\nTOOL: ",
+      "text_2": {
+        "from": "N51.branch_5"
+      },
+      "text_3": "\nCONSCIOUS_THOUGHT:\n",
+      "text_4": {
+        "from": "N48.value_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCONSCIOUS_THOUGHT:\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    }
+  }
+]

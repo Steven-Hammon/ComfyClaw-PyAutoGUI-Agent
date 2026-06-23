@@ -1,0 +1,301 @@
+[
+  {
+    "id": 7,
+    "type": "GetNode",
+    "order": 0,
+    "var": "PYAUTOGUI_OVERLAY_PATH",
+    "out": {
+      "STRING": [
+        "N9.overlay_img_path"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "GetNode",
+    "order": 1,
+    "var": "PYAUTOGUI_CURSOR_PATH",
+    "out": {
+      "STRING": [
+        "N9.cursor_img_path"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 2,
+    "var": "PYAUTOGUI_BG_PATH",
+    "out": {
+      "STRING": [
+        "N9.bg_img_path"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 3,
+    "var": "CURRENT_IMAGE_PATH",
+    "out": {
+      "STRING": [
+        "N10.output_path"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "GetNode",
+    "order": 4,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "LLM_PROVIDER": [
+        "N12.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "GetNode",
+    "order": 5,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N17.json_input"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 6,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N20.file_path"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 7,
+    "in": {
+      "value": "BODY_COMMAND placeholder from Module 3 true branch"
+    },
+    "out": {
+      "STRING": [
+        "N9.command_string"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "PyAutoGUI_Simple_OCR",
+    "order": 8,
+    "in": {
+      "command_string": {
+        "from": "N1.STRING"
+      },
+      "ocr_engine": "Tesseract",
+      "max_text_chars": 200,
+      "max_box_width": 2040,
+      "max_box_height": 1200,
+      "min_confidence": 0.35,
+      "OCR_timeout": 60,
+      "bg_img_path": {
+        "from": "N6.STRING"
+      },
+      "overlay_img_path": {
+        "from": "N7.STRING"
+      },
+      "cursor_img_path": {
+        "from": "N8.STRING"
+      },
+      "screenshot_offset_x": 60,
+      "screenshot_offset_y": 60,
+      "cursor_offset_x": -7,
+      "cursor_offset_y": -16
+    },
+    "out": {
+      "image": [
+        "N10.image_input"
+      ],
+      "OCR_JSON": [
+        "N13.text_1"
+      ],
+      "error_string": [
+        "N13.text_2"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "Save_Media_As",
+    "order": 9,
+    "in": {
+      "image_input": {
+        "from": "N9.image"
+      },
+      "output_path": {
+        "from": "N3.STRING"
+      },
+      "media_format": "png"
+    },
+    "out": {
+      "file_path": [
+        "N12.image_file_path"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "Prompt_Combine",
+    "order": 10,
+    "in": {
+      "text_1": {
+        "from": "N9.OCR_JSON"
+      },
+      "text_2": {
+        "from": "N9.error_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N15.string_input"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "LLMCall",
+    "order": 11,
+    "in": {
+      "llm_provider": {
+        "from": "N2.LLM_PROVIDER"
+      },
+      "user_prompt": "Describe the attached Microsoft windows desktop image in one factual sentence under 50 words. The magenta grid is for coordinates. The cursor is a red cross with a green border. Do not mention what operation system it is. Do not mention that it's a screenshot. Do not mention that it has a grid. Do not mention that it has a cursor. Describe what buttons may appear to be on the screen. Describe what sort of app may be displayed. If there is a photograph, describe what the photograph shows.",
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav",
+      "image_file_path": {
+        "from": "N10.file_path"
+      }
+    },
+    "out": {
+      "response_text": [
+        "N14.string_input"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "String_To_Escaped_JSON",
+    "order": 12,
+    "in": {
+      "string_input": {
+        "from": "N13.combined_string"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N18.value_text"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "String_To_Escaped_JSON",
+    "order": 13,
+    "in": {
+      "string_input": {
+        "from": "N12.response_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N17.value_text"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "JSON_Edit",
+    "order": 14,
+    "in": {
+      "json_input": {
+        "from": "N4.STRING"
+      },
+      "key_path": "IMAGE_DESCRIPTION_OR_PROMPT",
+      "value_text": {
+        "from": "N14.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N18.json_input"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "type": "JSON_Edit",
+    "order": 15,
+    "in": {
+      "json_input": {
+        "from": "N17.json_string"
+      },
+      "key_path": "OCR",
+      "value_text": {
+        "from": "N15.escaped_json"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N19.json_input"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "JSON_Edit",
+    "order": 16,
+    "in": {
+      "json_input": {
+        "from": "N18.json_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N20.text_input"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "type": "File_Write",
+    "order": 17,
+    "in": {
+      "file_path": {
+        "from": "N5.STRING"
+      },
+      "text_input": {
+        "from": "N19.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "Module 4 body branch updated AGENT_STATE."
+    }
+  }
+]

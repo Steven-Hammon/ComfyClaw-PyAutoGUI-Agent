@@ -1,0 +1,835 @@
+[
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 0,
+    "in": {
+      "value": "LAST_RESPONSES_UPDATED placeholder from Module 10"
+    },
+    "out": {
+      "STRING": [
+        "N90.input"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "type": "SetNode",
+    "order": 1,
+    "var": "EMOTION_ROLE_UPDATED",
+    "in": {
+      "STRING": {
+        "from": "N84.output_text"
+      }
+    }
+  },
+  {
+    "id": 57,
+    "type": "GetNode",
+    "order": 2,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "*": [
+        "N82.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "type": "GetNode",
+    "order": 3,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "*": [
+        "N82.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "type": "Reroute",
+    "order": 4,
+    "in": {
+      "input_0": {
+        "from": "N77.file_text"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N60.input_0"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "type": "Reroute",
+    "order": 5,
+    "in": {
+      "input_0": {
+        "from": "N59.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N95.json_input"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "type": "Prompt_Combine",
+    "order": 6,
+    "in": {
+      "text_1": {
+        "from": "N90.trigger_string"
+      },
+      "text_2": {
+        "from": "N80.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N89.file_path"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "type": "Prompt_Combine",
+    "order": 7,
+    "in": {
+      "text_1": {
+        "from": "N90.trigger_string"
+      },
+      "text_2": {
+        "from": "N91.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N88.file_path"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "type": "JSON_Read",
+    "order": 8,
+    "in": {
+      "json_input": {
+        "from": "N89.file_text"
+      },
+      "key_path": "LTM_ENTRY_COUNT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N76.input",
+        "N81.text_12"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "type": "JSON_Read",
+    "order": 9,
+    "in": {
+      "json_input": {
+        "from": "N89.file_text"
+      },
+      "key_path": "LTM_MAX_WINDOW",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N65.input"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "type": "Any_To_Something",
+    "order": 10,
+    "in": {
+      "input": {
+        "from": "N64.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N66.b"
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "type": "easy mathInt",
+    "order": 11,
+    "in": {
+      "a": {
+        "from": "N75.int_output"
+      },
+      "b": {
+        "from": "N65.int_output"
+      },
+      "operation": "add"
+    },
+    "out": {
+      "INT": [
+        "N67.b"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "type": "easy compare",
+    "order": 12,
+    "in": {
+      "a": {
+        "from": "N76.int_output"
+      },
+      "b": {
+        "from": "N66.INT"
+      },
+      "comparison": "a >= b"
+    },
+    "out": {
+      "boolean": [
+        "N68.input"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "type": "Any_To_Something",
+    "order": 13,
+    "in": {
+      "input": {
+        "from": "N67.boolean"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "string_output": [
+        "N87.input_string"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "type": "easy compare",
+    "order": 14,
+    "in": {
+      "a": {
+        "from": "N76.int_output"
+      },
+      "b": {
+        "from": "N75.int_output"
+      },
+      "comparison": "a >= b"
+    },
+    "out": {
+      "boolean": [
+        "N72.input"
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "type": "GetNode",
+    "order": 15,
+    "var": "STM_MARKDOWN",
+    "out": {
+      "*": [
+        "N81.text_8"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "type": "JSON_TO_Markdown",
+    "order": 16,
+    "in": {
+      "json_input": {
+        "from": "N88.file_text"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N81.text_10"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "type": "Any_To_Something",
+    "order": 17,
+    "in": {
+      "input": {
+        "from": "N69.boolean"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "string_output": [
+        "N86.input_string"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "type": "JSON_Read",
+    "order": 18,
+    "in": {
+      "json_input": {
+        "from": "N89.file_text"
+      },
+      "key_path": "LTM_MAX_ENTRIES",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N74.input_0",
+        "N75.input"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "type": "Reroute",
+    "order": 19,
+    "in": {
+      "input_0": {
+        "from": "N73.value_text"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N81.text_14"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "type": "Any_To_Something",
+    "order": 20,
+    "in": {
+      "input": {
+        "from": "N73.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N66.a",
+        "N69.b"
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "type": "Any_To_Something",
+    "order": 21,
+    "in": {
+      "input": {
+        "from": "N63.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N67.a",
+        "N69.a"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "type": "File_Read",
+    "order": 22,
+    "in": {
+      "file_path": {
+        "from": "N78.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N59.input_0",
+        "N92.json_input"
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "type": "Prompt_Combine",
+    "order": 23,
+    "in": {
+      "text_1": {
+        "from": "N90.trigger_string"
+      },
+      "text_2": {
+        "from": "N79.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N77.file_path"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "type": "GetNode",
+    "order": 24,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "*": [
+        "N78.text_2"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "type": "GetNode",
+    "order": 25,
+    "var": "VARS_PATH",
+    "out": {
+      "*": [
+        "N61.text_2"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "type": "Prompt_Combine",
+    "order": 26,
+    "in": {
+      "text_1": "CONTEXT:\n\nPURPOSE: ",
+      "text_2": {
+        "from": "N92.output_0"
+      },
+      "text_3": "\nCURRENT_GOAL: ",
+      "text_4": {
+        "from": "N92.output_1"
+      },
+      "text_5": "\nCURRENT_STEP: ",
+      "text_6": {
+        "from": "N92.output_2"
+      },
+      "text_7": "\n\nSTM:\n",
+      "text_8": {
+        "from": "N70.*"
+      },
+      "text_9": "\n\nLAST_RESPONSES:\n",
+      "text_10": {
+        "from": "N71.markdown_output"
+      },
+      "text_11": "\n\nMEMORY_PRESSURE:\nLTM_ENTRY_COUNT: ",
+      "text_12": {
+        "from": "N63.value_text"
+      },
+      "text_13": "\nLTM_MAX_ENTRIES: ",
+      "text_14": {
+        "from": "N74.output_0"
+      },
+      "text_15": "\n\nMEMORY STATUS:\n",
+      "text_16": {
+        "from": "N86.string_output"
+      },
+      "text_17": {
+        "from": "N87.string_output"
+      },
+      "text_18": {
+        "from": "N93.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_GOAL: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nSTM:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nLAST_RESPONSES:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nMEMORY_PRESSURE:\nLTM_ENTRY_COUNT: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\nLTM_MAX_ENTRIES: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nMEMORY STATUS:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N82.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "type": "LLMCall",
+    "order": 27,
+    "in": {
+      "llm_provider": {
+        "from": "N57.*"
+      },
+      "user_prompt": {
+        "from": "N81.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N58.*"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N83.string_input"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "type": "JSON_Cleaner",
+    "order": 28,
+    "in": {
+      "string_input": {
+        "from": "N82.response_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N94.json_input",
+        "N97.json_input"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "type": "File_Write",
+    "order": 29,
+    "in": {
+      "file_path": {
+        "from": "N85.*"
+      },
+      "text_input": {
+        "from": "N96.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N41.STRING"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "type": "GetNode",
+    "order": 30,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "*": [
+        "N84.file_path"
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "type": "Text_Gate",
+    "order": 31,
+    "in": {
+      "input_string": {
+        "from": "N72.string_output"
+      },
+      "mode": true,
+      "override_text": "\nMemory Overload. Sleep needed. If no urgent emotions are expected, then resort to being tired.",
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "true"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N81.text_16"
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "type": "Text_Gate",
+    "order": 32,
+    "in": {
+      "input_string": {
+        "from": "N68.string_output"
+      },
+      "mode": true,
+      "override_text": "\nHowever, since memory is greatly overloaded, if possible resort to being exhausted.",
+      "use_override": true
+    },
+    "dynamic": {
+      "rules": [
+        {
+          "left": "equals",
+          "right": "true"
+        }
+      ]
+    },
+    "out": {
+      "string_output": [
+        "N81.text_17"
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "type": "File_Read",
+    "order": 33,
+    "in": {
+      "file_path": {
+        "from": "N62.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N71.json_input"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "type": "File_Read",
+    "order": 34,
+    "in": {
+      "file_path": {
+        "from": "N61.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N63.json_input",
+        "N64.json_input",
+        "N73.json_input"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "type": "Trigger",
+    "order": 35,
+    "in": {
+      "input": {
+        "from": "N1.STRING"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N61.text_1",
+        "N62.text_1",
+        "N78.text_1"
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "type": "GetNode",
+    "order": 36,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "*": [
+        "N62.text_2"
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "type": "JSON_to_outputs",
+    "order": 37,
+    "in": {
+      "json_input": {
+        "from": "N77.file_text"
+      }
+    },
+    "dynamic": {
+      "json_to_outputs_modes": [
+        "value",
+        "value",
+        "value"
+      ]
+    },
+    "out": {
+      "output_0": [
+        "N81.text_2"
+      ],
+      "output_1": [
+        "N81.text_4"
+      ],
+      "output_2": [
+        "N81.text_6"
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "type": "GetNode",
+    "order": 38,
+    "var": "EMOTION_ROLE_PROMPT_TEXT",
+    "out": {
+      "*": [
+        "N81.text_18"
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "type": "JSON_Read",
+    "order": 39,
+    "in": {
+      "json_input": {
+        "from": "N83.json_string"
+      },
+      "key_path": "EMOTION",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N95.value_text"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "type": "JSON_Edit",
+    "order": 40,
+    "in": {
+      "json_input": {
+        "from": "N60.output_0"
+      },
+      "key_path": "EMOTION",
+      "value_text": {
+        "from": "N94.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N96.json_input"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "type": "JSON_Edit",
+    "order": 41,
+    "in": {
+      "json_input": {
+        "from": "N95.json_string"
+      },
+      "key_path": "ROLE",
+      "value_text": {
+        "from": "N97.value_text"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N84.text_input"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "type": "JSON_Read",
+    "order": 414,
+    "in": {
+      "json_input": {
+        "from": "N83.json_string"
+      },
+      "key_path": "ROLE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N96.value_text"
+      ]
+    }
+  }
+]

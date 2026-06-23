@@ -1,0 +1,1007 @@
+[
+  {
+    "id": 58,
+    "type": "GetNode",
+    "order": 0,
+    "var": "IDENTITY_TEXT",
+    "out": {
+      "*": [
+        "N57.system_prompt"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "type": "GetNode",
+    "order": 1,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "*": [
+        "N59.file_path"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "type": "GetNode",
+    "order": 2,
+    "var": "STM_PATH",
+    "out": {
+      "*": [
+        "N85.file_path"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "type": "GetNode",
+    "order": 3,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "*": [
+        "N96.file_path"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "type": "GetNode",
+    "order": 4,
+    "var": "STM_SUMMARISER_PROMPT_TEXT",
+    "out": {
+      "*": [
+        "N74.text_11"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "type": "GetNode",
+    "order": 5,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "*": [
+        "N78.file_path"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "type": "GetNode",
+    "order": 6,
+    "var": "VARS_PATH",
+    "out": {
+      "*": [
+        "N52.file_path"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "type": "GetNode",
+    "order": 7,
+    "var": "SUBCONSCIOUS_LLM_PROVIDER",
+    "out": {
+      "*": [
+        "N57.llm_provider"
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "type": "GetNode",
+    "order": 8,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "*": [
+        "N53.file_path"
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "type": "GetNode",
+    "order": 9,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "*": [
+        "N95.text_1"
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "type": "GetNode",
+    "order": 10,
+    "var": "STM_PATH",
+    "out": {
+      "*": [
+        "N102.file_path"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "type": "PrimitiveString",
+    "order": 11,
+    "in": {
+      "value": "EMOTION_ROLE_UPDATED placeholder from Module 11"
+    },
+    "out": {
+      "STRING": [
+        "N95.text_2"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "type": "File_Read",
+    "order": 12,
+    "in": {
+      "file_path": {
+        "from": "N60.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N67.json_input"
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "type": "File_Read",
+    "order": 13,
+    "in": {
+      "file_path": {
+        "from": "N79.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N65.json_input",
+        "N84.json_input"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "type": "File_Read",
+    "order": 14,
+    "in": {
+      "file_path": {
+        "from": "N80.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N91.json_input"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "type": "File_Read",
+    "order": 15,
+    "in": {
+      "file_path": {
+        "from": "N88.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N72.text_2"
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "type": "File_Read",
+    "order": 16,
+    "in": {
+      "file_path": {
+        "from": "N94.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N82.json_input",
+        "N90.json_input"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "type": "Prompt_Combine",
+    "order": 17,
+    "in": {
+      "text_1": {
+        "from": "N92.*"
+      },
+      "text_2": {
+        "from": "N104.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N93.file_path"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "type": "JSON_Read",
+    "order": 18,
+    "in": {
+      "json_input": {
+        "from": "N78.file_text"
+      },
+      "key_path": "CURRENT_STEP",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N74.text_4"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "type": "JSON_Read",
+    "order": 19,
+    "in": {
+      "json_input": {
+        "from": "N78.file_text"
+      },
+      "key_path": "CURRENT_GOAL",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N74.text_2"
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "type": "JSON_Read",
+    "order": 20,
+    "in": {
+      "json_input": {
+        "from": "N52.file_text"
+      },
+      "key_path": "LAST_RESPONSES_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N86.input"
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "type": "JSON_TO_Markdown",
+    "order": 21,
+    "in": {
+      "json_input": {
+        "from": "N102.file_text"
+      }
+    },
+    "out": {
+      "markdown_output": [
+        "N74.text_6"
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "type": "File_Read",
+    "order": 22,
+    "in": {
+      "file_path": {
+        "from": "N95.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N81.json_input",
+        "N103.input"
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "type": "Any_To_Something",
+    "order": 23,
+    "in": {
+      "input": {
+        "from": "N91.value_text"
+      },
+      "float_mode": "ceil"
+    },
+    "out": {
+      "int_output": [
+        "N97.a"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "type": "JSON_Count_keys",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N93.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N97.b"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "type": "easy compare",
+    "order": 25,
+    "in": {
+      "a": {
+        "from": "N86.int_output"
+      },
+      "b": {
+        "from": "N81.key_count"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N98.input_0",
+        "N103.boolean"
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "type": "Reroute",
+    "order": 26,
+    "in": {
+      "input_0": {
+        "from": "N97.boolean"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N101.input_0"
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "type": "Boolean_Output_Switch",
+    "order": 27,
+    "in": {
+      "input": {
+        "from": "N93.file_text"
+      },
+      "boolean": {
+        "from": "N97.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N100.input_0"
+      ],
+      "on_false": [
+        "N87.json_input"
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "type": "Reroute",
+    "order": 28,
+    "in": {
+      "input_0": {
+        "from": "N98.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N99.boolean"
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "type": "Reroute",
+    "order": 29,
+    "in": {
+      "input_0": {
+        "from": "N103.on_true"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N99.on_true"
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "type": "JSON_Read",
+    "order": 30,
+    "in": {
+      "json_input": {
+        "from": "N103.on_false"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N90.key_path"
+      ],
+      "value_json": [
+        "N54.json_input",
+        "N55.json_input",
+        "N56.json_input",
+        "N76.json_input"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "type": "JSON_Read",
+    "order": 31,
+    "in": {
+      "json_input": {
+        "from": "N87.value_json"
+      },
+      "key_path": "QUERY.SUBCONSCIOUS_USER",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N62.string_input"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "type": "JSON_Read",
+    "order": 32,
+    "in": {
+      "json_input": {
+        "from": "N87.value_json"
+      },
+      "key_path": "QUERY.OCR",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N74.text_10"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "type": "JSON_Read",
+    "order": 33,
+    "in": {
+      "json_input": {
+        "from": "N87.value_json"
+      },
+      "key_path": "QUERY.IMAGE_DESCRIPTION_OR_PROMPT",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N74.text_8"
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "type": "JSON_Read",
+    "order": 34,
+    "in": {
+      "json_input": {
+        "from": "N87.value_json"
+      },
+      "key_path": "RESPONSE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N66.string_input"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "type": "String_To_Escaped_JSON",
+    "order": 35,
+    "in": {
+      "string_input": {
+        "from": "N54.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N61.text_6"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "type": "Prompt_Combine",
+    "order": 36,
+    "in": {
+      "text_1": "CURRENT_CONTEXT:\n\nCURRENT_GOAL: ",
+      "text_2": {
+        "from": "N84.value_text"
+      },
+      "text_3": "\nCURRENT_STEP: ",
+      "text_4": {
+        "from": "N65.value_text"
+      },
+      "text_5": "\n\nSTM:\n",
+      "text_6": {
+        "from": "N82.markdown_output"
+      },
+      "text_7": "\n\nOLD_EVENT_TO_SUMMARISE:\nIMAGE_DESCRIPTION_OR_PROMPT:\n",
+      "text_8": {
+        "from": "N56.value_text"
+      },
+      "text_9": "\n\nOCR:\n",
+      "text_10": {
+        "from": "N55.value_text"
+      },
+      "text_11": {
+        "from": "N75.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\nCURRENT_STEP: "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nSTM:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nOLD_EVENT_TO_SUMMARISE:\nIMAGE_DESCRIPTION_OR_PROMPT:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\n\nOCR:\n"
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N57.user_prompt"
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "type": "String_To_Escaped_JSON",
+    "order": 37,
+    "in": {
+      "string_input": {
+        "from": "N76.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N61.text_2"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "type": "LLMCall",
+    "order": 38,
+    "in": {
+      "llm_provider": {
+        "from": "N83.*"
+      },
+      "user_prompt": {
+        "from": "N74.combined_string"
+      },
+      "temperature": 0.2,
+      "max_output_tokens": 16384,
+      "timeout_seconds": 120,
+      "system_prompt": {
+        "from": "N58.*"
+      },
+      "media_conversion": "base64",
+      "image_format": "png",
+      "audio_format": "wav"
+    },
+    "out": {
+      "response_text": [
+        "N77.string_input"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "type": "String_To_Escaped_JSON",
+    "order": 39,
+    "in": {
+      "string_input": {
+        "from": "N57.response_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N61.text_4",
+        "N89.text_6"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "type": "Prompt_Combine",
+    "order": 40,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N66.escaped_json"
+      },
+      "text_3": "\",\"QUERY\":{\"SCENE_SUMMARY\":\"",
+      "text_4": {
+        "from": "N77.escaped_json"
+      },
+      "text_5": "\",\"SUBCONSCIOUS_USER\":\"",
+      "text_6": {
+        "from": "N62.escaped_json"
+      },
+      "text_7": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"SCENE_SUMMARY\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"SUBCONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N90.value_text"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "type": "JSON_Append",
+    "order": 41,
+    "in": {
+      "json_input": {
+        "from": "N102.file_text"
+      },
+      "key_path": {
+        "from": "N87.key"
+      },
+      "value_text": {
+        "from": "N61.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N85.text_input"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "type": "File_Write",
+    "order": 42,
+    "in": {
+      "file_path": {
+        "from": "N63.*"
+      },
+      "text_input": {
+        "from": "N90.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N72.text_1"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "type": "Prompt_Combine",
+    "order": 43,
+    "in": {
+      "text_1": {
+        "from": "N85.output_text"
+      },
+      "text_2": {
+        "from": "N53.file_text"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N73.json_input"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "type": "JSON_Read",
+    "order": 44,
+    "in": {
+      "json_input": {
+        "from": "N72.combined_string"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "key": [
+        "N67.key_path"
+      ],
+      "value_json": [
+        "N68.json_input",
+        "N70.json_input"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "type": "JSON_Read",
+    "order": 45,
+    "in": {
+      "json_input": {
+        "from": "N73.value_json"
+      },
+      "key_path": "QUERY.CONSCIOUS_USER",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N71.string_input"
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "type": "JSON_Read",
+    "order": 46,
+    "in": {
+      "json_input": {
+        "from": "N73.value_json"
+      },
+      "key_path": "RESPONSE",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N69.string_input"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "type": "String_To_Escaped_JSON",
+    "order": 47,
+    "in": {
+      "string_input": {
+        "from": "N68.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N89.text_4"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "type": "String_To_Escaped_JSON",
+    "order": 48,
+    "in": {
+      "string_input": {
+        "from": "N70.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N89.text_2"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "type": "Prompt_Combine",
+    "order": 49,
+    "in": {
+      "text_1": "{\"RESPONSE\":\"",
+      "text_2": {
+        "from": "N69.escaped_json"
+      },
+      "text_3": "\",\"QUERY\":{\"CONSCIOUS_USER\":\"",
+      "text_4": {
+        "from": "N71.escaped_json"
+      },
+      "text_5": "\",\"SCENE_SUMMARY\":\"",
+      "text_6": {
+        "from": "N77.escaped_json"
+      },
+      "text_7": "\"}}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"QUERY\":{\"CONSCIOUS_USER\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\"SCENE_SUMMARY\":\""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\"}}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N67.value_text"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "type": "JSON_Append",
+    "order": 50,
+    "in": {
+      "json_input": {
+        "from": "N59.file_text"
+      },
+      "key_path": {
+        "from": "N73.key"
+      },
+      "value_text": {
+        "from": "N89.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N96.text_input"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "type": "File_Write",
+    "order": 51,
+    "in": {
+      "file_path": {
+        "from": "N64.*"
+      },
+      "text_input": {
+        "from": "N67.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N99.on_false"
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "type": "easy ifElse",
+    "order": 52,
+    "in": {
+      "on_true": {
+        "from": "N100.output_0"
+      },
+      "on_false": {
+        "from": "N96.output_text"
+      },
+      "boolean": {
+        "from": "N101.output_0"
+      }
+    },
+    "out": {
+      "*": [
+        "N105.*"
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "type": "SetNode",
+    "order": 53,
+    "var": "STM_UPDATED_0",
+    "in": {
+      "*": {
+        "from": "N99.*"
+      }
+    }
+  }
+]

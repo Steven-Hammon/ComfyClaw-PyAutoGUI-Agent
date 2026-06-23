@@ -1,0 +1,591 @@
+[
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 0,
+    "var": "STM_SUB_PATH",
+    "out": {
+      "*": [
+        "N33.file_path",
+        "N38.file_path"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 1,
+    "var": "STM_PATH",
+    "out": {
+      "*": [
+        "N26.file_path",
+        "N31.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 2,
+    "var": "LAST_RESPONSES_PATH",
+    "out": {
+      "*": [
+        "N12.file_path",
+        "N17.file_path"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "GetNode",
+    "order": 3,
+    "var": "LAST_RESPONSES_SUB_PATH",
+    "out": {
+      "*": [
+        "N19.file_path",
+        "N24.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "GetNode",
+    "order": 4,
+    "var": "VARS_PATH",
+    "out": {
+      "*": [
+        "N53.text_1"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "type": "PrimitiveString",
+    "order": 5,
+    "in": {
+      "value": "From LTM creator"
+    },
+    "out": {
+      "STRING": [
+        "N53.text_2"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "File_Read",
+    "order": 6,
+    "in": {
+      "file_path": {
+        "from": "N6.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N34.json_input",
+        "N36.input"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "type": "File_Read",
+    "order": 7,
+    "in": {
+      "file_path": {
+        "from": "N5.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N27.json_input",
+        "N29.input"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "File_Read",
+    "order": 8,
+    "in": {
+      "file_path": {
+        "from": "N3.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N13.json_input",
+        "N15.input"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "File_Read",
+    "order": 9,
+    "in": {
+      "file_path": {
+        "from": "N4.*"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N20.json_input",
+        "N22.input"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "type": "Prompt_Combine",
+    "order": 10,
+    "in": {
+      "text_1": {
+        "from": "N2.*"
+      },
+      "text_2": {
+        "from": "N54.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N7.file_path"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "type": "JSON_Count_keys",
+    "order": 11,
+    "in": {
+      "json_input": {
+        "from": "N33.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N35.a"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "type": "JSON_Count_keys",
+    "order": 12,
+    "in": {
+      "json_input": {
+        "from": "N26.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N28.a"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "JSON_Count_keys",
+    "order": 13,
+    "in": {
+      "json_input": {
+        "from": "N12.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N14.a"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "type": "JSON_Count_keys",
+    "order": 14,
+    "in": {
+      "json_input": {
+        "from": "N19.file_text"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N21.a"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "File_Read",
+    "order": 15,
+    "in": {
+      "file_path": {
+        "from": "N53.combined_string"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N8.json_input",
+        "N10.json_input"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "JSON_Read",
+    "order": 16,
+    "in": {
+      "json_input": {
+        "from": "N7.file_text"
+      },
+      "key_path": "LAST_RESPONSES_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N9.input"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "JSON_Read",
+    "order": 17,
+    "in": {
+      "json_input": {
+        "from": "N7.file_text"
+      },
+      "key_path": "STM_MAX",
+      "index": 0,
+      "read_mode": "key_path",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N11.input"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "Any_To_Something",
+    "order": 18,
+    "in": {
+      "input": {
+        "from": "N8.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N14.b",
+        "N21.b"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "Any_To_Something",
+    "order": 19,
+    "in": {
+      "input": {
+        "from": "N10.value_text"
+      },
+      "float_mode": "round half-up"
+    },
+    "out": {
+      "int_output": [
+        "N28.b",
+        "N35.b"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "easy compare",
+    "order": 20,
+    "in": {
+      "a": {
+        "from": "N13.key_count"
+      },
+      "b": {
+        "from": "N9.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N15.boolean"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "type": "easy compare",
+    "order": 21,
+    "in": {
+      "a": {
+        "from": "N20.key_count"
+      },
+      "b": {
+        "from": "N9.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N22.boolean"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "type": "easy compare",
+    "order": 22,
+    "in": {
+      "a": {
+        "from": "N27.key_count"
+      },
+      "b": {
+        "from": "N11.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N29.boolean"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "type": "easy compare",
+    "order": 23,
+    "in": {
+      "a": {
+        "from": "N34.key_count"
+      },
+      "b": {
+        "from": "N11.int_output"
+      },
+      "comparison": "a > b"
+    },
+    "out": {
+      "boolean": [
+        "N36.boolean"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "Boolean_Output_Switch",
+    "order": 24,
+    "in": {
+      "input": {
+        "from": "N12.file_text"
+      },
+      "boolean": {
+        "from": "N14.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N16.json_input"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "type": "Boolean_Output_Switch",
+    "order": 25,
+    "in": {
+      "input": {
+        "from": "N19.file_text"
+      },
+      "boolean": {
+        "from": "N21.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N23.json_input"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "Boolean_Output_Switch",
+    "order": 26,
+    "in": {
+      "input": {
+        "from": "N26.file_text"
+      },
+      "boolean": {
+        "from": "N28.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N30.json_input"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "type": "Boolean_Output_Switch",
+    "order": 27,
+    "in": {
+      "input": {
+        "from": "N33.file_text"
+      },
+      "boolean": {
+        "from": "N35.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N37.json_input"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "type": "JSON_Remove_Entry",
+    "order": 28,
+    "in": {
+      "json_input": {
+        "from": "N15.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N17.text_input"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "type": "JSON_Remove_Entry",
+    "order": 29,
+    "in": {
+      "json_input": {
+        "from": "N22.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N24.text_input"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "type": "JSON_Remove_Entry",
+    "order": 30,
+    "in": {
+      "json_input": {
+        "from": "N29.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N31.text_input"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "type": "JSON_Remove_Entry",
+    "order": 31,
+    "in": {
+      "json_input": {
+        "from": "N36.on_true"
+      },
+      "index": 0,
+      "remove_mode": "key_path"
+    },
+    "out": {
+      "json_string": [
+        "N38.text_input"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "File_Write",
+    "order": 32,
+    "in": {
+      "file_path": {
+        "from": "N3.*"
+      },
+      "text_input": {
+        "from": "N16.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "LAST_RESPONSES cleaned"
+    }
+  },
+  {
+    "id": 24,
+    "type": "File_Write",
+    "order": 33,
+    "in": {
+      "file_path": {
+        "from": "N4.*"
+      },
+      "text_input": {
+        "from": "N23.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "LAST_RESPONSES_SUB cleaned"
+    }
+  },
+  {
+    "id": 31,
+    "type": "File_Write",
+    "order": 34,
+    "in": {
+      "file_path": {
+        "from": "N5.*"
+      },
+      "text_input": {
+        "from": "N30.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "STM cleaned"
+    }
+  },
+  {
+    "id": 38,
+    "type": "File_Write",
+    "order": 35,
+    "in": {
+      "file_path": {
+        "from": "N6.*"
+      },
+      "text_input": {
+        "from": "N37.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "STM_SUB cleaned"
+    }
+  }
+]

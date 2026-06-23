@@ -1,0 +1,743 @@
+[
+  {
+    "id": 1,
+    "type": "PrimitiveString",
+    "order": 0,
+    "in": {
+      "value": "Route Node, Sleep branch trigger"
+    },
+    "out": {
+      "STRING": [
+        "N14.input"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "type": "GetNode",
+    "order": 1,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "STRING": [
+        "N24.file_path"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "type": "GetNode",
+    "order": 2,
+    "var": "LTM_MAX_ENTRIES",
+    "out": {
+      "INT": [
+        "N19.a"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "type": "GetNode",
+    "order": 3,
+    "var": "AGENT_STATE_PATH",
+    "out": {
+      "*": [
+        "N42.file_path"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "type": "GetNode",
+    "order": 4,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "*": [
+        "N40.text_2"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "type": "GetNode",
+    "order": 5,
+    "var": "LTM_RECALL_TALLY_PATH",
+    "out": {
+      "STRING": [
+        "N38.file_path"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "type": "GetNode",
+    "order": 6,
+    "var": "VARS_PATH",
+    "out": {
+      "STRING": [
+        "N35.file_path"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "type": "GetNode",
+    "order": 7,
+    "var": "VARS_JSON",
+    "out": {
+      "STRING": [
+        "N33.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "type": "GetNode",
+    "order": 8,
+    "var": "LTM_PATH",
+    "out": {
+      "STRING": [
+        "N31.file_path"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "type": "GetNode",
+    "order": 9,
+    "var": "EMBEDDING_PROVIDER",
+    "out": {
+      "EMBEDDING_PROVIDER": [
+        "N30.embedding_provider"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "type": "GetNode",
+    "order": 10,
+    "var": "LTM_FORGET_THRESHOLD",
+    "out": {
+      "INT": [
+        "N28.int"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "type": "GetNode",
+    "order": 11,
+    "var": "LTM_MAX_WINDOW",
+    "out": {
+      "INT": [
+        "N18.b"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "type": "GetNode",
+    "order": 12,
+    "var": "LTM_MAX_ENTRIES",
+    "out": {
+      "*": [
+        "N18.a"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "type": "GetNode",
+    "order": 13,
+    "var": "LTM_RECALL_TALLY_JSON",
+    "out": {
+      "STRING": [
+        "N25.json_source"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "GetNode",
+    "order": 14,
+    "var": "LTM_BUNDLE_JSON",
+    "out": {
+      "STRING": [
+        "N15.text_2"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "type": "GetNode",
+    "order": 15,
+    "var": "AGENT_STATE_JSON",
+    "out": {
+      "STRING": [
+        "N22.text_2"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "type": "Trigger",
+    "order": 16,
+    "in": {
+      "input": {
+        "from": "N1.STRING"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N15.text_1"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "type": "easy mathInt",
+    "order": 17,
+    "in": {
+      "a": {
+        "from": "N49.*"
+      },
+      "b": {
+        "from": "N12.INT"
+      },
+      "operation": "subtract"
+    },
+    "out": {
+      "INT": [
+        "N28.max_rootkeys"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "type": "Prompt_Combine",
+    "order": 18,
+    "in": {
+      "text_1": {
+        "from": "N14.trigger_string"
+      },
+      "text_2": {
+        "from": "N2.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N16.embedding_bundle_string"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "type": "Embedding_Bundle_To_JSON",
+    "order": 19,
+    "in": {
+      "embedding_bundle_string": {
+        "from": "N15.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N17.json_input",
+        "N20.input"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "type": "JSON_Count_keys",
+    "order": 20,
+    "in": {
+      "json_input": {
+        "from": "N16.json_string"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N19.b"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "type": "easy compare",
+    "order": 21,
+    "in": {
+      "a": {
+        "from": "N11.INT"
+      },
+      "b": {
+        "from": "N17.key_count"
+      },
+      "comparison": "a < b"
+    },
+    "out": {
+      "boolean": [
+        "N20.boolean"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "type": "Boolean_Output_Switch",
+    "order": 22,
+    "in": {
+      "input": {
+        "from": "N16.json_string"
+      },
+      "boolean": {
+        "from": "N19.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N25.json_destination"
+      ],
+      "on_false": [
+        "N21.input"
+      ],
+      "index_output": [
+        "N47.input_0"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "type": "JSON_Mass_Math_Keys",
+    "order": 23,
+    "in": {
+      "json_destination": {
+        "from": "N20.on_true"
+      },
+      "operation": "add",
+      "json_source": {
+        "from": "N4.STRING"
+      },
+      "min": 0,
+      "max": 999999
+    },
+    "out": {
+      "json_output": [
+        "N26.json_input"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "type": "Trigger",
+    "order": 24,
+    "in": {
+      "input": {
+        "from": "N20.on_false"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N22.text_1"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "type": "Reroute",
+    "order": 25,
+    "in": {
+      "input_0": {
+        "from": "N20.index_output"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N48.input_0"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "type": "JSON_Mass_Math",
+    "order": 26,
+    "in": {
+      "json_input": {
+        "from": "N25.json_output"
+      },
+      "sub_key_path": "IMPORTANCE",
+      "operation": "multiply",
+      "int": 1,
+      "min": 0,
+      "max": 999999
+    },
+    "out": {
+      "json_output": [
+        "N27.json_input"
+      ],
+      "lowest_value": [
+        "N27.int"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "type": "Prompt_Combine",
+    "order": 27,
+    "in": {
+      "text_1": {
+        "from": "N21.trigger_string"
+      },
+      "text_2": {
+        "from": "N8.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N23.json_input"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "type": "Reroute",
+    "order": 28,
+    "in": {
+      "input_0": {
+        "from": "N47.output_0"
+      }
+    },
+    "out": {
+      "output_0": [
+        "N43.index"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "type": "JSON_Mass_Math",
+    "order": 29,
+    "in": {
+      "json_input": {
+        "from": "N26.json_output"
+      },
+      "sub_key_path": "IMPORTANCE",
+      "operation": "subtract",
+      "int": {
+        "from": "N26.lowest_value"
+      },
+      "min": 0,
+      "max": 99
+    },
+    "out": {
+      "json_output": [
+        "N28.json_input"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "type": "JSON_Edit",
+    "order": 30,
+    "in": {
+      "json_input": {
+        "from": "N22.combined_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I tried to sleep. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N24.text_input"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "type": "JSON_Mass_Remove",
+    "order": 31,
+    "in": {
+      "json_input": {
+        "from": "N27.json_output"
+      },
+      "max_rootkeys": {
+        "from": "N18.INT"
+      },
+      "sub_key_path": "IMPORTANCE",
+      "logic": "<=",
+      "int": {
+        "from": "N13.INT"
+      }
+    },
+    "out": {
+      "json_output": [
+        "N29.json_input",
+        "N30.chunk_input"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "type": "File_Write",
+    "order": 32,
+    "in": {
+      "file_path": {
+        "from": "N9.STRING"
+      },
+      "text_input": {
+        "from": "N23.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N43.value1"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "type": "JSON_Count_keys",
+    "order": 33,
+    "in": {
+      "json_input": {
+        "from": "N28.json_output"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N34.value_text"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "type": "Embedding",
+    "order": 34,
+    "in": {
+      "embedding_provider": {
+        "from": "N10.EMBEDDING_PROVIDER"
+      },
+      "chunk_input": {
+        "from": "N28.json_output"
+      },
+      "input_format": "json_list",
+      "chunk_break_marker": "\n---CHUNK_BREAK---\n",
+      "mode": "Overwrite"
+    },
+    "out": {
+      "embedding_bundle_string": [
+        "N31.text_input"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "type": "File_Write",
+    "order": 35,
+    "in": {
+      "file_path": {
+        "from": "N3.STRING"
+      },
+      "text_input": {
+        "from": "N30.embedding_bundle_string"
+      },
+      "mode": "overwrite",
+      "success_text": "M"
+    },
+    "out": {
+      "output_text": [
+        "N33.text_1"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "type": "Prompt_Combine",
+    "order": 36,
+    "in": {
+      "text_1": {
+        "from": "N31.output_text"
+      },
+      "text_2": {
+        "from": "N6.STRING"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N34.json_input"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "type": "JSON_Edit",
+    "order": 37,
+    "in": {
+      "json_input": {
+        "from": "N33.combined_string"
+      },
+      "key_path": "LTM_ENTRY_COUNT",
+      "value_text": {
+        "from": "N29.key_count"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N35.text_input"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "type": "File_Write",
+    "order": 38,
+    "in": {
+      "file_path": {
+        "from": "N7.STRING"
+      },
+      "text_input": {
+        "from": "N34.json_string"
+      },
+      "mode": "overwrite",
+      "success_text": "{}"
+    },
+    "out": {
+      "output_text": [
+        "N38.text_input"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "type": "File_Write",
+    "order": 39,
+    "in": {
+      "file_path": {
+        "from": "N5.STRING"
+      },
+      "text_input": {
+        "from": "N35.output_text"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N40.text_1"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "type": "Prompt_Combine",
+    "order": 40,
+    "in": {
+      "text_1": {
+        "from": "N38.output_text"
+      },
+      "text_2": {
+        "from": "N45.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N41.json_input"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "type": "JSON_Edit",
+    "order": 41,
+    "in": {
+      "json_input": {
+        "from": "N40.combined_string"
+      },
+      "key_path": "SUBCONSCIOUS_MSG",
+      "value_text": "I just woke up from my sleep. What should I do next? Or do you have a Request or Suggestion?"
+    },
+    "out": {
+      "json_string": [
+        "N42.text_input"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "type": "File_Write",
+    "order": 42,
+    "in": {
+      "file_path": {
+        "from": "N46.*"
+      },
+      "text_input": {
+        "from": "N41.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N43.value0"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "type": "easy anythingIndexSwitch",
+    "order": 43,
+    "in": {
+      "value0": {
+        "from": "N42.output_text"
+      },
+      "value1": {
+        "from": "N24.output_text"
+      },
+      "index": {
+        "from": "N48.output_0"
+      }
+    },
+    "out": {
+      "value": [
+        "N44.*"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "type": "SetNode",
+    "order": 44,
+    "var": "To last responses, STM and LTM",
+    "in": {
+      "*": {
+        "from": "N43.value"
+      }
+    }
+  }
+]

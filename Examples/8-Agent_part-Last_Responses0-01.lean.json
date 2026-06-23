@@ -1,0 +1,1044 @@
+[
+  {
+    "id": 2768,
+    "type": "GetNode",
+    "order": 0,
+    "var": "TASK_REQUEST",
+    "out": {
+      "STRING": [
+        "N2766.any",
+        "N2769.on_true",
+        "N2995.string_input"
+      ]
+    }
+  },
+  {
+    "id": 2779,
+    "type": "Timestamp",
+    "order": 1,
+    "in": {
+      "format": "iso"
+    },
+    "out": {
+      "timestamp_string": [
+        "N2781.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2790,
+    "type": "GetNode",
+    "order": 2,
+    "var": "Path_LAST_RESPONSES",
+    "out": {
+      "STRING": [
+        "N3021.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2788,
+    "type": "GetNode",
+    "order": 3,
+    "var": "LAST_RESPONSES",
+    "out": {
+      "STRING": [
+        "N2780.json_input"
+      ]
+    }
+  },
+  {
+    "id": 3027,
+    "type": "GetNode",
+    "order": 4,
+    "var": "Path_LAST_RESPONSES",
+    "out": {
+      "STRING": [
+        "N3016.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3044,
+    "type": "GetNode",
+    "order": 5,
+    "var": "NUM_LAST_RESPONSES",
+    "out": {
+      "INT": [
+        "N3011.a"
+      ]
+    }
+  },
+  {
+    "id": 3175,
+    "type": "GetNode",
+    "order": 6,
+    "var": "Path_TASK_REQUEST",
+    "out": {
+      "STRING": [
+        "N3176.in"
+      ]
+    }
+  },
+  {
+    "id": 2810,
+    "type": "Label (rgthree)",
+    "order": 7
+  },
+  {
+    "id": 2742,
+    "type": "GetNode",
+    "order": 8,
+    "var": "USER_MESSAGE",
+    "out": {
+      "STRING": [
+        "N2756.any",
+        "N2753.on_true",
+        "N2996.string_input",
+        "N3253.Source"
+      ]
+    }
+  },
+  {
+    "id": 2773,
+    "type": "GetNode",
+    "order": 9,
+    "var": "TOOL_RESPONSE",
+    "out": {
+      "*": [
+        "N2772.any",
+        "N2999.string_input",
+        "N2774.on_true",
+        "N3255.Source"
+      ]
+    }
+  },
+  {
+    "id": 2761,
+    "type": "GetNode",
+    "order": 10,
+    "var": "LLM_TOOL_CALL_RESPONSE",
+    "out": {
+      "STRING": [
+        "N2764.json_input",
+        "N2765.json_input",
+        "N3256.Source"
+      ]
+    }
+  },
+  {
+    "id": 2746,
+    "type": "GetNode",
+    "order": 11,
+    "var": "Path_ASSISTANT_RESPONSE",
+    "out": {
+      "STRING": [
+        "N3257.file_path",
+        "N3266.file_path"
+      ]
+    }
+  },
+  {
+    "id": 3317,
+    "type": "easy string",
+    "order": 12,
+    "in": {
+      "value": "response from LLM toolcall"
+    },
+    "out": {
+      "string": [
+        "N2791.input",
+        "N3174.any"
+      ]
+    }
+  },
+  {
+    "id": 3319,
+    "type": "PrimitiveStringMultiline",
+    "order": 13,
+    "in": {
+      "value": "Example File Structure of compenents for a full agent:\n\n[1] Setup\n    Agent_part-get_set_paths_and_content0-01.json\n\n        ↓\n\n[2] Heartbeat / State Management\n    Agent_part-start_heartbeat_LTMsleep0-01.json\n\n        ↓\n\n[3] Subconscious Suggestions\n    Agent_part-Subconcious_Tool_suggestion0-01.json\n\n        ↓\n\n[4] Conscious Decision Making\n    Agent_part-Conscious_llm_prompt_to_toolcall0-01.json\n\n        ↓\n\n[5] Tool Routing\n    Agent_part-Toolcall_routing_processing0-01.json\n\n        ├─ MESSAGE_USER\n        ├─ THINK\n        ├─ SLEEP\n        └─ CMD/MCP/External Tools\n                ↓\n\n[6] Security Checks for CMD/MCP/External Tools\n    Agent_part-Security_toolcall_processing0-01.json\n\n                ↓\n\n[7] Prompt Injection Checks\n    Agent_part-toolcall_prompt_injection_security0-01.json\n\n                ↓\n\n[8] Recent Response Buffer\n    Agent_part-Last_Responses0-01.json\n\n        ↓\n\n[9] Short-Term Memory\n    Agent_part-Short_Term_Memory_processing0-01.json\n\n        ↓\n\n[10] Reflection & Long-Term Memory\n     Agent_part-Subconcious_and_LTM_processing0-01.json\n\n        ↓\n\nLOOP → [2]"
+    }
+  },
+  {
+    "id": 2766,
+    "type": "easy isNone",
+    "order": 14,
+    "in": {
+      "any": {
+        "from": "N2768.STRING"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N2769.boolean"
+      ]
+    }
+  },
+  {
+    "id": 2995,
+    "type": "String_To_Escaped_JSON",
+    "order": 15,
+    "in": {
+      "string_input": {
+        "from": "N2768.STRING"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N2767.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2781,
+    "type": "Prompt_Combine",
+    "order": 16,
+    "in": {
+      "text_1": "[EVENT_TIME_",
+      "text_2": {
+        "from": "N2779.timestamp_string"
+      },
+      "text_3": "]"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "]"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2780.key_path"
+      ]
+    }
+  },
+  {
+    "id": 2756,
+    "type": "easy isNone",
+    "order": 17,
+    "in": {
+      "any": {
+        "from": "N2742.STRING"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N2753.boolean"
+      ]
+    }
+  },
+  {
+    "id": 2996,
+    "type": "String_To_Escaped_JSON",
+    "order": 18,
+    "in": {
+      "string_input": {
+        "from": "N2742.STRING"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N2745.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3253,
+    "type": "Preview_Any_As_Text",
+    "order": 19,
+    "in": {
+      "Source": {
+        "from": "N2742.STRING"
+      },
+      "display_time": 20
+    }
+  },
+  {
+    "id": 2772,
+    "type": "easy isNone",
+    "order": 20,
+    "in": {
+      "any": {
+        "from": "N2773.*"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N2774.boolean"
+      ]
+    }
+  },
+  {
+    "id": 2999,
+    "type": "String_To_Escaped_JSON",
+    "order": 21,
+    "in": {
+      "string_input": {
+        "from": "N2773.*"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N2762.text_6"
+      ]
+    }
+  },
+  {
+    "id": 3255,
+    "type": "Preview_Any_As_Text",
+    "order": 22,
+    "in": {
+      "Source": {
+        "from": "N2773.*"
+      },
+      "display_time": 20
+    }
+  },
+  {
+    "id": 2764,
+    "type": "JSON_Read",
+    "order": 23,
+    "in": {
+      "json_input": {
+        "from": "N2761.STRING"
+      },
+      "index": 0,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N2762.text_2",
+        "N2990.Source"
+      ]
+    }
+  },
+  {
+    "id": 2765,
+    "type": "JSON_Read",
+    "order": 24,
+    "in": {
+      "json_input": {
+        "from": "N2761.STRING"
+      },
+      "index": 1,
+      "read_mode": "index",
+      "index_mode": "root"
+    },
+    "out": {
+      "value_text": [
+        "N2991.Source",
+        "N2994.string_input"
+      ]
+    }
+  },
+  {
+    "id": 3256,
+    "type": "Preview_Any_As_Text",
+    "order": 25,
+    "in": {
+      "Source": {
+        "from": "N2761.STRING"
+      },
+      "display_time": 20
+    }
+  },
+  {
+    "id": 3257,
+    "type": "File_Read",
+    "order": 26,
+    "in": {
+      "file_path": {
+        "from": "N2746.STRING"
+      }
+    },
+    "out": {
+      "file_text": [
+        "N2759.any",
+        "N2997.string_input",
+        "N2757.on_true",
+        "N3254.Source",
+        "N3265.STRING"
+      ]
+    }
+  },
+  {
+    "id": 2791,
+    "type": "Trigger",
+    "order": 27,
+    "in": {
+      "input": {
+        "from": "N3317.string"
+      }
+    },
+    "out": {
+      "trigger_string": [
+        "N2767.text_4"
+      ]
+    }
+  },
+  {
+    "id": 3174,
+    "type": "easy isNone",
+    "order": 28,
+    "in": {
+      "any": {
+        "from": "N3317.string"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N3177.any"
+      ]
+    }
+  },
+  {
+    "id": 2745,
+    "type": "Prompt_Combine",
+    "order": 29,
+    "in": {
+      "text_1": "  \"#USER:\": \"",
+      "text_2": {
+        "from": "N2996.escaped_json"
+      },
+      "text_3": "\",\n"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\n"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2753.on_false"
+      ]
+    }
+  },
+  {
+    "id": 2990,
+    "type": "Preview_Any_As_Text",
+    "order": 30,
+    "in": {
+      "Source": {
+        "from": "N2764.value_text"
+      },
+      "display_time": 15
+    }
+  },
+  {
+    "id": 2991,
+    "type": "Preview_Any_As_Text",
+    "order": 31,
+    "in": {
+      "Source": {
+        "from": "N2765.value_text"
+      },
+      "display_time": 15
+    }
+  },
+  {
+    "id": 2994,
+    "type": "String_To_Escaped_JSON",
+    "order": 32,
+    "in": {
+      "string_input": {
+        "from": "N2765.value_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N2762.text_4"
+      ]
+    }
+  },
+  {
+    "id": 2759,
+    "type": "easy isNone",
+    "order": 33,
+    "in": {
+      "any": {
+        "from": "N3257.file_text"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N2757.boolean"
+      ]
+    }
+  },
+  {
+    "id": 2997,
+    "type": "String_To_Escaped_JSON",
+    "order": 34,
+    "in": {
+      "string_input": {
+        "from": "N3257.file_text"
+      }
+    },
+    "out": {
+      "escaped_json": [
+        "N2758.text_2"
+      ]
+    }
+  },
+  {
+    "id": 3254,
+    "type": "Preview_Any_As_Text",
+    "order": 35,
+    "in": {
+      "Source": {
+        "from": "N3257.file_text"
+      },
+      "display_time": 20
+    }
+  },
+  {
+    "id": 3265,
+    "type": "SetNode",
+    "order": 36,
+    "var": "ASSISTANT_RESPONSE",
+    "in": {
+      "STRING": {
+        "from": "N3257.file_text"
+      }
+    },
+    "out": {
+      "STRING": [
+        "N3266.success_text"
+      ]
+    }
+  },
+  {
+    "id": 2767,
+    "type": "Prompt_Combine",
+    "order": 37,
+    "in": {
+      "text_1": "  \"#SCHEDULED_TASK:\": \"",
+      "text_2": {
+        "from": "N2995.escaped_json"
+      },
+      "text_3": "\",\n",
+      "text_4": {
+        "from": "N2791.trigger_string"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\n"
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2769.on_false"
+      ]
+    }
+  },
+  {
+    "id": 3177,
+    "type": "easy isNone",
+    "order": 38,
+    "in": {
+      "any": {
+        "from": "N3174.boolean"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N3176.continue"
+      ]
+    }
+  },
+  {
+    "id": 2753,
+    "type": "easy ifElse",
+    "order": 39,
+    "in": {
+      "on_true": {
+        "from": "N2742.STRING"
+      },
+      "on_false": {
+        "from": "N2745.combined_string"
+      },
+      "boolean": {
+        "from": "N2756.boolean"
+      }
+    },
+    "out": {
+      "*": [
+        "N2770.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2762,
+    "type": "Prompt_Combine",
+    "order": 40,
+    "in": {
+      "text_1": "  \"#TOOL_CALL:\": \"",
+      "text_2": {
+        "from": "N2764.value_text"
+      },
+      "text_3": ": ",
+      "text_4": {
+        "from": "N2994.escaped_json"
+      },
+      "text_5": "\",\n  \"#TOOL_RESPONSE:\": \"",
+      "text_6": {
+        "from": "N2999.escaped_json"
+      },
+      "text_7": "\""
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": ": "
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\n  \"#TOOL_RESPONSE:\": \""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": "\""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2774.on_false"
+      ]
+    }
+  },
+  {
+    "id": 2758,
+    "type": "Prompt_Combine",
+    "order": 41,
+    "in": {
+      "text_1": "  \"#ASSISTANT:\": \"",
+      "text_2": {
+        "from": "N2997.escaped_json"
+      },
+      "text_3": "\",\n"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\",\n"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2757.on_false"
+      ]
+    }
+  },
+  {
+    "id": 3266,
+    "type": "File_Write",
+    "order": 42,
+    "in": {
+      "file_path": {
+        "from": "N2746.STRING"
+      },
+      "mode": "overwrite",
+      "success_text": {
+        "from": "N3265.STRING"
+      }
+    }
+  },
+  {
+    "id": 2769,
+    "type": "easy ifElse",
+    "order": 43,
+    "in": {
+      "on_true": {
+        "from": "N2768.STRING"
+      },
+      "on_false": {
+        "from": "N2767.combined_string"
+      },
+      "boolean": {
+        "from": "N2766.boolean"
+      }
+    },
+    "out": {
+      "*": [
+        "N2770.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3176,
+    "type": "easy blocker",
+    "order": 44,
+    "in": {
+      "in": {
+        "from": "N3175.STRING"
+      },
+      "continue": {
+        "from": "N3177.boolean"
+      }
+    },
+    "out": {
+      "out": [
+        "N3178.file_path"
+      ]
+    }
+  },
+  {
+    "id": 2774,
+    "type": "easy ifElse",
+    "order": 45,
+    "in": {
+      "on_true": {
+        "from": "N2773.*"
+      },
+      "on_false": {
+        "from": "N2762.combined_string"
+      },
+      "boolean": {
+        "from": "N2772.boolean"
+      }
+    },
+    "out": {
+      "*": [
+        "N2770.text_4"
+      ]
+    }
+  },
+  {
+    "id": 2757,
+    "type": "easy ifElse",
+    "order": 46,
+    "in": {
+      "on_true": {
+        "from": "N3257.file_text"
+      },
+      "on_false": {
+        "from": "N2758.combined_string"
+      },
+      "boolean": {
+        "from": "N2759.boolean"
+      }
+    },
+    "out": {
+      "*": [
+        "N2770.text_3"
+      ]
+    }
+  },
+  {
+    "id": 3178,
+    "type": "File_Write",
+    "order": 47,
+    "in": {
+      "file_path": {
+        "from": "N3176.out"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 2770,
+    "type": "Prompt_Combine",
+    "order": 48,
+    "in": {
+      "text_1": {
+        "from": "N2769.*"
+      },
+      "text_2": {
+        "from": "N2753.*"
+      },
+      "text_3": {
+        "from": "N2757.*"
+      },
+      "text_4": {
+        "from": "N2774.*"
+      }
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        },
+        {
+          "value": ""
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2786.any",
+        "N2785.in"
+      ]
+    }
+  },
+  {
+    "id": 2786,
+    "type": "easy isNone",
+    "order": 49,
+    "in": {
+      "any": {
+        "from": "N2770.combined_string"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N2783.any"
+      ]
+    }
+  },
+  {
+    "id": 2783,
+    "type": "easy isNone",
+    "order": 50,
+    "in": {
+      "any": {
+        "from": "N2786.boolean"
+      }
+    },
+    "out": {
+      "boolean": [
+        "N2785.continue"
+      ]
+    }
+  },
+  {
+    "id": 2785,
+    "type": "easy blocker",
+    "order": 51,
+    "in": {
+      "in": {
+        "from": "N2770.combined_string"
+      },
+      "continue": {
+        "from": "N2783.boolean"
+      }
+    },
+    "out": {
+      "out": [
+        "N2782.text_2"
+      ]
+    }
+  },
+  {
+    "id": 2782,
+    "type": "Prompt_Combine",
+    "order": 52,
+    "in": {
+      "text_1": "{\n",
+      "text_2": {
+        "from": "N2785.out"
+      },
+      "text_3": "\n}"
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": ""
+        },
+        {
+          "value": "\n}"
+        }
+      ]
+    },
+    "out": {
+      "combined_string": [
+        "N2787.string_input"
+      ]
+    }
+  },
+  {
+    "id": 2787,
+    "type": "JSON_Cleaner",
+    "order": 53,
+    "in": {
+      "string_input": {
+        "from": "N2782.combined_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N2780.value_text"
+      ]
+    }
+  },
+  {
+    "id": 2780,
+    "type": "JSON_Append",
+    "order": 54,
+    "in": {
+      "json_input": {
+        "from": "N2788.STRING"
+      },
+      "key_path": {
+        "from": "N2781.combined_string"
+      },
+      "value_text": {
+        "from": "N2787.json_string"
+      }
+    },
+    "out": {
+      "json_string": [
+        "N3010.json_input",
+        "N3015.input"
+      ]
+    }
+  },
+  {
+    "id": 3010,
+    "type": "JSON_Count_keys",
+    "order": 55,
+    "in": {
+      "json_input": {
+        "from": "N2780.json_string"
+      },
+      "count_mode": "Root"
+    },
+    "out": {
+      "key_count": [
+        "N3011.b"
+      ]
+    }
+  },
+  {
+    "id": 3011,
+    "type": "easy compare",
+    "order": 56,
+    "in": {
+      "a": {
+        "from": "N3044.INT"
+      },
+      "b": {
+        "from": "N3010.key_count"
+      },
+      "comparison": "a < b"
+    },
+    "out": {
+      "boolean": [
+        "N3015.boolean"
+      ]
+    }
+  },
+  {
+    "id": 3015,
+    "type": "Boolean_Output_Switch",
+    "order": 57,
+    "in": {
+      "input": {
+        "from": "N2780.json_string"
+      },
+      "boolean": {
+        "from": "N3011.boolean"
+      }
+    },
+    "out": {
+      "on_true": [
+        "N3019.json_input"
+      ],
+      "on_false": [
+        "N3016.text_input"
+      ]
+    }
+  },
+  {
+    "id": 3019,
+    "type": "JSON_Remove_Entry",
+    "order": 58,
+    "in": {
+      "json_input": {
+        "from": "N3015.on_true"
+      },
+      "index": 0,
+      "remove_mode": "index"
+    },
+    "out": {
+      "json_string": [
+        "N3021.text_input"
+      ]
+    }
+  },
+  {
+    "id": 3016,
+    "type": "File_Write",
+    "order": 59,
+    "in": {
+      "file_path": {
+        "from": "N3027.STRING"
+      },
+      "text_input": {
+        "from": "N3015.on_false"
+      },
+      "mode": "overwrite"
+    }
+  },
+  {
+    "id": 3021,
+    "type": "File_Write",
+    "order": 60,
+    "in": {
+      "file_path": {
+        "from": "N2790.STRING"
+      },
+      "text_input": {
+        "from": "N3019.json_string"
+      },
+      "mode": "overwrite"
+    },
+    "out": {
+      "output_text": [
+        "N3318.text_1"
+      ]
+    }
+  },
+  {
+    "id": 3318,
+    "type": "Prompt_Combine",
+    "order": 61,
+    "in": {
+      "text_1": {
+        "from": "N3021.output_text"
+      },
+      "text_2": "Once the last responses file is updated, send and empty string along to allow the next part of the workflow to be ready."
+    },
+    "dynamic": {
+      "texts": [
+        {
+          "value": "Once the last responses file is updated, send and empty string along to allow the next part of the workflow to be ready."
+        }
+      ]
+    }
+  }
+]
